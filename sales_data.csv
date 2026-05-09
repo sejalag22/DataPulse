@@ -1,0 +1,52 @@
+Date,Region,Product,Category,Units_Sold,Unit_Price,Revenue,Salesperson
+2024-01-05,North,Laptop Pro 15,Electronics,12,1299.99,15599.88,Alice Chen
+2024-01-08,South,Wireless Mouse,Accessories,45,29.99,1349.55,Bob Martinez
+2024-01-12,East,Office Chair,Furniture,8,249.50,1996.00,Carol Singh
+2024-01-15,West,Laptop Pro 15,Electronics,15,1299.99,19499.85,David Kim
+2024-01-18,North,Standing Desk,Furniture,5,499.00,2495.00,Alice Chen
+2024-01-22,Central,Wireless Keyboard,Accessories,30,79.99,2399.70,Emma Wilson
+2024-01-25,South,Monitor 27in,Electronics,10,349.00,3490.00,Bob Martinez
+2024-01-28,East,Desk Lamp,Furniture,22,45.00,990.00,Carol Singh
+2024-02-02,West,Laptop Pro 15,Electronics,18,1299.99,23399.82,David Kim
+2024-02-05,North,Wireless Mouse,Accessories,60,29.99,1799.40,Alice Chen
+2024-02-08,Central,Office Chair,Furniture,12,249.50,2994.00,Emma Wilson
+2024-02-12,South,Monitor 27in,Electronics,14,349.00,4886.00,Bob Martinez
+2024-02-15,East,Standing Desk,Furniture,7,499.00,3493.00,Carol Singh
+2024-02-19,West,Wireless Keyboard,Accessories,25,79.99,1999.75,David Kim
+2024-02-22,North,Laptop Pro 15,Electronics,9,1299.99,11699.91,Alice Chen
+2024-02-26,Central,Desk Lamp,Furniture,18,45.00,810.00,Emma Wilson
+2024-03-01,South,Wireless Mouse,Accessories,52,29.99,1559.48,Bob Martinez
+2024-03-05,East,Monitor 27in,Electronics,11,349.00,3839.00,Carol Singh
+2024-03-08,West,Office Chair,Furniture,10,249.50,2495.00,David Kim
+2024-03-12,North,Standing Desk,Furniture,6,499.00,2994.00,Alice Chen
+2024-03-15,Central,Laptop Pro 15,Electronics,20,1299.99,25999.80,Emma Wilson
+2024-03-19,South,Wireless Keyboard,Accessories,35,79.99,2799.65,Bob Martinez
+2024-03-22,East,Desk Lamp,Furniture,28,45.00,1260.00,Carol Singh
+2024-03-26,West,Monitor 27in,Electronics,16,349.00,5584.00,David Kim
+2024-03-29,North,Wireless Mouse,Accessories,48,29.99,1439.52,Alice Chen
+2024-04-02,Central,Office Chair,Furniture,9,249.50,2245.50,Emma Wilson
+2024-04-05,South,Laptop Pro 15,Electronics,13,1299.99,16899.87,Bob Martinez
+2024-04-09,East,Standing Desk,Furniture,8,499.00,3992.00,Carol Singh
+2024-04-12,West,Wireless Keyboard,Accessories,40,79.99,3199.60,David Kim
+2024-04-16,North,Monitor 27in,Electronics,12,349.00,4188.00,Alice Chen
+2024-04-19,Central,Desk Lamp,Furniture,20,45.00,900.00,Emma Wilson
+2024-04-23,South,Wireless Mouse,Accessories,55,29.99,1649.45,Bob Martinez
+2024-04-26,East,Laptop Pro 15,Electronics,17,1299.99,22099.83,Carol Singh
+2024-04-30,West,Office Chair,Furniture,11,249.50,2744.50,David Kim
+2024-05-03,North,Standing Desk,Furniture,9,499.00,4491.00,Alice Chen
+2024-05-07,Central,Monitor 27in,Electronics,15,349.00,5235.00,Emma Wilson
+2024-05-10,South,Wireless Keyboard,Accessories,33,79.99,2639.67,Bob Martinez
+2024-05-14,East,Desk Lamp,Furniture,25,45.00,1125.00,Carol Singh
+2024-05-17,West,Laptop Pro 15,Electronics,21,1299.99,27299.79,David Kim
+2024-05-21,North,Wireless Mouse,Accessories,50,29.99,1499.50,Alice Chen
+2024-05-24,Central,Office Chair,Furniture,13,249.50,3243.50,Emma Wilson
+2024-05-28,South,Monitor 27in,Electronics,12,349.00,4188.00,Bob Martinez
+2024-05-31,East,Standing Desk,Furniture,10,499.00,4990.00,Carol Singh
+2024-06-04,West,Wireless Keyboard,Accessories,42,79.99,3359.58,David Kim
+2024-06-07,North,Laptop Pro 15,Electronics,19,1299.99,24699.81,Alice Chen
+2024-06-11,Central,Desk Lamp,Furniture,22,45.00,990.00,Emma Wilson
+2024-06-14,South,Wireless Mouse,Accessories,58,29.99,1739.42,Bob Martinez
+2024-06-18,East,Office Chair,Furniture,14,249.50,3493.00,Carol Singh
+2024-06-21,West,Monitor 27in,Electronics,18,349.00,6282.00,David Kim
+2024-06-25,North,Standing Desk,Furniture,11,499.00,5489.00,Alice Chen
+2024-06-28,Central,Laptop Pro 15,Electronics,22,1299.99,28599.78,Emma Wilson

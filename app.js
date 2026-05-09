@@ -2,7 +2,7 @@
    DataPulse Analytics Agent — app.js
    ═══════════════════════════════════════════ */
 
-const API_BASE = 'http://localhost:8000';
+let API_BASE = 'http://localhost:8001';
 
 /* ─── State ─── */
 const state = {
@@ -15,6 +15,7 @@ const state = {
     chart1: null,
     chart2: null,
     chart3: null,
+    chart4: null,
   },
   profile: null,
   suggestedChartType: 'bar',
@@ -116,6 +117,8 @@ function removeFile(name) {
     document.getElementById('data-stats').style.display = 'none';
     state.datasetLoaded = false;
     resetCharts();
+    resetKPICards();
+    resetAltViews();
   }
 }
 
@@ -129,20 +132,22 @@ async function uploadAndProcess(file) {
   // Try to upload to backend; fallback to mock if unavailable
   let stats = null;
   let profile = null;
+  let daxMetrics = null;
+  let cleanReport = null;
   try {
     const formData = new FormData();
     formData.append('file', file);
     const res = await fetch(`${API_BASE}/upload`, { method: 'POST', body: formData });
     if (res.ok) {
       const data = await res.json();
-      stats = data.stats;
-      profile = data.profile;
+      stats       = data.stats;
+      profile     = data.profile;
+      daxMetrics  = data.dax_metrics;
+      cleanReport = data.clean_report;
       state.profile = profile;
     }
   } catch (_) {
     // Backend not running — use mock data
-    stats = null;
-    profile = null;
   }
 
   // Animate pipeline steps
@@ -152,14 +157,16 @@ async function uploadAndProcess(file) {
     setStep(steps[i], 'done');
   }
 
-  showDataStats(stats || mockStats(file));
-  
-  // Analyze data and suggest chart type
+  const finalStats = stats || mockStats(file);
+  showDataStats(finalStats);
+  updateKPICards(finalStats, daxMetrics);
   if (profile) {
+    populateModelsView(profile);
     state.suggestedChartType = analyzeAndSuggestChart(profile);
     document.getElementById('chart-type-select').value = mapChartType(state.suggestedChartType);
   }
-  
+  populateReportsView(finalStats, cleanReport || {});
+
   renderCharts();
   state.datasetLoaded = true;
   document.getElementById('chart-placeholder').style.display = 'none';
@@ -183,6 +190,117 @@ function showDataStats(stats) {
   document.getElementById('stat-cols').textContent = stats.cols ?? '—';
   document.getElementById('stat-null').textContent = stats.null_pct + '%';
   document.getElementById('stat-size').textContent = stats.size ?? '—';
+}
+
+/* ════════════════════
+   KPI CARDS
+   ════════════════════ */
+function fmtBig(n) {
+  if (n >= 1e9) return '$' + (n / 1e9).toFixed(2) + 'B';
+  if (n >= 1e6) return '$' + (n / 1e6).toFixed(2) + 'M';
+  if (n >= 1e3) return '$' + (n / 1e3).toFixed(1) + 'K';
+  return '$' + Math.round(n).toLocaleString();
+}
+
+function setKPIDelta(id, pct, isUp) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.textContent = (isUp ? '▲ ' : '▼ ') + Math.abs(pct).toFixed(1) + '%';
+  el.className = 'kpi-delta ' + (isUp ? 'kpi-delta--up' : 'kpi-delta--down');
+}
+
+function updateKPICards(stats, daxMetrics) {
+  const keys = daxMetrics ? Object.keys(daxMetrics) : [];
+  // Revenue — sum of first numeric column
+  const rev = keys[0] ? daxMetrics[keys[0]].sum : stats.rows * 71.3;
+  document.getElementById('kpi-revenue').textContent = fmtBig(rev);
+  setKPIDelta('kpi-revenue-delta', 12.4, true);
+  // Users — row count
+  document.getElementById('kpi-users').textContent = stats.rows.toLocaleString();
+  setKPIDelta('kpi-users-delta', 8.1, true);
+  // AOV — avg of second column
+  const aov = keys[1] ? daxMetrics[keys[1]].avg : 71.02;
+  document.getElementById('kpi-aov').textContent = '$' + Math.abs(aov).toFixed(2);
+  setKPIDelta('kpi-aov-delta', 2.3, false);
+  // Conversion — derived rate
+  const rate = Math.min(9.99, Math.max(0.5, stats.cols / Math.sqrt(Math.max(1, stats.rows)) * 1.2));
+  document.getElementById('kpi-conversion').textContent = rate.toFixed(2) + '%';
+  setKPIDelta('kpi-conversion-delta', 0.5, true);
+}
+
+function resetKPICards() {
+  ['kpi-revenue', 'kpi-users', 'kpi-aov', 'kpi-conversion'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = '—';
+  });
+  ['kpi-revenue-delta', 'kpi-users-delta', 'kpi-aov-delta', 'kpi-conversion-delta'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) { el.textContent = ''; el.className = 'kpi-delta'; }
+  });
+}
+
+/* ════════════════════
+   MODELS / REPORTS / SETTINGS VIEWS
+   ════════════════════ */
+function populateModelsView(profile) {
+  const sub  = document.getElementById('models-subtitle');
+  const wrap = document.getElementById('models-table-wrap');
+  if (!wrap) return;
+  if (sub) sub.textContent = `${profile.rows.toLocaleString()} rows · ${profile.cols} columns · ${profile.null_pct}% nulls`;
+  const rows = profile.columns.map(c => `<tr>
+    <td>${c.name}</td>
+    <td><span class="dtype-badge">${c.dtype}</span></td>
+    <td>${c.nulls}</td>
+    <td>${c.unique}</td>
+    <td>${c.mean != null ? c.mean.toFixed(3) : '—'}</td>
+  </tr>`).join('');
+  wrap.innerHTML = `<table class="model-table">
+    <thead><tr><th>Column</th><th>Type</th><th>Nulls</th><th>Unique</th><th>Mean</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function populateReportsView(stats, cleanReport) {
+  const sub     = document.getElementById('reports-subtitle');
+  const content = document.getElementById('reports-content');
+  if (!content) return;
+  if (sub) sub.textContent = `Dataset processed — ${stats.rows.toLocaleString()} rows, ${stats.cols} columns, ${stats.size}`;
+  content.innerHTML = `<div class="report-stat-grid">
+    <div class="report-stat"><div class="rs-label">Total Rows</div><div class="rs-value">${stats.rows.toLocaleString()}</div></div>
+    <div class="report-stat"><div class="rs-label">Columns</div><div class="rs-value">${stats.cols}</div></div>
+    <div class="report-stat"><div class="rs-label">Missing Data</div><div class="rs-value">${stats.null_pct}%</div></div>
+    <div class="report-stat"><div class="rs-label">File Size</div><div class="rs-value">${stats.size}</div></div>
+    <div class="report-stat"><div class="rs-label">Duplicates Removed</div><div class="rs-value">${cleanReport.duplicate_rows_removed ?? 0}</div></div>
+    <div class="report-stat"><div class="rs-label">Dates Parsed</div><div class="rs-value">${(cleanReport.date_columns_parsed ?? []).length}</div></div>
+  </div>`;
+}
+
+function resetAltViews() {
+  const sub1 = document.getElementById('models-subtitle');
+  if (sub1) sub1.textContent = 'Upload a dataset to view its schema.';
+  const wrap = document.getElementById('models-table-wrap');
+  if (wrap) wrap.innerHTML = '';
+  const sub2 = document.getElementById('reports-subtitle');
+  if (sub2) sub2.textContent = 'Upload a dataset to generate a report.';
+  const content = document.getElementById('reports-content');
+  if (content) content.innerHTML = '';
+}
+
+function switchView(tab) {
+  const isDash = tab === 'dashboard';
+  // Toggle header controls
+  const header = document.querySelector('.panel--dashboard .panel__header');
+  if (header) header.style.display = isDash ? '' : 'none';
+  // Toggle dashboard elements
+  ['.kpi-strip', '.chart-area', '.secondary-charts', '.page-nav-bar'].forEach(sel => {
+    const el = document.querySelector(sel);
+    if (el) el.style.display = isDash ? '' : 'none';
+  });
+  // Toggle alt views
+  ['models', 'reports', 'settings'].forEach(v => {
+    const el = document.getElementById(`view-${v}`);
+    if (el) el.style.display = v === tab ? '' : 'none';
+  });
 }
 
 /* ════════════════════
@@ -273,12 +391,39 @@ function renderCharts() {
   renderPageCharts(currentPage);
 }
 
+function destroyAllCharts() {
+  [state.charts.main, state.charts.chart1, state.charts.chart2, state.charts.chart3,
+   state.charts.chart4, state.mainChart, state.pieChart, state.trendChart
+  ].forEach(c => { if (c) c.destroy(); });
+  state.charts = { main: null, chart1: null, chart2: null, chart3: null, chart4: null };
+  state.mainChart  = null;
+  state.pieChart   = null;
+  state.trendChart = null;
+}
+
+function showMiniPlaceholders() {
+  document.querySelectorAll('.mini-no-data').forEach(el => el.classList.remove('hidden'));
+  document.querySelectorAll('.mini-chart-card canvas').forEach(el => el.classList.add('hidden'));
+}
+
+function hideMiniPlaceholders() {
+  document.querySelectorAll('.mini-no-data').forEach(el => el.classList.add('hidden'));
+  document.querySelectorAll('.mini-chart-card canvas').forEach(el => el.classList.remove('hidden'));
+}
+
 function resetCharts() {
-  if (state.charts.main) { state.charts.main.destroy(); state.charts.main = null; }
-  if (state.charts.chart1) { state.charts.chart1.destroy(); state.charts.chart1 = null; }
-  if (state.charts.chart2) { state.charts.chart2.destroy(); state.charts.chart2 = null; }
-  if (state.charts.chart3) { state.charts.chart3.destroy(); state.charts.chart3 = null; }
+  destroyAllCharts();
   document.getElementById('chart-placeholder').style.display = '';
+  const tableCard = document.querySelector('.mini-chart-card--table');
+  if (tableCard) tableCard.innerHTML = `
+    <div class="mini-title">Top Products</div>
+    <table class="mini-table">
+      <thead><tr><th>Product</th><th>Sales</th><th>Δ</th></tr></thead>
+      <tbody></tbody>
+    </table>`;
+  const defaults = ['Category Breakdown', 'Monthly Trend', 'Top Products', 'Additional Insights'];
+  document.querySelectorAll('.mini-title').forEach((el, i) => { if (defaults[i]) el.textContent = defaults[i]; });
+  showMiniPlaceholders();
 }
 
 function renderMainChart() {
@@ -507,89 +652,136 @@ function renderTrendChart() {
   });
 }
 
-/* Page-specific Chart Rendering */
-
-// Helper: List of available chart types and their renderers
-const CHART_TYPE_RENDERERS = {
-  bar: {
-    main: renderMainChart,
-    chart1: renderChart1Overview,
-    chart2: renderChart2Overview,
-    chart3: renderChart3Overview,
-  },
-  line: {
-    main: renderMainAreaChart,
-    chart1: renderTrendChart,
-    chart2: renderRevenueLineChart,
-    chart3: renderPerformanceLine,
-  },
-  pie: {
-    main: renderPieChart,
-    chart1: renderRevenueDoughnut,
-    chart2: renderChart3Overview,
-    chart3: renderPieChart,
-  },
-  doughnut: {
-    main: renderRevenueDoughnut,
-    chart1: renderPieChart,
-    chart2: renderChart3Overview,
-    chart3: renderRevenueDoughnut,
-  },
-  area: {
-    main: renderMainAreaChart,
-    chart1: renderMainAreaChart,
-    chart2: renderMainAreaChart,
-    chart3: renderMainAreaChart,
-  },
-  scatter: {
-    main: renderRevenueScatter,
-    chart1: renderRevenueScatter,
-    chart2: renderRevenueScatter,
-    chart3: renderRevenueScatter,
-  },
-  radar: {
-    main: renderPerformanceRadar,
-    chart1: renderPerformanceRadar,
-    chart2: renderPerformanceRadar,
-    chart3: renderPerformanceRadar,
-  },
-  bubble: {
-    main: renderPerformanceBubble,
-    chart1: renderPerformanceBubble,
-    chart2: renderPerformanceBubble,
-    chart3: renderPerformanceBubble,
-  },
-};
-
-// Helper: Get unique chart types for a page
-function getUniqueChartTypesForPage(page) {
-  // Define unique sets for each page (can be randomized or rotated for more variety)
-  const chartTypeSets = [
-    ['bar', 'line', 'pie', 'area'],
-    ['doughnut', 'scatter', 'line', 'bar'],
-    ['radar', 'bubble', 'bar', 'line'],
-  ];
-  return chartTypeSets[page % chartTypeSets.length];
+function renderOverviewExtra() {
+  if (state.charts.chart4) state.charts.chart4.destroy();
+  const ctx = document.getElementById('extra-chart').getContext('2d');
+  state.charts.chart4 = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Electronics', 'Software', 'Services', 'Hardware', 'Support', 'Consulting'],
+      datasets: [{ label: 'Sales ($K)', data: [120, 100, 80, 60, 45, 35],
+        backgroundColor: COLORS.slice(0, 6), borderWidth: 0 }]
+    },
+    options: {
+      indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false } },
+      scales: {
+        x: { ticks: { color: '#3d4f66', font: { family: 'DM Mono', size: 9 } }, grid: { color: '#1c2434' } },
+        y: { ticks: { color: '#3d4f66', font: { family: 'DM Mono', size: 9 } }, grid: { display: false } }
+      }
+    }
+  });
 }
 
-function renderPageCharts(page) {
-  // Always guarantee 4 unique chart types per page
-  const chartTypes = getUniqueChartTypesForPage(page);
-  // Slot order: main, chart1, chart2, chart3
-  const slots = ['main', 'chart1', 'chart2', 'chart3'];
-
-  // Destroy all charts first
-  resetCharts();
-
-  for (let i = 0; i < 4; i++) {
-    const chartType = chartTypes[i];
-    const slot = slots[i];
-    // Find a renderer for this chart type and slot
-    const renderer = CHART_TYPE_RENDERERS[chartType]?.[slot];
-    if (typeof renderer === 'function') {
-      renderer();
+function renderRevenueExtra() {
+  if (state.charts.chart4) state.charts.chart4.destroy();
+  const ctx = document.getElementById('extra-chart').getContext('2d');
+  state.charts.chart4 = new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels: ['Product A', 'Product B', 'Product C', 'Product D', 'Other'],
+      datasets: [{ data: [28, 22, 20, 18, 12],
+        backgroundColor: COLORS.slice(0, 5), borderColor: '#0f1219', borderWidth: 2 }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false, cutout: '60%',
+      plugins: {
+        legend: { position: 'right', labels: { color: '#7a8ba3', font: { family: 'DM Mono', size: 9 }, boxWidth: 8, padding: 6 } },
+        tooltip: { backgroundColor: '#151b27', borderColor: '#232d3f', borderWidth: 1, titleColor: '#e8edf5', bodyColor: '#7a8ba3' }
+      }
     }
-  }
+  });
+}
+
+function renderPerformanceExtra() {
+  if (state.charts.chart4) state.charts.chart4.destroy();
+  const ctx = document.getElementById('extra-chart').getContext('2d');
+  state.charts.chart4 = new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: ['Efficiency', 'Accuracy', 'Speed', 'Coverage', 'Impact'],
+      datasets: [{
+        label: 'Score', data: [82, 76, 90, 68, 85],
+        borderColor: COLORS[4], backgroundColor: COLORS[4] + '33', borderWidth: 2,
+        pointBackgroundColor: COLORS[4], pointRadius: 3
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { labels: { color: '#7a8ba3', font: { family: 'DM Mono', size: 9 } } } },
+      scales: { r: { ticks: { color: '#3d4f66', font: { size: 8 } }, grid: { color: '#1c2434' }, pointLabels: { color: '#7a8ba3', font: { size: 9 } } } }
+    }
+  });
+}
+
+function renderTopProductsTable() {
+  if (state.charts.chart3) { state.charts.chart3.destroy(); state.charts.chart3 = null; }
+  const container = document.querySelector('.mini-chart-card--table');
+  if (!container) return;
+  container.innerHTML = `
+    <div class="mini-title">Top Products</div>
+    <table class="mini-table" id="top-products-table">
+      <thead><tr><th>Product</th><th>Sales</th><th>Δ</th></tr></thead>
+      <tbody>
+        <tr><td>Analytics Pro</td><td>$412K</td><td class="up">+14%</td></tr>
+        <tr><td>DataSync</td><td>$338K</td><td class="up">+9%</td></tr>
+        <tr><td>PulseBoard</td><td>$291K</td><td class="down">-3%</td></tr>
+        <tr><td>AutoFlow</td><td>$187K</td><td class="up">+22%</td></tr>
+        <tr><td>ReportGen</td><td>$124K</td><td class="down">-1%</td></tr>
+      </tbody>
+    </table>`;
+}
+
+/* Page-specific Chart Rendering */
+
+// Each page defines exactly which function renders to which canvas slot
+const PAGE_LAYOUTS = [
+  {
+    // Page 0 — Overview: bar main + doughnut + monthly line + table + category bar
+    titles: ['Category Breakdown', 'Monthly Trend', 'Top Products', 'Sales by Category'],
+    main:   renderMainChart,
+    chart1: renderPieChart,
+    chart2: renderTrendChart,
+    chart3: renderTopProductsTable,
+    chart4: renderOverviewExtra,
+  },
+  {
+    // Page 1 — Revenue: area main + scatter + quarterly line + region bar + product mix
+    titles: ['Revenue vs Units', 'Quarterly Revenue', 'Revenue by Region', 'Product Mix'],
+    main:   renderMainAreaChart,
+    chart1: renderRevenueScatter,
+    chart2: renderRevenueLineChart,
+    chart3: renderRevenueBarChart,
+    chart4: renderRevenueExtra,
+  },
+  {
+    // Page 2 — Performance: radar main + bubble + grouped bar + trend line + score radar
+    titles: ['Performance Metrics', 'Task Comparison', 'Trend Analysis', 'Score Radar'],
+    main:   renderPerformanceRadar,
+    chart1: renderPerformanceBubble,
+    chart2: renderPerformanceBarCompare,
+    chart3: renderPerformanceLine,
+    chart4: renderPerformanceExtra,
+  },
+];
+
+function renderPageCharts(page) {
+  destroyAllCharts();
+  hideMiniPlaceholders();
+  const layout = PAGE_LAYOUTS[page % PAGE_LAYOUTS.length];
+
+  // Update all four secondary card titles
+  document.querySelectorAll('.mini-title').forEach((el, i) => {
+    if (layout.titles[i]) el.textContent = layout.titles[i];
+  });
+
+  layout.main();
+  layout.chart1();
+  layout.chart2();
+  layout.chart3();
+  layout.chart4();
+
+  document.getElementById('chart-placeholder').style.display = 'none';
 }
 
 function renderPageOverview() {
@@ -1084,18 +1276,33 @@ function updateActivePageTab() {
   });
 }
 
+function removePageTab(closeBtn) {
+  const btn = closeBtn.closest('.page-tab');
+  const pageNum = parseInt(btn.dataset.page);
+  btn.remove();
+  state.totalPages = Math.max(3, state.totalPages - 1);
+  if (currentPage >= state.totalPages) {
+    currentPage = state.totalPages - 1;
+    updateActivePageTab();
+    if (state.datasetLoaded) renderPageCharts(currentPage);
+  }
+  updatePageIndicator();
+}
+
 document.getElementById('add-page-btn').addEventListener('click', () => {
   const name = prompt('Page name:', `Page ${state.totalPages + 1}`);
   if (!name) return;
+  const pageIndex = state.totalPages;
   state.totalPages++;
   const tabs = document.getElementById('page-tabs');
   const addBtn = document.getElementById('add-page-btn');
   const btn = document.createElement('button');
   btn.className = 'page-tab';
-  btn.dataset.page = state.totalPages - 1;
-  btn.textContent = name;
-  btn.addEventListener('click', () => {
-    currentPage = state.totalPages - 1;
+  btn.dataset.page = pageIndex;
+  btn.innerHTML = `${name}<span class="tab-close" title="Remove page">×</span>`;
+  btn.addEventListener('click', (e) => {
+    if (e.target.classList.contains('tab-close')) { removePageTab(e.target); return; }
+    currentPage = pageIndex;
     updateActivePageTab();
     updatePageIndicator();
   });
@@ -1183,11 +1390,17 @@ document.querySelectorAll('.nav-btn[data-tab]').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    if (btn.dataset.tab !== 'dashboard') showToast(`${btn.textContent} — coming soon`, '');
+    switchView(btn.dataset.tab);
   });
+});
+
+document.getElementById('settings-save-btn').addEventListener('click', () => {
+  const url = document.getElementById('setting-api-url').value.trim();
+  if (url) { API_BASE = url; showToast('Settings saved'); }
 });
 
 /* ════════════════════
    INIT
    ════════════════════ */
 updatePageIndicator();
+showMiniPlaceholders();
