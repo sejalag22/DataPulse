@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DataPulse — Analytics Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════ TOP NAV ═══════════════════ -->
+<header class="topnav">
+  <div class="topnav__brand">
+    <span class="brand-icon">◈</span>
+    <span class="brand-name">DataPulse</span>
+    <span class="brand-tag">Analytics Agent</span>
+  </div>
+  <nav class="topnav__links">
+    <button class="nav-btn active" data-tab="dashboard">Dashboard</button>
+    <button class="nav-btn" data-tab="models">Models</button>
+    <button class="nav-btn" data-tab="reports">Reports</button>
+    <button class="nav-btn" data-tab="settings">Settings</button>
+  </nav>
+  <div class="topnav__actions">
+    <div class="status-pill" id="status-pill">
+      <span class="status-dot"></span>
+      <span class="status-text">Ready</span>
+    </div>
+    <button class="avatar-btn">VK</button>
+  </div>
+</header>
+
+<!-- ═══════════════════ MAIN LAYOUT ═══════════════════ -->
+<main class="workspace">
+
+  <!-- ─── LEFT: DATA UPLOAD PANEL ─── -->
+  <aside class="panel panel--upload" id="upload-panel">
+    <div class="panel__header">
+      <h2 class="panel__title">Data Sources</h2>
+      <button class="icon-btn" title="Collapse panel" id="collapse-left">⟨</button>
+    </div>
+
+    <!-- Drop Zone -->
+    <div class="dropzone" id="dropzone">
+      <div class="dropzone__icon">⬆</div>
+      <p class="dropzone__label">Drop files here</p>
+      <p class="dropzone__sub">CSV · XLSX · JSON · Parquet</p>
+      <button class="btn btn--outline" id="browse-btn">Browse files</button>
+      <input type="file" id="file-input" accept=".csv,.xlsx,.json,.parquet" multiple hidden />
+    </div>
+
+    <!-- Processing Pipeline -->
+    <div class="pipeline" id="pipeline" style="display:none">
+      <div class="pipeline__title">Processing</div>
+      <div class="pipeline__step" id="step-clean">
+        <span class="step-icon">🧹</span>
+        <span class="step-label">Data Cleaning</span>
+        <span class="step-status step-status--idle">—</span>
+      </div>
+      <div class="pipeline__step" id="step-model">
+        <span class="step-icon">🔗</span>
+        <span class="step-label">Data Modeling</span>
+        <span class="step-status step-status--idle">—</span>
+      </div>
+      <div class="pipeline__step" id="step-calc">
+        <span class="step-icon">∑</span>
+        <span class="step-label">DAX Calculations</span>
+        <span class="step-status step-status--idle">—</span>
+      </div>
+      <div class="pipeline__step" id="step-vis">
+        <span class="step-icon">📊</span>
+        <span class="step-label">Auto-Visualize</span>
+        <span class="step-status step-status--idle">—</span>
+      </div>
+    </div>
+
+    <!-- File List -->
+    <div class="file-list" id="file-list"></div>
+
+    <!-- Dataset Stats -->
+    <div class="data-stats" id="data-stats" style="display:none">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-rows">—</div>
+        <div class="stat-key">Rows</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-cols">—</div>
+        <div class="stat-key">Columns</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-null">—</div>
+        <div class="stat-key">Nulls %</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-size">—</div>
+        <div class="stat-key">Size</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ─── CENTER: DASHBOARD PANEL ─── -->
+  <section class="panel panel--dashboard">
+    <div class="panel__header">
+      <div class="page-tabs" id="page-tabs">
+        <button class="page-tab active" data-page="0">Overview</button>
+        <button class="page-tab" data-page="1">Revenue</button>
+        <button class="page-tab" data-page="2">Performance</button>
+        <button class="page-tab add-page-btn" id="add-page-btn" title="New page">+</button>
+      </div>
+      <div class="chart-controls">
+        <select class="ctrl-select" id="chart-type-select">
+          <option value="bar">Bar Chart</option>
+          <option value="line">Line Chart</option>
+          <option value="area">Area Chart</option>
+          <option value="pie">Pie Chart</option>
+        </select>
+        <button class="icon-btn" id="refresh-btn" title="Refresh">⟳</button>
+        <button class="icon-btn" id="export-btn" title="Export PNG">↓</button>
+      </div>
+    </div>
+
+    <!-- KPI strip -->
+    <div class="kpi-strip">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Revenue</div>
+        <div class="kpi-value">$2.47M</div>
+        <div class="kpi-delta kpi-delta--up">▲ 12.4%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Active Users</div>
+        <div class="kpi-value">34,821</div>
+        <div class="kpi-delta kpi-delta--up">▲ 8.1%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Avg. Order Value</div>
+        <div class="kpi-value">$71.02</div>
+        <div class="kpi-delta kpi-delta--down">▼ 2.3%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Conversion Rate</div>
+        <div class="kpi-value">3.87%</div>
+        <div class="kpi-delta kpi-delta--up">▲ 0.5%</div>
+      </div>
+    </div>
+
+    <!-- Chart canvas area -->
+    <div class="chart-area">
+      <canvas id="main-chart"></canvas>
+      <div class="chart-placeholder" id="chart-placeholder">
+        <div class="placeholder-icon">📈</div>
+        <p>Upload data to generate visualizations</p>
+      </div>
+    </div>
+
+    <!-- Secondary charts -->
+    <div class="secondary-charts">
+      <div class="mini-chart-card">
+        <div class="mini-title">Category Breakdown</div>
+        <canvas id="pie-chart" width="220" height="180"></canvas>
+      </div>
+      <div class="mini-chart-card">
+        <div class="mini-title">Monthly Trend</div>
+        <canvas id="trend-chart" width="320" height="180"></canvas>
+      </div>
+      <div class="mini-chart-card mini-chart-card--table">
+        <div class="mini-title">Top Products</div>
+        <table class="mini-table" id="top-products-table">
+          <thead><tr><th>Product</th><th>Sales</th><th>Δ</th></tr></thead>
+          <tbody>
+            <tr><td>Analytics Pro</td><td>$412K</td><td class="up">+14%</td></tr>
+            <tr><td>DataSync</td><td>$338K</td><td class="up">+9%</td></tr>
+            <tr><td>PulseBoard</td><td>$291K</td><td class="down">-3%</td></tr>
+            <tr><td>AutoFlow</td><td>$187K</td><td class="up">+22%</td></tr>
+            <tr><td>ReportGen</td><td>$124K</td><td class="down">-1%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Page navigation bar (bottom) -->
+    <div class="page-nav-bar">
+      <button class="page-nav-btn" id="prev-page">◀ Prev</button>
+      <span class="page-indicator" id="page-indicator">Page 1 / 3</span>
+      <button class="page-nav-btn" id="next-page">Next ▶</button>
+    </div>
+  </section>
+
+  <!-- ─── RIGHT: Q&A PANEL ─── -->
+  <aside class="panel panel--qa" id="qa-panel">
+    <div class="panel__header">
+      <h2 class="panel__title">Ask the Agent</h2>
+      <button class="icon-btn" title="Clear chat" id="clear-chat">✕</button>
+    </div>
+
+    <div class="chat-window" id="chat-window">
+      <div class="chat-bubble chat-bubble--agent">
+        <span class="bubble-icon">◈</span>
+        <div class="bubble-body">
+          Hi! I'm your DataPulse agent. Upload a dataset and ask me anything about it — trends, anomalies, forecasts, or summaries.
+        </div>
+      </div>
+    </div>
+
+    <!-- Suggested prompts -->
+    <div class="suggested-prompts" id="suggested-prompts">
+      <button class="prompt-chip" data-prompt="Summarize the dataset">Summarize dataset</button>
+      <button class="prompt-chip" data-prompt="What are the top trends?">Top trends</button>
+      <button class="prompt-chip" data-prompt="Identify outliers">Find outliers</button>
+      <button class="prompt-chip" data-prompt="Forecast next quarter">Forecast Q+1</button>
+    </div>
+
+    <div class="chat-input-row">
+      <textarea class="chat-input" id="chat-input" placeholder="Ask a question about your data…" rows="2"></textarea>
+      <button class="send-btn" id="send-btn">
+        <span>Send</span>
+        <span class="send-arrow">→</span>
+      </button>
+    </div>
+  </aside>
+</main>
+
+<!-- Toast notification -->
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

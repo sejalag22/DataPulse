@@ -1,0 +1,8 @@
+# DataPulse Analytics Agent — Python Dependencies
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pandas>=2.2.0
+openpyxl>=3.1.2
+pyarrow>=16.0.0
+python-multipart>=0.0.9
+pydantic>=2.7.0
