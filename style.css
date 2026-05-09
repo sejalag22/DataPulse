@@ -32,7 +32,7 @@
   --radius-md:     10px;
   --radius-lg:     14px;
 
-  --left-width:    280px;
+  --left-width:    300px;
   --right-width:   320px;
   --nav-h:         56px;
   --transition:    0.2s cubic-bezier(0.4,0,0.2,1);
@@ -293,6 +293,26 @@ html, body {
   background: var(--accent-dim);
 }
 
+.dropzone-mini {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 16px;
+  padding: 8px 12px;
+  border: 1px dashed var(--border-bright);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  flex-shrink: 0;
+  gap: 8px;
+}
+
+.dropzone-mini__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
 .dropzone__icon {
   font-size: 28px;
   margin-bottom: 10px;
@@ -396,8 +416,9 @@ html, body {
 /* File List */
 .file-list {
   padding: 0 16px;
-  overflow: hidden;
+  overflow-y: auto;
   flex: 1;
+  min-height: 0;
 }
 
 .file-item {
@@ -446,6 +467,7 @@ html, body {
   padding: 2px;
   border-radius: 3px;
   transition: var(--transition);
+  flex-shrink: 0;
 }
 
 .file-item__remove:hover { color: var(--danger); }

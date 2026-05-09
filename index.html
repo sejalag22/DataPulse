@@ -28,7 +28,6 @@
       <span class="status-dot"></span>
       <span class="status-text">Ready</span>
     </div>
-    <button class="avatar-btn">VK</button>
   </div>
 </header>
 
@@ -49,6 +48,11 @@
       <p class="dropzone__sub">CSV · XLSX · JSON · Parquet</p>
       <button class="btn btn--outline" id="browse-btn">Browse files</button>
       <input type="file" id="file-input" accept=".csv,.xlsx,.json,.parquet" multiple hidden />
+    </div>
+    <!-- Compact add-more bar (shown instead of dropzone when files are loaded) -->
+    <div class="dropzone-mini" id="dropzone-mini" style="display:none">
+      <span class="dropzone-mini__label">CSV · XLSX · JSON · Parquet</span>
+      <button class="btn btn--outline" id="browse-btn-mini">+ Add file</button>
     </div>
 
     <!-- Processing Pipeline -->

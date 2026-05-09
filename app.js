@@ -19,6 +19,7 @@ const state = {
   },
   profile: null,
   suggestedChartType: 'bar',
+  pageChartTypes: ['bar', 'bar', 'bar'],   // one per page
 };
 
 /* ════════════════════
@@ -58,13 +59,21 @@ function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 /* ════════════════════
    FILE UPLOAD
    ════════════════════ */
-const dropzone  = document.getElementById('dropzone');
-const fileInput = document.getElementById('file-input');
-const browseBtn = document.getElementById('browse-btn');
-const fileList  = document.getElementById('file-list');
-const pipeline  = document.getElementById('pipeline');
+const dropzone     = document.getElementById('dropzone');
+const dropzoneMini = document.getElementById('dropzone-mini');
+const fileInput    = document.getElementById('file-input');
+const browseBtn    = document.getElementById('browse-btn');
+const browseBtnMini = document.getElementById('browse-btn-mini');
+const fileList     = document.getElementById('file-list');
+const pipeline     = document.getElementById('pipeline');
+
+function setDropzoneMode(hasFiles) {
+  dropzone.style.display     = hasFiles ? 'none' : '';
+  dropzoneMini.style.display = hasFiles ? 'flex' : 'none';
+}
 
 browseBtn.addEventListener('click', () => fileInput.click());
+browseBtnMini.addEventListener('click', () => fileInput.click());
 fileInput.addEventListener('change', e => handleFiles(e.target.files));
 
 dropzone.addEventListener('dragover', e => { e.preventDefault(); dropzone.classList.add('drag-over'); });
@@ -88,6 +97,7 @@ async function handleFiles(fileObjs) {
     }
   });
 
+  setDropzoneMode(true);
   await uploadAndProcess(newFiles[0]);
 }
 
@@ -100,7 +110,7 @@ function renderFileItem(file) {
   div.innerHTML = `
     <span class="file-item__icon">${icons[ext] || '📁'}</span>
     <div class="file-item__info">
-      <div class="file-item__name">${file.name}</div>
+      <div class="file-item__name" title="${file.name}">${file.name}</div>
       <div class="file-item__size">${formatBytes(file.size)}</div>
     </div>
     <button class="file-item__remove" title="Remove">✕</button>`;
@@ -116,6 +126,7 @@ function removeFile(name) {
     pipeline.style.display = 'none';
     document.getElementById('data-stats').style.display = 'none';
     state.datasetLoaded = false;
+    setDropzoneMode(false);
     resetCharts();
     resetKPICards();
     resetAltViews();
@@ -426,133 +437,87 @@ function resetCharts() {
   showMiniPlaceholders();
 }
 
-function renderMainChart() {
+/* Per-page data seeds for the main chart */
+const PAGE_MAIN_DATA = [
+  {
+    // Page 0 — Overview
+    seriesLabels: ['Sales', 'Expenses', 'Profit'],
+    xLabels: MONTHS,
+    pieLabels: ['Product A', 'Product B', 'Product C', 'Product D', 'Product E'],
+    pieData:   [28, 24, 18, 15, 15],
+    gen: () => MONTHS.map(() => Math.floor(80000  + Math.random() * 400000)),
+  },
+  {
+    // Page 1 — Revenue
+    seriesLabels: ['Revenue', 'Costs', 'Margin'],
+    xLabels: MONTHS,
+    pieLabels: ['SaaS', 'Enterprise', 'SMB', 'Retail', 'Other'],
+    pieData:   [35, 28, 18, 12, 7],
+    gen: () => MONTHS.map(() => Math.floor(100000 + Math.random() * 500000)),
+  },
+  {
+    // Page 2 — Performance
+    seriesLabels: ['Current', 'Target', 'Baseline'],
+    xLabels: ['Quality', 'Speed', 'Reliability', 'Efficiency', 'Scalability'],
+    pieLabels: ['Quality', 'Speed', 'Reliability', 'Efficiency', 'Scalability'],
+    pieData:   [22, 20, 18, 24, 16],
+    gen: () => [78, 85, 80, 72, 88].map(v => v + Math.floor(Math.random() * 10 - 5)),
+  },
+];
+
+function renderMainChart(page = 0) {
   if (state.mainChart) state.mainChart.destroy();
+  if (state.charts.main) state.charts.main.destroy();
   const canvas = document.getElementById('main-chart');
   const ctx = canvas.getContext('2d');
-  let type = document.getElementById('chart-type-select').value;
+  const type = state.pageChartTypes[page] || 'bar';
+  const pd = PAGE_MAIN_DATA[page % PAGE_MAIN_DATA.length];
 
   let labels, datasets;
-  
-  // Generate diverse dataset based on chart type
+
   if (type === 'pie') {
-    labels = ['Product A', 'Product B', 'Product C', 'Product D', 'Product E'];
+    labels = pd.pieLabels;
     datasets = [{
-      label: 'Sales Distribution',
-      data: [28, 24, 18, 15, 15],
-      backgroundColor: COLORS.slice(0, 5),
+      label: 'Distribution',
+      data: pd.pieData,
+      backgroundColor: COLORS.slice(0, pd.pieLabels.length),
       borderColor: '#0f1219',
       borderWidth: 2,
       hoverOffset: 8,
     }];
-  } else if (type === 'area') {
-    labels = MONTHS;
-    const revenue = MONTHS.map(() => Math.floor(100000 + Math.random() * 400000));
-    const costs = MONTHS.map(() => Math.floor(50000 + Math.random() * 200000));
-    datasets = [
-      {
-        label: 'Revenue',
-        data: revenue,
-        borderColor: COLORS[0],
-        backgroundColor: makeGradient(ctx, COLORS[0]),
-        fill: true,
-        tension: 0.35,
-        pointBackgroundColor: COLORS[0],
-        borderWidth: 2,
-        pointRadius: 3,
-      },
-      {
-        label: 'Costs',
-        data: costs,
-        borderColor: COLORS[1],
-        backgroundColor: makeGradient(ctx, COLORS[1]),
-        fill: true,
-        tension: 0.35,
-        pointBackgroundColor: COLORS[1],
-        borderWidth: 2,
-        pointRadius: 3,
-      }
-    ];
-  } else if (type === 'line') {
-    labels = MONTHS;
-    const metric1 = MONTHS.map(() => Math.floor(100000 + Math.random() * 400000));
-    const metric2 = MONTHS.map(() => Math.floor(50000 + Math.random() * 200000));
-    const metric3 = MONTHS.map(() => Math.floor(75000 + Math.random() * 300000));
-    datasets = [
-      {
-        label: 'Sales',
-        data: metric1,
-        borderColor: COLORS[0],
-        backgroundColor: COLORS[0] + '15',
-        borderWidth: 2.5,
-        tension: 0.35,
-        pointRadius: 4,
-        pointBackgroundColor: COLORS[0],
-        pointBorderWidth: 0,
-      },
-      {
-        label: 'Expenses',
-        data: metric2,
-        borderColor: COLORS[1],
-        backgroundColor: COLORS[1] + '15',
-        borderWidth: 2.5,
-        tension: 0.35,
-        pointRadius: 4,
-        pointBackgroundColor: COLORS[1],
-        pointBorderWidth: 0,
-      },
-      {
-        label: 'Profit',
-        data: metric3,
-        borderColor: COLORS[2],
-        backgroundColor: COLORS[2] + '15',
-        borderWidth: 2.5,
-        tension: 0.35,
-        pointRadius: 4,
-        pointBackgroundColor: COLORS[2],
-        pointBorderWidth: 0,
-      }
-    ];
   } else {
-    // Bar chart
-    labels = ['Q1', 'Q2', 'Q3', 'Q4', 'Q5', 'Q6'];
-    datasets = [
-      {
-        label: 'Target',
-        data: labels.map(() => Math.floor(200000 + Math.random() * 300000)),
-        backgroundColor: COLORS[1] + '99',
-        borderColor: COLORS[1],
-        borderWidth: 1,
-        tension: 0.3,
-      },
-      {
-        label: 'Actual',
-        data: labels.map(() => Math.floor(150000 + Math.random() * 400000)),
-        backgroundColor: COLORS[0] + '99',
-        borderColor: COLORS[0],
-        borderWidth: 1,
-        tension: 0.3,
-      }
-    ];
+    labels = pd.xLabels;
+    datasets = pd.seriesLabels.map((name, i) => {
+      const vals = pd.gen();
+      const isArea = type === 'area';
+      return {
+        label: name,
+        data: vals,
+        borderColor: COLORS[i],
+        backgroundColor: isArea ? makeGradient(ctx, COLORS[i]) : COLORS[i] + '99',
+        fill: isArea,
+        tension: 0.35,
+        borderWidth: type === 'bar' ? 1 : 2.5,
+        pointBackgroundColor: COLORS[i],
+        pointRadius: type === 'bar' ? 0 : 3,
+      };
+    });
   }
 
-  const chartConfig = {
-    type: type === 'area' ? 'line' : type,
+  const chartType = type === 'area' ? 'line' : type;
+  state.charts.main = state.mainChart = new Chart(ctx, {
+    type: chartType,
     data: { labels, datasets },
     options: {
       ...chartDefaults(),
       animation: { duration: 800, easing: 'easeInOutQuart' },
       ...(type === 'pie' && {
-        responsive: true,
-        maintainAspectRatio: false,
         plugins: {
           legend: { position: 'right', labels: { color: '#7a8ba3', font: { family: 'DM Mono', size: 10 }, boxWidth: 10, padding: 8 } },
         }
       })
     }
-  };
-
-  state.mainChart = new Chart(ctx, chartConfig);
+  });
 }
 
 function renderPieChart() {
@@ -737,27 +702,27 @@ function renderTopProductsTable() {
 // Each page defines exactly which function renders to which canvas slot
 const PAGE_LAYOUTS = [
   {
-    // Page 0 — Overview: bar main + doughnut + monthly line + table + category bar
+    // Page 0 — Overview
     titles: ['Category Breakdown', 'Monthly Trend', 'Top Products', 'Sales by Category'],
-    main:   renderMainChart,
+    main:   () => renderMainChart(0),
     chart1: renderPieChart,
     chart2: renderTrendChart,
     chart3: renderTopProductsTable,
     chart4: renderOverviewExtra,
   },
   {
-    // Page 1 — Revenue: area main + scatter + quarterly line + region bar + product mix
+    // Page 1 — Revenue
     titles: ['Revenue vs Units', 'Quarterly Revenue', 'Revenue by Region', 'Product Mix'],
-    main:   renderMainAreaChart,
+    main:   () => renderMainChart(1),
     chart1: renderRevenueScatter,
     chart2: renderRevenueLineChart,
     chart3: renderRevenueBarChart,
     chart4: renderRevenueExtra,
   },
   {
-    // Page 2 — Performance: radar main + bubble + grouped bar + trend line + score radar
+    // Page 2 — Performance
     titles: ['Performance Metrics', 'Task Comparison', 'Trend Analysis', 'Score Radar'],
-    main:   renderPerformanceRadar,
+    main:   () => renderMainChart(2),
     chart1: renderPerformanceBubble,
     chart2: renderPerformanceBarCompare,
     chart3: renderPerformanceLine,
@@ -769,6 +734,10 @@ function renderPageCharts(page) {
   destroyAllCharts();
   hideMiniPlaceholders();
   const layout = PAGE_LAYOUTS[page % PAGE_LAYOUTS.length];
+
+  // Sync dropdown to this page's saved chart type
+  const sel = document.getElementById('chart-type-select');
+  sel.value = state.pageChartTypes[page] || 'bar';
 
   // Update all four secondary card titles
   document.querySelectorAll('.mini-title').forEach((el, i) => {
@@ -1216,8 +1185,11 @@ function renderPerformanceLine() {
 }
 
 /* Chart type switcher */
-document.getElementById('chart-type-select').addEventListener('change', () => {
-  if (state.datasetLoaded) renderMainAreaChart();
+document.getElementById('chart-type-select').addEventListener('change', (e) => {
+  // Save the selected type only for the current page
+  while (state.pageChartTypes.length <= currentPage) state.pageChartTypes.push('bar');
+  state.pageChartTypes[currentPage] = e.target.value;
+  if (state.datasetLoaded) renderPageCharts(currentPage);
 });
 
 /* Refresh */

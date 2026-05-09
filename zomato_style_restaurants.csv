@@ -1,0 +1,1001 @@
+restaurant_id,name,online_order,book_table,rating,votes,location,rest_type,cuisines,approx_cost_for_two,listed_in_type,listed_in_city
+R10000,Mughal Express  Express,Yes,Yes,3.2/5,6082,Marathahalli,Casual Dining,"Punjabi, Kerala",850,Cafes,Marathahalli
+R10001,North Square,No,Yes,3.6/5,886,Brigade Road,Takeaway,Rolls,600,Pubs and bars,Brigade Road
+R10002,Royal Story,Yes,No,3.1/5,1486,Ulsoor,Pub,Beverages,3050,Pubs and bars,Ulsoor
+R10003,Tandoori Cafe  Premium,Yes,No,3.0/5,297,JP Nagar,Delivery,Thai,550,Drinks & nightlife,JP Nagar
+R10004,Masala Kitchen,No,No,3.1/5,875,Malleshwaram,"Pub, Fine Dining",Continental,450,Drinks & nightlife,Malleshwaram
+R10005,Chettinad Bistro,Yes,No,3.5/5,377,HSR Layout,Cafe,"Japanese, Andhra, Chinese",450,Dine-out,HSR Layout
+R10006,Curry Point,Yes,No,3.7/5,461,JP Nagar,Food Court,"Desserts, BBQ, Burgers",350,Pubs and bars,JP Nagar
+R10007,Mughal Dhaba,Yes,Yes,4.5/5,2177,Domlur,Casual Dining,Mexican,1600,Cafes,Domlur
+R10008,Royal Bowl,No,Yes,3.9/5,530,Hebbal,Lounge,"Japanese, Biryani, Bakery",750,Drinks & nightlife,Hebbal
+R10009,Biryani Cafe,Yes,No,2.9/5,2844,Yelahanka,Bar,Chinese,900,Cafes,Yelahanka
+R10010,Urban Kitchen,Yes,No,4.6/5,2343,Marathahalli,"Sweet Shop, Takeaway",Italian,1000,Desserts,Marathahalli
+R10011,South Bar,Yes,No,4.7/5,1394,HSR Layout,Delivery,"Continental, Japanese",300,Cafes,HSR Layout
+R10012,Red Junction,No,No,4.5/5,973,Bellandur,Beverage Shop,"South Indian, Mughlai",450,Delivery,Bellandur
+R10013,Lotus Bar  Special,Yes,No,2.7/5,244,Hebbal,Bakery,Bengali,750,Buffet,Hebbal
+R10014,Madras Junction,Yes,Yes,4.4/5,2376,Domlur,Pub,"BBQ, Cafe",2050,Drinks & nightlife,Domlur
+R10015,Sizzling Court  Classic,Yes,No,3.6/5,12677,Yelahanka,"Quick Bites, Lounge",Desserts,450,Buffet,Yelahanka
+R10016,Garden Bowl,Yes,No,4.5/5,37,Hebbal,Pub,Momos,350,Buffet,Hebbal
+R10017,Golden Point  Express,Yes,No,3.7/5,1086,Electronic City,"Beverage Shop, Casual Dining",Japanese,1200,Buffet,Electronic City
+R10018,Masala Hub,Yes,No,4.0/5,615,Church Street,Cafe,"South Indian, Beverages",500,Delivery,Church Street
+R10019,Punjab Spot  & Co,Yes,No,3.8/5,638,Marathahalli,"Sweet Shop, Kiosk",Japanese,300,Pubs and bars,Marathahalli
+R10020,Lotus Bistro,No,No,4.6/5,1932,Banashankari,Beverage Shop,"Fast Food, North Indian, Hyderabadi",450,Delivery,Banashankari
+R10021,Curry Palace,Yes,No,4.4/5,477,Electronic City,Dessert Parlor,Andhra,600,Desserts,Electronic City
+R10022,Awadhi Corner  Gourmet,Yes,Yes,4.1/5,812,Whitefield,"Kiosk, Bakery","Hyderabadi, Rolls",450,Dine-out,Whitefield
+R10023,Biryani Spot,Yes,No,3.1/5,1557,JP Nagar,Dessert Parlor,"Healthy Food, North Indian",550,Desserts,JP Nagar
+R10024,Green Square,Yes,No,4.1/5,700,MG Road,Pub,"Chinese, Healthy Food",2050,Drinks & nightlife,MG Road
+R10025,Biryani Bowl,Yes,Yes,2.6/5,303,Frazer Town,Food Court,"American, Thai",350,Pubs and bars,Frazer Town
+R10026,Red Express,Yes,No,2.8/5,502,Banashankari,Lounge,"Burgers, Momos",450,Pubs and bars,Banashankari
+R10027,Lotus Point,Yes,No,3.4/5,1140,Sarjapur Road,Delivery,Chinese,950,Delivery,Sarjapur Road
+R10028,Masala Court,Yes,Yes,3.9/5,1360,Rajajinagar,Beverage Shop,"Momos, Burgers",700,Pubs and bars,Rajajinagar
+R10029,Garden Square,Yes,No,4.3/5,1721,Cunningham Road,Bar,"American, Fast Food, Desserts",500,Desserts,Cunningham Road
+R10030,Masala Spot,Yes,Yes,3.7/5,1618,Richmond Town,Pub,"Rolls, Mediterranean",450,Desserts,Richmond Town
+R10031,Masala Affair,Yes,No,3.7/5,1731,Whitefield,Food Court,"Mexican, Fast Food",900,Pubs and bars,Whitefield
+R10032,Spice Bowl,Yes,No,4.3/5,1054,JP Nagar,Food Court,"Burgers, Healthy Food, Mughlai",2000,Dine-out,JP Nagar
+R10033,Spice Dhaba,No,No,3.6/5,2430,Frazer Town,Food Court,"Rolls, Hyderabadi, Andhra",1200,Delivery,Frazer Town
+R10034,Bengali Bistro,Yes,No,NEW,13,Bellandur,Bakery,"Healthy Food, Mediterranean",850,Cafes,Bellandur
+R10035,Golden Corner,Yes,No,3.1/5,1104,Marathahalli,"Quick Bites, Dessert Parlor","Fast Food, Burgers, Mediterranean",650,Delivery,Marathahalli
+R10036,Spice Lounge,Yes,No,4.1/5,2446,Electronic City,Lounge,"Chinese, Fast Food, Pizza, Japanese",750,Drinks & nightlife,Electronic City
+R10037,Bombay Stop,Yes,Yes,3.8/5,1516,Sarjapur Road,Food Court,"Mexican, Punjabi",800,Delivery,Sarjapur Road
+R10038,Maharaja Express,Yes,No,4.5/5,789,Bellandur,Bar,"BBQ, Andhra, Beverages, Italian",1300,Cafes,Bellandur
+R10039,Coastal Treat,No,Yes,NEW,1,Hebbal,Cafe,"Burgers, American",350,Dine-out,Hebbal
+R10040,Biryani Lounge,Yes,No,3.9/5,12812,Richmond Town,Cafe,"Beverages, Chinese, Fast Food",300,Dine-out,Richmond Town
+R10041,Awadhi Center  Special,Yes,No,3.9/5,1761,Domlur,Food Court,Burgers,400,Delivery,Domlur
+R10042,Frontier Junction  2.0,Yes,Yes,3.7/5,1185,Ulsoor,"Quick Bites, Pub",Desserts,1250,Desserts,Ulsoor
+R10043,Tandoori Point  2.0,No,No,3.8/5,1264,Yelahanka,"Fine Dining, Quick Bites","Beverages, Punjabi",600,Dine-out,Yelahanka
+R10044,Bengali Lounge,Yes,No,4.2/5,2361,Koramangala,"Pub, Beverage Shop",South Indian,1250,Desserts,Koramangala
+R10045,Madras Stop,Yes,No,3.9/5,378,Rajajinagar,Pub,Mughlai,450,Delivery,Rajajinagar
+R10046,Frontier Cafe,Yes,No,4.3/5,2112,Koramangala,Lounge,"South Indian, Biryani",650,Drinks & nightlife,Koramangala
+R10047,North Kitchen  Special,Yes,No,3.7/5,123,Domlur,"Food Court, Cafe","North Indian, Street Food",550,Pubs and bars,Domlur
+R10048,Lotus Express,Yes,No,3.4/5,1981,Marathahalli,Cafe,"Bakery, Andhra",750,Pubs and bars,Marathahalli
+R10049,Urban Plate,No,No,3.8/5,15,MG Road,"Bar, Pub","Continental, Mediterranean",800,Delivery,MG Road
+R10050,Bengali Point,No,No,3.1/5,14701,Bellandur,"Sweet Shop, Takeaway","Hyderabadi, Seafood",1250,Desserts,Bellandur
+R10051,Royal Hub,Yes,No,4.5/5,2159,Koramangala,"Takeaway, Beverage Shop","Continental, Chinese",800,Delivery,Koramangala
+R10052,Awadhi Place,Yes,No,4.5/5,2003,Indiranagar,Delivery,"Bakery, Beverages",4500,Desserts,Indiranagar
+R10053,Tandoori Stop,Yes,Yes,-,10,Indiranagar,Bakery,"Fast Food, BBQ",550,Cafes,Indiranagar
+R10054,The Junction,Yes,No,3.6/5,956,Electronic City,Pub,Seafood,800,Drinks & nightlife,Electronic City
+R10055,Bengali Treat  Premium,No,No,3.4/5,1580,HSR Layout,Bar,"Beverages, Punjabi",450,Delivery,HSR Layout
+R10056,Spice Square,No,No,3.9/5,1177,Marathahalli,Bakery,Biryani,750,Drinks & nightlife,Marathahalli
+R10057,Biryani Bar  Premium,No,Yes,3.9/5,2214,Church Street,Kiosk,Mughlai,450,Pubs and bars,Church Street
+R10058,Biryani Story,No,No,4.0/5,929,Cunningham Road,Takeaway,"Seafood, Street Food, Mexican, Chinese",1200,Delivery,Cunningham Road
+R10059,Bengali Express,Yes,No,4.0/5,962,Domlur,"Lounge, Bakery","Fast Food, Kerala, Chinese, Healthy Food",800,Drinks & nightlife,Domlur
+R10060,South Express,Yes,No,3.7/5,560,Church Street,Food Court,"Street Food, Japanese",750,Desserts,Church Street
+R10061,Mughal Express,Yes,No,3.9/5,972,HSR Layout,"Bakery, Lounge","Kerala, Mexican, South Indian, Thai",500,Pubs and bars,HSR Layout
+R10062,Blue Bar  Deluxe,Yes,No,NEW,10,Marathahalli,"Sweet Shop, Bar",Healthy Food,1250,Dine-out,Marathahalli
+R10063,Punjab Bowl,Yes,No,NEW,4,BTM Layout,Sweet Shop,Hyderabadi,1550,Buffet,BTM Layout
+R10064,Coastal Bowl,Yes,No,4.3/5,470,Bellandur,Bakery,"Italian, Mediterranean",700,Drinks & nightlife,Bellandur
+R10065,Green Spot,Yes,No,3.2/5,2013,Banashankari,Quick Bites,"Continental, Chinese",450,Desserts,Banashankari
+R10066,Awadhi Corner  Special,Yes,Yes,4.2/5,2263,Jayanagar,Kiosk,Cafe,1150,Desserts,Jayanagar
+R10067,Golden Express,Yes,No,3.6/5,4082,Cunningham Road,"Sweet Shop, Cafe","Bengali, Street Food",700,Desserts,Cunningham Road
+R10068,Coastal Spot,Yes,No,3.8/5,1284,Yelahanka,Cafe,"Fast Food, Rolls",450,Buffet,Yelahanka
+R10069,Silver Plate,No,No,3.3/5,112,Richmond Town,"Dessert Parlor, Casual Dining",Punjabi,1300,Delivery,Richmond Town
+R10070,Spice Treat,Yes,No,3.3/5,11191,Jayanagar,Fine Dining,"Mexican, Beverages",900,Buffet,Jayanagar
+R10071,Cafe Treat,Yes,Yes,3.4/5,887,HSR Layout,Quick Bites,Hyderabadi,800,Buffet,HSR Layout
+R10072,Maharaja Cafe,Yes,No,3.5/5,1051,HSR Layout,Food Court,"Continental, Thai",750,Dine-out,HSR Layout
+R10073,Bengali Spot,Yes,No,NEW,0,Banashankari,"Beverage Shop, Bakery","Bengali, Thai",850,Delivery,Banashankari
+R10074,The Center,Yes,No,3.3/5,327,MG Road,"Delivery, Bakery","Chinese, BBQ, Kerala",400,Pubs and bars,MG Road
+R10075,Coastal Palace,No,No,4.0/5,813,BTM Layout,"Pub, Quick Bites",Burgers,650,Pubs and bars,BTM Layout
+R10076,Chettinad Square,No,No,4.3/5,623,Bellandur,Dessert Parlor,"Bengali, South Indian, Mexican",800,Desserts,Bellandur
+R10077,North Kitchen  Express,Yes,No,3.3/5,2081,Yelahanka,Sweet Shop,"South Indian, Mediterranean, Bakery",1250,Delivery,Yelahanka
+R10078,Awadhi Lounge,No,No,4.0/5,14093,Banashankari,"Lounge, Kiosk","Mexican, Bakery",450,Pubs and bars,Banashankari
+R10079,Green Stop,Yes,Yes,3.8/5,2473,Brigade Road,Pub,Mexican,450,Cafes,Brigade Road
+R10080,Biryani Point,No,No,3.7/5,13484,Rajajinagar,Casual Dining,"Mughlai, Biryani",450,Cafes,Rajajinagar
+R10081,Maharaja Hub  Express,No,Yes,3.0/5,8017,Residency Road,Bar,"Mughlai, Healthy Food",950,Drinks & nightlife,Residency Road
+R10082,North Kitchen,Yes,No,3.8/5,2192,Bellandur,"Delivery, Bakery","Bengali, Mediterranean",800,Pubs and bars,Bellandur
+R10083,Hyderabadi Corner,No,No,3.3/5,10373,Church Street,Quick Bites,"BBQ, Rolls, Italian",550,Delivery,Church Street
+R10084,North Corner  Classic,Yes,No,4.3/5,1628,Marathahalli,Quick Bites,"North Indian, Cafe",2100,Pubs and bars,Marathahalli
+R10085,Cafe Hub  Original,Yes,Yes,3.6/5,26,Koramangala,Beverage Shop,Pizza,650,Buffet,Koramangala
+R10086,Silver Dhaba  & Co,Yes,No,4.6/5,2449,Frazer Town,Delivery,"Beverages, Japanese, North Indian",750,Dine-out,Frazer Town
+R10087,South Treat,Yes,No,4.5/5,2083,Sarjapur Road,Takeaway,"South Indian, Kerala, Thai",3100,Drinks & nightlife,Sarjapur Road
+R10088,Spice Palace,Yes,No,3.8/5,186,Brigade Road,"Cafe, Beverage Shop","Mediterranean, Punjabi, American",950,Buffet,Brigade Road
+R10089,Sizzling Bar  Deluxe,Yes,Yes,NEW,9,Sarjapur Road,Beverage Shop,"Desserts, South Indian",1250,Delivery,Sarjapur Road
+R10090,Coastal Kitchen,Yes,Yes,3.4/5,1806,Malleshwaram,Cafe,"American, Mexican",2100,Pubs and bars,Malleshwaram
+R10091,Urban Story,Yes,No,4.2/5,1215,Domlur,"Cafe, Food Court","Mediterranean, South Indian",1000,Dine-out,Domlur
+R10092,South Plate,No,Yes,4.1/5,2106,Richmond Town,Casual Dining,Andhra,850,Buffet,Richmond Town
+R10093,Cafe Junction  Premium,Yes,No,NEW,4,Richmond Town,Bakery,"Burgers, Chinese",800,Desserts,Richmond Town
+R10094,Masala Stop  & Co,Yes,Yes,4.4/5,1832,Domlur,Kiosk,"Biryani, Italian, Continental, Rolls",250,Drinks & nightlife,Domlur
+R10095,North Junction,No,No,4.4/5,2257,MG Road,"Food Court, Kiosk","Kerala, Mughlai, Seafood, Mexican",700,Cafes,MG Road
+R10096,Green Hub  Original,Yes,No,3.1/5,9023,Ulsoor,"Lounge, Takeaway","Healthy Food, Bengali, Chinese",450,Drinks & nightlife,Ulsoor
+R10097,Urban Bar,Yes,Yes,3.6/5,2412,BTM Layout,Kiosk,"Healthy Food, Italian, BBQ",400,Cafes,BTM Layout
+R10098,Masala Place  Special,No,No,3.6/5,1245,Whitefield,Cafe,"Bengali, Continental",450,Pubs and bars,Whitefield
+R10099,Lotus Square,Yes,No,3.7/5,868,Rajajinagar,Casual Dining,"Kerala, Street Food",600,Desserts,Rajajinagar
+R10100,Maharaja Spot,Yes,No,3.4/5,593,Ulsoor,Beverage Shop,"Thai, Continental",1200,Delivery,Ulsoor
+R10101,Maharaja Bar  Original,Yes,Yes,3.9/5,1717,JP Nagar,"Kiosk, Bar","Biryani, Burgers, Mughlai",650,Desserts,JP Nagar
+R10102,Garden Dhaba,Yes,No,3.7/5,1157,Frazer Town,Dessert Parlor,"Rolls, Italian",600,Drinks & nightlife,Frazer Town
+R10103,Coastal Cafe,Yes,No,3.7/5,306,Banashankari,"Dessert Parlor, Beverage Shop","Hyderabadi, Andhra, Italian, Continental",2950,Delivery,Banashankari
+R10104,Green Court,Yes,Yes,3.9/5,1369,Sarjapur Road,Bar,"Continental, Cafe, Bakery",750,Desserts,Sarjapur Road
+R10105,Awadhi Story,Yes,No,3.8/5,2310,Koramangala,Pub,Japanese,700,Dine-out,Koramangala
+R10106,Bombay Plate,No,No,3.5/5,1562,Richmond Town,Bar,"Italian, Biryani, North Indian, Mediterranean",550,Desserts,Richmond Town
+R10107,Sizzling Affair,No,No,3.6/5,260,Sarjapur Road,Bakery,"American, BBQ, Thai, Cafe",1950,Dine-out,Sarjapur Road
+R10108,Masala Point,No,No,3.5/5,1014,MG Road,Dessert Parlor,"Punjabi, Biryani, American",600,Dine-out,MG Road
+R10109,Lotus Story  & Co,Yes,No,3.6/5,1418,BTM Layout,Dessert Parlor,"Chinese, Mexican, Bakery, Mediterranean",850,Cafes,BTM Layout
+R10110,Punjab Point  Special,Yes,Yes,3.8/5,2180,Marathahalli,Takeaway,"American, Italian",950,Buffet,Marathahalli
+R10111,Bengali Treat,No,No,4.5/5,1181,Frazer Town,Sweet Shop,Bengali,350,Cafes,Frazer Town
+R10112,Royal Cafe,Yes,No,4.2/5,2473,Brigade Road,Pub,"American, Momos",1950,Delivery,Brigade Road
+R10113,Punjab Express,No,No,-,10,MG Road,Sweet Shop,Andhra,1450,Pubs and bars,MG Road
+R10114,South Corner,Yes,Yes,3.9/5,8784,Marathahalli,Dessert Parlor,"Beverages, Bengali, Pizza, North Indian",600,Drinks & nightlife,Marathahalli
+R10115,Maharaja Kitchen,Yes,Yes,4.5/5,485,MG Road,Delivery,Continental,650,Drinks & nightlife,MG Road
+R10116,Awadhi Palace,Yes,No,3.2/5,899,Richmond Town,"Beverage Shop, Sweet Shop",Mediterranean,800,Buffet,Richmond Town
+R10117,Lotus Square  Special,No,No,4.1/5,846,Bellandur,Lounge,"South Indian, Mediterranean",300,Desserts,Bellandur
+R10118,Chettinad Kitchen,Yes,No,NEW,8,Koramangala,"Bar, Quick Bites",Mexican,900,Buffet,Koramangala
+R10119,Lotus Lounge  Classic,Yes,Yes,3.4/5,1726,Malleshwaram,Kiosk,"Thai, Chinese, Hyderabadi, Rolls",800,Buffet,Malleshwaram
+R10120,The Point,Yes,No,4.4/5,2235,Malleshwaram,"Delivery, Fine Dining","Desserts, Biryani",2000,Buffet,Malleshwaram
+R10121,Silver House  & Co,Yes,Yes,3.7/5,204,Indiranagar,Delivery,"Burgers, Rolls",1250,Dine-out,Indiranagar
+R10122,Golden Square,Yes,No,4.3/5,910,Electronic City,Bar,"Bakery, Mughlai, Kerala",850,Buffet,Electronic City
+R10123,Coastal Stop,No,No,4.4/5,1546,Hebbal,Beverage Shop,Rolls,850,Buffet,Hebbal
+R10124,Bengali Corner  Deluxe,Yes,No,3.4/5,8679,Richmond Town,Casual Dining,"Biryani, Seafood, Burgers",750,Desserts,Richmond Town
+R10125,Punjab Court,No,No,4.2/5,1966,Ulsoor,Delivery,"Fast Food, Street Food",600,Desserts,Ulsoor
+R10126,North Point,Yes,No,4.1/5,1316,Church Street,Casual Dining,"Fast Food, Pizza",450,Dine-out,Church Street
+R10127,South Dhaba  Premium,Yes,No,3.0/5,1387,Bellandur,"Pub, Food Court","Mughlai, Pizza",1250,Cafes,Bellandur
+R10128,Golden Point,No,No,4.7/5,203,Rajajinagar,Pub,Punjabi,400,Dine-out,Rajajinagar
+R10129,North Palace  Gourmet,No,No,NEW,13,Koramangala,Food Court,Beverages,150,Pubs and bars,Koramangala
+R10130,Lotus Treat  & Co,Yes,No,4.0/5,1456,Malleshwaram,Takeaway,"Fast Food, Punjabi",350,Drinks & nightlife,Malleshwaram
+R10131,Red Stop,Yes,No,4.1/5,2052,Frazer Town,"Bar, Beverage Shop","Momos, BBQ, Bakery, South Indian",300,Delivery,Frazer Town
+R10132,Royal Junction,Yes,No,3.8/5,5894,Yelahanka,Beverage Shop,"Thai, Bakery, Chinese",550,Dine-out,Yelahanka
+R10133,Blue Cafe,Yes,No,3.7/5,9661,Marathahalli,"Bakery, Bar","Andhra, Thai, Burgers",600,Pubs and bars,Marathahalli
+R10134,North Lounge  Special,No,No,3.6/5,356,MG Road,"Food Court, Quick Bites",Continental,550,Drinks & nightlife,MG Road
+R10135,Hyderabadi Court,Yes,No,4.0/5,1770,Hebbal,Quick Bites,Mexican,800,Pubs and bars,Hebbal
+R10136,Hyderabadi House  Classic,No,No,3.9/5,999,JP Nagar,Cafe,Beverages,550,Buffet,JP Nagar
+R10137,The Bistro  Express,Yes,Yes,3.3/5,805,BTM Layout,Takeaway,"Andhra, Thai",1300,Desserts,BTM Layout
+R10138,Masala Bistro,No,No,3.3/5,827,JP Nagar,"Bakery, Dessert Parlor","Kerala, American, Bengali",1300,Desserts,JP Nagar
+R10139,Curry Cafe,No,Yes,3.8/5,1895,Jayanagar,Dessert Parlor,"Chinese, Healthy Food, Rolls",1150,Drinks & nightlife,Jayanagar
+R10140,Bombay Hub,Yes,No,3.7/5,307,Domlur,Takeaway,"Bakery, Rolls",900,Pubs and bars,Domlur
+R10141,Coastal Place,Yes,No,3.5/5,186,Frazer Town,Takeaway,"Cafe, Seafood, Japanese, Italian",300,Cafes,Frazer Town
+R10142,Madras Story,Yes,No,3.4/5,2415,BTM Layout,Casual Dining,"Beverages, Japanese",2000,Buffet,BTM Layout
+R10143,Blue Story  Express,Yes,No,4.5/5,1858,MG Road,Food Court,Rolls,500,Drinks & nightlife,MG Road
+R10144,Green Treat,No,No,4.3/5,1751,Marathahalli,"Pub, Cafe",Hyderabadi,500,Drinks & nightlife,Marathahalli
+R10145,Awadhi Affair,Yes,Yes,3.5/5,2369,Hebbal,Bakery,Italian,450,Dine-out,Hebbal
+R10146,Mughal Court,Yes,No,2.9/5,711,Ulsoor,"Kiosk, Bar","Hyderabadi, Continental",550,Delivery,Ulsoor
+R10147,Tandoori Treat,Yes,No,3.3/5,2206,Frazer Town,"Cafe, Lounge",Beverages,450,Pubs and bars,Frazer Town
+R10148,North Center  Premium,No,No,4.1/5,2305,Bellandur,Fine Dining,"Healthy Food, Mediterranean",700,Dine-out,Bellandur
+R10149,Spice Bowl  Express,Yes,No,3.9/5,2097,HSR Layout,Lounge,"Mexican, Street Food, Healthy Food",1150,Dine-out,HSR Layout
+R10150,Punjab Bistro  Deluxe,Yes,No,3.2/5,361,HSR Layout,"Delivery, Kiosk","Bengali, Punjabi, Mexican",1450,Cafes,HSR Layout
+R10151,Awadhi Hub,No,No,3.6/5,1203,Electronic City,"Lounge, Pub","Continental, Burgers, Seafood",500,Delivery,Electronic City
+R10152,Red Stop  2.0,Yes,No,3.6/5,1613,Yelahanka,Pub,"Mediterranean, Chinese",900,Desserts,Yelahanka
+R10153,Madras Story  Premium,Yes,No,3.9/5,1882,Ulsoor,Quick Bites,"Thai, Biryani, Japanese",1150,Delivery,Ulsoor
+R10154,Masala Dhaba,Yes,No,3.6/5,12759,Banashankari,Kiosk,"Mediterranean, North Indian, Japanese",400,Drinks & nightlife,Banashankari
+R10155,Biryani Treat,No,Yes,3.4/5,217,MG Road,"Sweet Shop, Delivery","Chinese, Punjabi",250,Desserts,MG Road
+R10156,Urban Hub,Yes,No,NEW,10,HSR Layout,"Takeaway, Food Court",Chinese,350,Drinks & nightlife,HSR Layout
+R10157,Green Express  Premium,No,Yes,3.2/5,550,Richmond Town,Lounge,"Andhra, Kerala",450,Drinks & nightlife,Richmond Town
+R10158,Punjab Stop,No,No,4.0/5,509,Malleshwaram,Takeaway,"Continental, Fast Food",500,Cafes,Malleshwaram
+R10159,Bengali Center,Yes,No,3.6/5,1240,Domlur,Food Court,"Kerala, South Indian",1250,Desserts,Domlur
+R10160,Hyderabadi Express  Gourmet,Yes,No,NEW,11,Brigade Road,Beverage Shop,"Japanese, Mexican, Street Food",850,Pubs and bars,Brigade Road
+R10161,Urban House,Yes,No,3.5/5,2057,Rajajinagar,"Quick Bites, Pub","Andhra, Continental",600,Buffet,Rajajinagar
+R10162,Madras Affair,Yes,No,4.0/5,275,Rajajinagar,"Beverage Shop, Delivery",Chinese,2000,Desserts,Rajajinagar
+R10163,Awadhi Center  2.0,Yes,No,4.4/5,1066,BTM Layout,"Beverage Shop, Dessert Parlor","Italian, Burgers, Momos",150,Delivery,BTM Layout
+R10164,Madras Junction  Gourmet,Yes,No,3.6/5,2326,JP Nagar,Quick Bites,"Hyderabadi, Pizza, Italian",350,Buffet,JP Nagar
+R10165,Red House  Original,Yes,No,4.7/5,1722,Marathahalli,Food Court,"Healthy Food, Chinese",700,Dine-out,Marathahalli
+R10166,Frontier Kitchen  Special,No,No,4.0/5,1161,MG Road,Lounge,"Mexican, Biryani",600,Drinks & nightlife,MG Road
+R10167,Awadhi Bowl,Yes,No,4.5/5,1009,Rajajinagar,Lounge,"Healthy Food, Punjabi",1600,Buffet,Rajajinagar
+R10168,Silver Spot,No,No,3.3/5,1724,Indiranagar,"Cafe, Food Court",South Indian,1950,Drinks & nightlife,Indiranagar
+R10169,Garden Palace,No,No,3.3/5,260,BTM Layout,Dessert Parlor,"Bakery, Seafood, Thai",1000,Delivery,BTM Layout
+R10170,North Plate  Deluxe,Yes,No,4.2/5,1846,Rajajinagar,Bakery,"Biryani, Mediterranean, Beverages, Desserts",1500,Cafes,Rajajinagar
+R10171,Sizzling Place,Yes,No,4.3/5,205,Electronic City,"Cafe, Casual Dining","Rolls, Mediterranean, Street Food, Pizza",700,Desserts,Electronic City
+R10172,Tandoori Hub,No,No,3.7/5,1529,Frazer Town,Bar,Healthy Food,200,Cafes,Frazer Town
+R10173,Garden Stop,Yes,No,4.3/5,693,Rajajinagar,"Takeaway, Fine Dining",Hyderabadi,600,Cafes,Rajajinagar
+R10174,Lotus Treat  Original,No,Yes,3.9/5,1213,Hebbal,Quick Bites,Continental,550,Drinks & nightlife,Hebbal
+R10175,Green Point,No,No,2.7/5,2062,Electronic City,Bakery,"North Indian, Momos",1300,Buffet,Electronic City
+R10176,Green Lounge,No,No,3.9/5,992,Cunningham Road,Delivery,"Seafood, Thai",550,Cafes,Cunningham Road
+R10177,Maharaja Square,No,No,3.4/5,587,Jayanagar,"Sweet Shop, Fine Dining","Mughlai, American",200,Cafes,Jayanagar
+R10178,Awadhi Bowl  Original,Yes,No,4.3/5,731,Brigade Road,Cafe,"Bakery, Continental",1300,Buffet,Brigade Road
+R10179,Hyderabadi Square  Express,Yes,No,3.4/5,1304,Hebbal,Kiosk,"Mexican, Fast Food",950,Desserts,Hebbal
+R10180,Sizzling Square,No,No,NEW,10,Domlur,Bar,American,350,Cafes,Domlur
+R10181,Coastal Court  & Co,No,No,3.4/5,51,Marathahalli,Bakery,Italian,900,Desserts,Marathahalli
+R10182,North Story,Yes,No,3.1/5,2372,Richmond Town,Fine Dining,Rolls,200,Delivery,Richmond Town
+R10183,Curry Express  2.0,No,Yes,4.5/5,386,Domlur,"Food Court, Casual Dining","Kerala, Mughlai",650,Cafes,Domlur
+R10184,Royal Express,No,No,3.1/5,1223,Indiranagar,Lounge,"Continental, South Indian, Mexican",200,Delivery,Indiranagar
+R10185,Blue Spot,Yes,Yes,3.6/5,340,HSR Layout,Takeaway,"Momos, Hyderabadi",450,Cafes,HSR Layout
+R10186,North Kitchen  Original,Yes,No,3.7/5,1413,Rajajinagar,"Bar, Delivery","Healthy Food, Thai",1150,Dine-out,Rajajinagar
+R10187,Frontier Lounge,Yes,No,3.6/5,147,Sarjapur Road,"Pub, Bar",Burgers,550,Cafes,Sarjapur Road
+R10188,Green Affair  Classic,Yes,No,4.2/5,1314,Whitefield,Lounge,"Cafe, Rolls",450,Pubs and bars,Whitefield
+R10189,Spice Place,Yes,No,4.3/5,2413,HSR Layout,"Bar, Sweet Shop",Beverages,1600,Desserts,HSR Layout
+R10190,Chettinad Center,Yes,No,3.4/5,1362,Indiranagar,"Kiosk, Dessert Parlor","North Indian, Cafe, Healthy Food",1300,Delivery,Indiranagar
+R10191,Blue Lounge,Yes,No,4.1/5,1819,Brigade Road,Takeaway,"Chinese, Biryani",450,Drinks & nightlife,Brigade Road
+R10192,Bombay Corner,No,No,3.5/5,2152,Koramangala,Kiosk,"Healthy Food, South Indian, Fast Food",200,Delivery,Koramangala
+R10193,Sizzling Affair  Original,Yes,No,3.8/5,1530,Banashankari,Beverage Shop,"Street Food, Mexican",600,Drinks & nightlife,Banashankari
+R10194,Blue Place,Yes,Yes,4.3/5,851,Rajajinagar,Beverage Shop,"Burgers, Hyderabadi, North Indian",750,Drinks & nightlife,Rajajinagar
+R10195,Maharaja Plate,No,No,3.2/5,1547,Banashankari,Fine Dining,"BBQ, Healthy Food",700,Buffet,Banashankari
+R10196,Madras Spot,No,No,3.6/5,1382,Frazer Town,Dessert Parlor,Punjabi,2100,Cafes,Frazer Town
+R10197,Cafe Corner,No,No,3.3/5,1314,Cunningham Road,Fine Dining,"Desserts, Bakery, Japanese, Thai",500,Dine-out,Cunningham Road
+R10198,Masala Story,Yes,No,3.5/5,701,Hebbal,Quick Bites,"Pizza, Desserts",950,Drinks & nightlife,Hebbal
+R10199,Garden Court,Yes,No,4.1/5,1362,Yelahanka,Beverage Shop,South Indian,1500,Desserts,Yelahanka
+R10200,Garden Affair,No,No,4.0/5,825,Yelahanka,"Fine Dining, Cafe","Punjabi, Mughlai",1150,Delivery,Yelahanka
+R10201,Mughal Treat,Yes,No,3.6/5,2365,Bellandur,"Sweet Shop, Quick Bites",Japanese,850,Desserts,Bellandur
+R10202,Bombay Cafe  Special,Yes,No,NEW,10,Residency Road,"Delivery, Casual Dining","Kerala, Pizza",450,Delivery,Residency Road
+R10203,Cafe Express,Yes,Yes,3.6/5,2447,Rajajinagar,"Cafe, Bakery","American, Mexican, Burgers, Biryani",300,Buffet,Rajajinagar
+R10204,Maharaja Bowl,Yes,No,4.6/5,1506,Indiranagar,Pub,Street Food,700,Drinks & nightlife,Indiranagar
+R10205,Royal Place  Original,Yes,No,3.6/5,1238,HSR Layout,Dessert Parlor,"Punjabi, Continental",500,Dine-out,HSR Layout
+R10206,Golden Center  & Co,No,No,3.1/5,2147,Church Street,"Dessert Parlor, Cafe",American,1450,Delivery,Church Street
+R10207,Maharaja House  & Co,No,No,4.3/5,419,Frazer Town,Dessert Parlor,South Indian,250,Pubs and bars,Frazer Town
+R10208,Royal Dhaba,Yes,No,4.1/5,4767,Richmond Town,Bakery,"Mediterranean, Andhra",500,Delivery,Richmond Town
+R10209,Blue Court  Classic,Yes,No,3.3/5,688,Ulsoor,"Beverage Shop, Cafe",Bakery,650,Cafes,Ulsoor
+R10210,Awadhi Cafe,Yes,No,3.9/5,540,Bellandur,Takeaway,"Chinese, Desserts",900,Drinks & nightlife,Bellandur
+R10211,Red Spot,No,No,4.2/5,395,Cunningham Road,Bakery,"Kerala, Thai",350,Buffet,Cunningham Road
+R10212,Bombay Lounge,Yes,No,3.4/5,211,Hebbal,Takeaway,"Chinese, Mediterranean, Seafood",700,Pubs and bars,Hebbal
+R10213,Bombay Bar,No,No,NEW,12,Rajajinagar,Lounge,Chinese,1300,Dine-out,Rajajinagar
+R10214,Bengali Affair,Yes,No,4.1/5,2462,Richmond Town,Fine Dining,Burgers,900,Delivery,Richmond Town
+R10215,Sizzling Express  2.0,Yes,No,3.4/5,1046,Jayanagar,Beverage Shop,"Mediterranean, Healthy Food",1300,Buffet,Jayanagar
+R10216,Silver Bistro  Gourmet,Yes,No,2.5/5,22,Indiranagar,Takeaway,"American, Bakery, BBQ",1250,Drinks & nightlife,Indiranagar
+R10217,Chettinad Treat,Yes,No,3.8/5,2069,Rajajinagar,"Kiosk, Food Court","Desserts, Thai, Cafe",2950,Pubs and bars,Rajajinagar
+R10218,Cafe Hub,No,No,4.3/5,2272,Jayanagar,Food Court,Mexican,2050,Drinks & nightlife,Jayanagar
+R10219,Sizzling Stop,Yes,No,3.2/5,1714,Hebbal,Beverage Shop,"North Indian, BBQ",300,Cafes,Hebbal
+R10220,Royal Spot  Express,No,Yes,4.2/5,1213,Hebbal,Beverage Shop,"Andhra, Rolls",950,Drinks & nightlife,Hebbal
+R10221,Mughal Point,Yes,No,3.2/5,197,Malleshwaram,Sweet Shop,"Cafe, Street Food, South Indian, North Indian",950,Dine-out,Malleshwaram
+R10222,Red Bar,No,No,3.1/5,797,JP Nagar,"Quick Bites, Cafe","Pizza, BBQ, Italian, Thai",300,Dine-out,JP Nagar
+R10223,Curry Hub  Express,Yes,No,3.6/5,1326,Residency Road,"Bar, Beverage Shop","American, Seafood",800,Buffet,Residency Road
+R10224,Green Place,Yes,Yes,3.3/5,381,Jayanagar,Bakery,"Biryani, Burgers",650,Dine-out,Jayanagar
+R10225,Blue Stop  Premium,Yes,No,4.1/5,168,Brigade Road,Sweet Shop,"Thai, Desserts, Street Food, Pizza",600,Dine-out,Brigade Road
+R10226,Green Corner,Yes,No,4.1/5,2208,Frazer Town,Pub,"Biryani, Rolls",900,Cafes,Frazer Town
+R10227,Bengali Place,No,No,3.7/5,14245,Brigade Road,Quick Bites,Seafood,500,Dine-out,Brigade Road
+R10228,Blue Bowl,Yes,No,3.6/5,29,Domlur,Food Court,"Punjabi, Rolls",200,Delivery,Domlur
+R10229,Urban Dhaba,Yes,No,4.0/5,2190,Cunningham Road,Sweet Shop,"Beverages, Kerala, Continental",600,Buffet,Cunningham Road
+R10230,Biryani Affair,No,No,3.5/5,909,Electronic City,Cafe,"Bengali, Rolls",150,Drinks & nightlife,Electronic City
+R10231,Bengali Junction  & Co,Yes,Yes,3.8/5,1467,Frazer Town,Dessert Parlor,"Momos, Biryani",450,Delivery,Frazer Town
+R10232,Awadhi Spot,Yes,No,3.8/5,1013,Ulsoor,"Takeaway, Dessert Parlor","Continental, Hyderabadi, Pizza",450,Desserts,Ulsoor
+R10233,North Palace,Yes,Yes,3.8/5,1154,BTM Layout,"Delivery, Dessert Parlor","Kerala, Chinese, Pizza",200,Pubs and bars,BTM Layout
+R10234,Madras Stop  Gourmet,Yes,No,3.7/5,2215,Residency Road,Takeaway,Burgers,800,Cafes,Residency Road
+R10235,North Corner,Yes,No,4.9/5,684,BTM Layout,Cafe,"Bengali, Hyderabadi",1550,Drinks & nightlife,BTM Layout
+R10236,Golden Lounge,Yes,No,3.9/5,2126,Church Street,Kiosk,"South Indian, Kerala",600,Pubs and bars,Church Street
+R10237,Golden Plate,Yes,No,4.5/5,323,Malleshwaram,"Delivery, Lounge","Healthy Food, Rolls",450,Dine-out,Malleshwaram
+R10238,Spice Corner,Yes,No,4.0/5,2470,HSR Layout,Takeaway,"Pizza, Italian, American",850,Cafes,HSR Layout
+R10239,South House  2.0,Yes,Yes,4.0/5,2349,JP Nagar,Cafe,"Thai, Andhra",2000,Drinks & nightlife,JP Nagar
+R10240,Golden Spot,No,No,3.5/5,1687,Yelahanka,"Cafe, Bar","Desserts, Mughlai",1000,Desserts,Yelahanka
+R10241,Awadhi Square  Classic,Yes,Yes,3.8/5,2070,BTM Layout,Cafe,"Andhra, South Indian",1500,Buffet,BTM Layout
+R10242,Bombay Spot  Gourmet,Yes,Yes,3.3/5,182,Rajajinagar,Sweet Shop,"Burgers, Thai",500,Desserts,Rajajinagar
+R10243,Cafe Plate,Yes,No,4.0/5,1678,Koramangala,"Sweet Shop, Casual Dining","Italian, BBQ",250,Drinks & nightlife,Koramangala
+R10244,Chettinad Plate  Special,Yes,No,3.8/5,2288,Church Street,Fine Dining,Beverages,650,Drinks & nightlife,Church Street
+R10245,Cafe Spot  Deluxe,Yes,No,3.3/5,1645,Hebbal,Pub,"Mughlai, Thai, Kerala",200,Pubs and bars,Hebbal
+R10246,Cafe Lounge,Yes,Yes,4.3/5,1646,Sarjapur Road,Bar,Burgers,1150,Desserts,Sarjapur Road
+R10247,Spice Affair,No,No,3.9/5,2096,Marathahalli,Pub,Fast Food,950,Buffet,Marathahalli
+R10248,Hyderabadi Cafe,Yes,No,3.6/5,2392,Electronic City,Delivery,"Thai, Bengali",250,Desserts,Electronic City
+R10249,Madras Express,Yes,No,4.7/5,1060,Yelahanka,Fine Dining,"Bengali, American, Burgers, Fast Food",1150,Drinks & nightlife,Yelahanka
+R10250,Bombay Express  Classic,Yes,No,3.3/5,2120,Ulsoor,"Delivery, Dessert Parlor",Hyderabadi,1000,Buffet,Ulsoor
+R10251,Coastal Affair,Yes,No,4.9/5,2048,Marathahalli,"Beverage Shop, Dessert Parlor",Biryani,1300,Cafes,Marathahalli
+R10252,Silver Express  & Co,Yes,No,3.7/5,1980,Brigade Road,Kiosk,"Rolls, Desserts, American",450,Desserts,Brigade Road
+R10253,Maharaja Square  Special,No,No,3.8/5,1617,Residency Road,Quick Bites,"Mediterranean, Cafe",900,Drinks & nightlife,Residency Road
+R10254,Punjab Cafe,Yes,No,3.8/5,1410,Bellandur,Takeaway,"Mexican, Rolls, Thai",550,Dine-out,Bellandur
+R10255,Cafe Square,No,No,4.4/5,1565,Cunningham Road,Sweet Shop,Japanese,800,Pubs and bars,Cunningham Road
+R10256,Bombay Dhaba  Gourmet,Yes,Yes,3.8/5,399,Brigade Road,Bakery,"Bakery, Seafood",500,Desserts,Brigade Road
+R10257,Tandoori Palace,No,Yes,4.8/5,719,MG Road,Pub,"Burgers, Pizza",500,Desserts,MG Road
+R10258,Awadhi Dhaba,No,No,3.2/5,1662,Whitefield,Bakery,Cafe,1000,Dine-out,Whitefield
+R10259,Mughal Cafe  Original,No,No,4.1/5,1849,JP Nagar,"Cafe, Food Court",Desserts,2000,Cafes,JP Nagar
+R10260,The Cafe  & Co,No,No,2.2/5,430,BTM Layout,Kiosk,"Beverages, Fast Food, Pizza",550,Cafes,BTM Layout
+R10261,Madras Treat  Premium,No,No,3.6/5,2219,Hebbal,Food Court,"Bengali, Andhra",650,Dine-out,Hebbal
+R10262,Mughal Stop,No,No,3.6/5,642,Koramangala,Sweet Shop,"Mexican, Beverages, American",650,Pubs and bars,Koramangala
+R10263,Bombay Dhaba  Classic,No,No,4.3/5,777,Hebbal,Delivery,Pizza,850,Cafes,Hebbal
+R10264,Curry Junction,Yes,No,3.6/5,2183,Rajajinagar,Quick Bites,Beverages,300,Dine-out,Rajajinagar
+R10265,North Plate,Yes,No,3.4/5,95,HSR Layout,Cafe,"Pizza, North Indian, Fast Food",200,Desserts,HSR Layout
+R10266,North Place,Yes,No,3.8/5,1930,Electronic City,"Beverage Shop, Casual Dining",Burgers,850,Pubs and bars,Electronic City
+R10267,North Bowl,Yes,No,3.6/5,858,Richmond Town,"Kiosk, Bakery",Pizza,200,Delivery,Richmond Town
+R10268,Bombay Stop  Premium,No,No,3.5/5,690,Yelahanka,Sweet Shop,South Indian,650,Drinks & nightlife,Yelahanka
+R10269,Urban Bowl  & Co,Yes,No,3.5/5,13060,BTM Layout,"Sweet Shop, Quick Bites",Fast Food,600,Pubs and bars,BTM Layout
+R10270,Garden Bar,Yes,No,4.6/5,2294,Ulsoor,Bar,Mexican,450,Delivery,Ulsoor
+R10271,Red Center,Yes,Yes,4.0/5,1083,Banashankari,Pub,"Pizza, Mughlai",1600,Pubs and bars,Banashankari
+R10272,Urban Spot,No,Yes,4.0/5,1683,HSR Layout,Pub,Healthy Food,2050,Pubs and bars,HSR Layout
+R10273,Royal Affair  Deluxe,Yes,No,4.1/5,2158,Yelahanka,Bakery,Punjabi,250,Drinks & nightlife,Yelahanka
+R10274,Bombay Junction,Yes,No,4.2/5,243,Electronic City,Food Court,Beverages,250,Dine-out,Electronic City
+R10275,Tandoori Express,Yes,Yes,3.0/5,737,Hebbal,Quick Bites,"Bengali, Mexican, Hyderabadi",650,Buffet,Hebbal
+R10276,The Treat,Yes,No,4.8/5,2258,Brigade Road,"Takeaway, Sweet Shop","Healthy Food, Pizza",550,Dine-out,Brigade Road
+R10277,Bengali Story  Original,Yes,No,3.4/5,4713,MG Road,Delivery,Cafe,300,Dine-out,MG Road
+R10278,Madras Point,Yes,Yes,3.7/5,1028,MG Road,Takeaway,"Biryani, Pizza",300,Pubs and bars,MG Road
+R10279,Bombay Treat,No,No,4.8/5,11941,Malleshwaram,Casual Dining,"Cafe, Mexican, Momos, Healthy Food",500,Pubs and bars,Malleshwaram
+R10280,Silver Bowl,No,No,4.4/5,1312,BTM Layout,Food Court,South Indian,850,Desserts,BTM Layout
+R10281,Silver Center,Yes,No,4.0/5,11862,Cunningham Road,Takeaway,Thai,750,Pubs and bars,Cunningham Road
+R10282,Bombay Cafe,Yes,No,4.6/5,1329,Yelahanka,Pub,"Mexican, Biryani",500,Pubs and bars,Yelahanka
+R10283,Awadhi Bar,Yes,No,4.2/5,643,Whitefield,Casual Dining,Andhra,2100,Buffet,Whitefield
+R10284,Masala Place,Yes,No,3.9/5,1064,Domlur,"Cafe, Food Court","North Indian, Thai",700,Delivery,Domlur
+R10285,The Kitchen  Gourmet,Yes,No,4.4/5,1116,Richmond Town,Quick Bites,Rolls,1450,Cafes,Richmond Town
+R10286,Tandoori Court,Yes,Yes,3.1/5,167,Sarjapur Road,Fine Dining,"Mughlai, North Indian",600,Delivery,Sarjapur Road
+R10287,Mughal Dhaba  Special,Yes,Yes,3.5/5,125,Electronic City,Bakery,"Hyderabadi, Continental, Chinese",950,Desserts,Electronic City
+R10288,Maharaja Square  Express,No,No,4.2/5,833,MG Road,Kiosk,"Continental, Japanese",4550,Drinks & nightlife,MG Road
+R10289,Masala Junction,No,Yes,4.3/5,125,Rajajinagar,"Dessert Parlor, Fine Dining","Healthy Food, Momos, Kerala",2100,Cafes,Rajajinagar
+R10290,Silver Affair  2.0,Yes,No,3.3/5,950,Church Street,Sweet Shop,"BBQ, Rolls",800,Cafes,Church Street
+R10291,Red Cafe,Yes,Yes,NEW,0,Electronic City,"Delivery, Food Court","Biryani, Burgers",400,Desserts,Electronic City
+R10292,Masala Bar,Yes,No,3.4/5,1286,Cunningham Road,Lounge,"Momos, Punjabi",1200,Desserts,Cunningham Road
+R10293,Maharaja Corner,No,Yes,4.1/5,1805,MG Road,"Dessert Parlor, Fine Dining",Beverages,700,Drinks & nightlife,MG Road
+R10294,Madras Hub,Yes,Yes,3.7/5,2402,Ulsoor,Takeaway,"Mediterranean, North Indian",400,Desserts,Ulsoor
+R10295,Mughal Place,No,Yes,3.4/5,1578,Sarjapur Road,Cafe,"Thai, South Indian",1300,Dine-out,Sarjapur Road
+R10296,The Hub,Yes,No,4.3/5,745,BTM Layout,"Casual Dining, Bar","North Indian, Mediterranean, American",1500,Dine-out,BTM Layout
+R10297,Garden Lounge  Gourmet,Yes,No,4.8/5,1144,Hebbal,"Delivery, Casual Dining",South Indian,900,Cafes,Hebbal
+R10298,Red Kitchen,No,No,3.8/5,1712,JP Nagar,Bar,"Punjabi, Andhra",750,Desserts,JP Nagar
+R10299,Masala Palace,No,No,3.5/5,1129,Rajajinagar,Food Court,South Indian,350,Desserts,Rajajinagar
+R10300,Golden Place,No,No,3.8/5,1068,Domlur,Cafe,"American, BBQ",850,Desserts,Domlur
+R10301,Maharaja Place  Deluxe,Yes,Yes,4.3/5,1703,Brigade Road,Sweet Shop,"North Indian, Kerala",450,Delivery,Brigade Road
+R10302,Green Junction,Yes,No,NEW,10,Brigade Road,Bar,"North Indian, Healthy Food",450,Pubs and bars,Brigade Road
+R10303,Bombay Kitchen,Yes,No,3.1/5,1377,Rajajinagar,"Casual Dining, Beverage Shop","Bengali, Pizza",900,Cafes,Rajajinagar
+R10304,Chettinad Spot,No,No,4.0/5,1541,JP Nagar,Takeaway,Italian,1600,Drinks & nightlife,JP Nagar
+R10305,Red Court,Yes,Yes,3.4/5,1244,MG Road,Bakery,"Burgers, Biryani, Bakery",200,Pubs and bars,MG Road
+R10306,Bombay Corner  Premium,No,No,4.4/5,2119,BTM Layout,Casual Dining,"Punjabi, Rolls",700,Delivery,BTM Layout
+R10307,Lotus Kitchen,Yes,Yes,4.6/5,2137,Cunningham Road,Bar,"Kerala, Momos, Biryani",550,Delivery,Cunningham Road
+R10308,North Spot  2.0,Yes,Yes,4.3/5,2255,BTM Layout,"Sweet Shop, Dessert Parlor","Mughlai, Chinese",600,Dine-out,BTM Layout
+R10309,Garden Spot  Classic,Yes,No,4.2/5,2432,Ulsoor,Bar,"Cafe, Healthy Food",350,Pubs and bars,Ulsoor
+R10310,Silver Bar,Yes,No,3.5/5,1911,Marathahalli,Kiosk,"Bakery, Mexican",600,Pubs and bars,Marathahalli
+R10311,Spice Junction,Yes,No,4.5/5,2480,Sarjapur Road,Beverage Shop,"Italian, Cafe, Street Food",1000,Dine-out,Sarjapur Road
+R10312,North Cafe,Yes,No,4.1/5,2425,Rajajinagar,Bakery,"Fast Food, Mughlai",900,Drinks & nightlife,Rajajinagar
+R10313,Lotus Place,Yes,No,3.9/5,1828,Malleshwaram,Quick Bites,"Andhra, Burgers",1300,Desserts,Malleshwaram
+R10314,Mughal Spot  Deluxe,No,No,4.1/5,616,MG Road,Bar,"Biryani, Hyderabadi",1600,Dine-out,MG Road
+R10315,Lotus Palace,Yes,No,3.8/5,11492,Indiranagar,Lounge,"Mexican, Italian, Rolls",500,Cafes,Indiranagar
+R10316,South Place,Yes,No,3.9/5,574,Malleshwaram,"Bakery, Beverage Shop","Beverages, Rolls",950,Buffet,Malleshwaram
+R10317,Urban Stop  Original,Yes,No,4.1/5,1708,Ulsoor,Takeaway,"Mediterranean, BBQ",450,Desserts,Ulsoor
+R10318,Coastal Bowl  Gourmet,Yes,No,3.7/5,2365,Indiranagar,Food Court,"Bengali, American",2000,Cafes,Indiranagar
+R10319,Golden Story,No,No,4.9/5,2148,Whitefield,Pub,"Hyderabadi, Chinese, Kerala",800,Dine-out,Whitefield
+R10320,Royal Court,Yes,No,3.6/5,1211,Indiranagar,Bar,"Pizza, Seafood, Bengali",450,Dine-out,Indiranagar
+R10321,The Square  Express,No,No,4.2/5,7052,Electronic City,Dessert Parlor,Desserts,200,Dine-out,Electronic City
+R10322,The Square,Yes,No,3.8/5,2165,Brigade Road,"Cafe, Bar","Continental, Healthy Food, American, Burgers",4450,Cafes,Brigade Road
+R10323,Frontier Bar,Yes,No,4.1/5,1087,HSR Layout,Fine Dining,"Beverages, American",950,Desserts,HSR Layout
+R10324,Frontier Place,Yes,No,3.9/5,1298,Richmond Town,"Quick Bites, Lounge","Rolls, Japanese",800,Delivery,Richmond Town
+R10325,Curry Plate,Yes,No,3.3/5,995,Yelahanka,"Lounge, Bakery","Mughlai, Cafe",700,Pubs and bars,Yelahanka
+R10326,Curry Affair  Gourmet,Yes,No,4.5/5,12407,BTM Layout,Sweet Shop,"Bengali, Seafood, Mughlai",1550,Delivery,BTM Layout
+R10327,Biryani Bar,Yes,No,3.6/5,1329,Residency Road,Sweet Shop,Thai,500,Delivery,Residency Road
+R10328,Blue Plate  & Co,Yes,No,3.5/5,1771,Frazer Town,Fine Dining,"Italian, South Indian, Chinese",300,Pubs and bars,Frazer Town
+R10329,North House,Yes,No,3.8/5,1096,Brigade Road,"Bar, Casual Dining","Burgers, American",650,Pubs and bars,Brigade Road
+R10330,Golden Junction,Yes,No,2.7/5,1475,MG Road,Pub,"Kerala, Chinese, Mexican, Street Food",1600,Buffet,MG Road
+R10331,Blue Bar,Yes,No,3.3/5,787,Malleshwaram,"Pub, Food Court","Chinese, Momos",950,Cafes,Malleshwaram
+R10332,Royal Affair  Gourmet,Yes,No,2.5/5,1845,Koramangala,Casual Dining,"Pizza, South Indian",550,Pubs and bars,Koramangala
+R10333,Mughal Spot,No,No,3.8/5,959,Indiranagar,"Fine Dining, Pub",Bakery,1500,Cafes,Indiranagar
+R10334,Sizzling Stop  2.0,Yes,No,3.1/5,266,HSR Layout,Bar,"Fast Food, Chinese, Seafood",450,Pubs and bars,HSR Layout
+R10335,Blue Story,Yes,No,3.2/5,878,Yelahanka,Quick Bites,Continental,1250,Drinks & nightlife,Yelahanka
+R10336,Coastal Point  Deluxe,No,Yes,3.1/5,69,Whitefield,Cafe,"Punjabi, Kerala, Bengali, Momos",450,Drinks & nightlife,Whitefield
+R10337,Cafe Affair  Express,Yes,No,3.2/5,159,Ulsoor,Quick Bites,"Seafood, Beverages",500,Dine-out,Ulsoor
+R10338,Maharaja Affair  Special,No,No,3.2/5,857,Jayanagar,Cafe,"Bakery, American",750,Drinks & nightlife,Jayanagar
+R10339,Lotus Kitchen  Premium,Yes,No,3.8/5,14630,Indiranagar,"Cafe, Kiosk","American, BBQ, Italian",250,Drinks & nightlife,Indiranagar
+R10340,South Affair,No,No,3.8/5,824,Marathahalli,Bar,"Momos, Japanese",300,Cafes,Marathahalli
+R10341,Hyderabadi Palace  Deluxe,Yes,No,4.3/5,4736,HSR Layout,"Fine Dining, Takeaway",Cafe,450,Dine-out,HSR Layout
+R10342,The Stop,No,No,3.3/5,891,Banashankari,Food Court,"Rolls, Fast Food",300,Dine-out,Banashankari
+R10343,South Kitchen  Original,No,No,4.1/5,406,Marathahalli,Sweet Shop,Pizza,550,Cafes,Marathahalli
+R10344,Coastal Dhaba  & Co,Yes,No,3.2/5,1868,BTM Layout,"Takeaway, Cafe","Mexican, Kerala, Mediterranean",900,Pubs and bars,BTM Layout
+R10345,Mughal Junction,Yes,No,3.5/5,2226,Jayanagar,"Quick Bites, Bar","Pizza, Bakery, South Indian",800,Buffet,Jayanagar
+R10346,Tandoori Cafe,Yes,No,4.5/5,843,Brigade Road,Quick Bites,"Pizza, Burgers",750,Pubs and bars,Brigade Road
+R10347,Golden Bowl,No,No,4.1/5,1532,Bellandur,Beverage Shop,Punjabi,800,Desserts,Bellandur
+R10348,Sizzling Junction  Original,Yes,No,4.1/5,463,Bellandur,Delivery,"Kerala, North Indian",550,Desserts,Bellandur
+R10349,Coastal Bistro,Yes,No,3.9/5,956,Sarjapur Road,Takeaway,"Kerala, Seafood",450,Desserts,Sarjapur Road
+R10350,Biryani Square  Express,Yes,No,3.8/5,1451,JP Nagar,Cafe,"Beverages, Mughlai, Healthy Food",950,Cafes,JP Nagar
+R10351,Maharaja Express  Premium,Yes,No,3.6/5,147,Church Street,Fine Dining,"Mughlai, Street Food",500,Desserts,Church Street
+R10352,Lotus Lounge,No,No,3.2/5,1215,MG Road,"Sweet Shop, Bar","Seafood, Bengali",850,Delivery,MG Road
+R10353,Sizzling Express,No,Yes,3.6/5,1650,Marathahalli,Quick Bites,"Andhra, Kerala",400,Pubs and bars,Marathahalli
+R10354,Lotus Plate  & Co,Yes,No,3.5/5,1306,Sarjapur Road,"Kiosk, Pub","Continental, Punjabi",1600,Desserts,Sarjapur Road
+R10355,Coastal House  Premium,Yes,No,3.8/5,1824,Rajajinagar,"Dessert Parlor, Cafe","Momos, Japanese, Pizza",1550,Pubs and bars,Rajajinagar
+R10356,Chettinad Center  Deluxe,Yes,No,4.4/5,9208,Frazer Town,"Takeaway, Cafe","Punjabi, Bengali",1250,Cafes,Frazer Town
+R10357,The Cafe  Original,Yes,No,3.5/5,2295,Marathahalli,Casual Dining,Beverages,1950,Buffet,Marathahalli
+R10358,Sizzling Stop  & Co,No,No,3.4/5,1791,Frazer Town,Food Court,"Mexican, BBQ, Pizza",800,Cafes,Frazer Town
+R10359,Chettinad Kitchen  Original,No,Yes,4.2/5,1723,Church Street,Dessert Parlor,"Bakery, Chinese",750,Pubs and bars,Church Street
+R10360,Tandoori Center,Yes,No,3.6/5,12003,Church Street,"Casual Dining, Cafe","Mexican, Burgers",800,Cafes,Church Street
+R10361,Tandoori Affair  Deluxe,No,No,4.5/5,2158,Ulsoor,Sweet Shop,"Japanese, Mediterranean, Bakery",250,Buffet,Ulsoor
+R10362,Bombay Palace,Yes,No,3.8/5,4443,Marathahalli,Food Court,Fast Food,550,Cafes,Marathahalli
+R10363,Urban Bistro,No,Yes,3.3/5,179,Indiranagar,"Lounge, Bar",Italian,1500,Buffet,Indiranagar
+R10364,Biryani Spot  & Co,No,No,4.0/5,376,Cunningham Road,"Bar, Bakery","Rolls, BBQ",1250,Dine-out,Cunningham Road
+R10365,Chettinad Junction  Gourmet,No,No,4.2/5,708,Hebbal,Food Court,Biryani,1950,Delivery,Hebbal
+R10366,Sizzling Square  & Co,Yes,No,3.8/5,1292,HSR Layout,Fine Dining,"Punjabi, Beverages, Street Food",900,Delivery,HSR Layout
+R10367,Bombay Express,Yes,No,4.0/5,930,MG Road,"Takeaway, Delivery","Momos, Healthy Food, Seafood",800,Cafes,MG Road
+R10368,Spice Spot,Yes,No,4.1/5,2423,Cunningham Road,"Cafe, Quick Bites","Biryani, Cafe",300,Buffet,Cunningham Road
+R10369,Maharaja Bistro,Yes,No,4.2/5,1644,Richmond Town,Takeaway,"BBQ, Desserts, Continental, Burgers",700,Delivery,Richmond Town
+R10370,Bombay Lounge  2.0,Yes,No,4.1/5,2481,BTM Layout,Bar,Chinese,850,Pubs and bars,BTM Layout
+R10371,North Affair  Original,Yes,No,3.9/5,3017,Rajajinagar,"Quick Bites, Takeaway","Rolls, Thai",500,Buffet,Rajajinagar
+R10372,Silver Dhaba,Yes,No,3.9/5,2014,Richmond Town,Fine Dining,"Rolls, Mughlai",650,Delivery,Richmond Town
+R10373,Bombay Square,Yes,No,3.2/5,120,BTM Layout,"Bakery, Sweet Shop","North Indian, Burgers, Momos",650,Buffet,BTM Layout
+R10374,South Palace,Yes,Yes,3.7/5,273,HSR Layout,Casual Dining,"South Indian, Mediterranean",850,Dine-out,HSR Layout
+R10375,Madras Bistro  Original,Yes,No,4.0/5,10501,HSR Layout,Delivery,"BBQ, Seafood",1300,Cafes,HSR Layout
+R10376,Biryani Square,Yes,No,4.2/5,280,Sarjapur Road,Delivery,"Chinese, Kerala",1300,Desserts,Sarjapur Road
+R10377,Frontier Point,Yes,No,4.1/5,2247,Koramangala,Lounge,"Bengali, American, Biryani",850,Delivery,Koramangala
+R10378,Lotus Stop,Yes,No,3.4/5,1497,Marathahalli,Pub,"Rolls, Japanese, Cafe",1500,Drinks & nightlife,Marathahalli
+R10379,Punjab Bistro  Express,Yes,No,3.4/5,470,Koramangala,Beverage Shop,"American, Street Food",4450,Drinks & nightlife,Koramangala
+R10380,Garden Kitchen  Express,Yes,No,4.2/5,1995,Indiranagar,"Quick Bites, Bakery","Rolls, Chinese",1450,Delivery,Indiranagar
+R10381,Frontier Spot,Yes,No,4.7/5,2343,HSR Layout,Beverage Shop,"Burgers, Bakery",650,Buffet,HSR Layout
+R10382,Maharaja Center  Premium,Yes,No,3.8/5,595,Jayanagar,"Fine Dining, Takeaway",Bengali,300,Drinks & nightlife,Jayanagar
+R10383,Bombay Spot  Express,No,No,4.3/5,12425,Indiranagar,"Pub, Sweet Shop","Punjabi, Bakery, Seafood, Hyderabadi",300,Delivery,Indiranagar
+R10384,Green Spot  Deluxe,No,No,4.2/5,374,Residency Road,Delivery,"Mughlai, Bakery, Mediterranean",850,Pubs and bars,Residency Road
+R10385,Royal Plate,No,No,3.7/5,1367,HSR Layout,"Food Court, Dessert Parlor","Mexican, Japanese",800,Desserts,HSR Layout
+R10386,Sizzling House,Yes,Yes,4.1/5,1256,Whitefield,Delivery,"Burgers, Healthy Food",950,Pubs and bars,Whitefield
+R10387,Golden Hub  Gourmet,No,No,3.8/5,750,Malleshwaram,"Kiosk, Bar",North Indian,2050,Buffet,Malleshwaram
+R10388,North Affair  2.0,Yes,No,4.1/5,2328,Ulsoor,Sweet Shop,"Mediterranean, Healthy Food, Hyderabadi, American",400,Cafes,Ulsoor
+R10389,Red Plate  Original,Yes,No,3.7/5,1164,Jayanagar,Takeaway,"North Indian, Beverages, Desserts",300,Cafes,Jayanagar
+R10390,Coastal Square,Yes,Yes,3.5/5,1575,Cunningham Road,Quick Bites,South Indian,250,Desserts,Cunningham Road
+R10391,Frontier Center,No,Yes,3.1/5,1621,BTM Layout,"Lounge, Casual Dining","Desserts, Mughlai",800,Desserts,BTM Layout
+R10392,Cafe Junction,Yes,Yes,4.5/5,1155,Rajajinagar,Kiosk,Healthy Food,1300,Dine-out,Rajajinagar
+R10393,Silver Hub,No,No,4.5/5,228,Indiranagar,Cafe,"Japanese, Italian, Momos",2000,Desserts,Indiranagar
+R10394,North Lounge  2.0,Yes,Yes,4.1/5,1122,Richmond Town,Bar,"North Indian, BBQ, Burgers, Bengali",350,Cafes,Richmond Town
+R10395,Silver Lounge,No,Yes,4.3/5,1619,HSR Layout,"Cafe, Casual Dining",Healthy Food,850,Desserts,HSR Layout
+R10396,Mughal Plate,Yes,No,3.4/5,2336,Indiranagar,"Dessert Parlor, Bakery","Pizza, Chinese, Street Food",1950,Buffet,Indiranagar
+R10397,Hyderabadi Plate  Classic,Yes,No,4.5/5,1172,Frazer Town,Dessert Parlor,"Japanese, Pizza",1300,Drinks & nightlife,Frazer Town
+R10398,South Junction,No,No,4.2/5,1903,Frazer Town,Cafe,"BBQ, Kerala, Chinese, Beverages",700,Pubs and bars,Frazer Town
+R10399,Bombay Dhaba  2.0,Yes,No,3.9/5,3753,Indiranagar,Lounge,"Italian, Mediterranean",1000,Delivery,Indiranagar
+R10400,Curry Square  Special,Yes,No,3.9/5,1709,MG Road,Food Court,"Hyderabadi, Mediterranean",800,Delivery,MG Road
+R10401,South Point  Classic,Yes,Yes,3.7/5,2470,MG Road,Bar,"Hyderabadi, Punjabi",1000,Buffet,MG Road
+R10402,Cafe Hub  & Co,No,No,-,15,Frazer Town,Delivery,"Kerala, Rolls",1250,Buffet,Frazer Town
+R10403,Biryani Bar  Classic,Yes,Yes,4.4/5,1846,Jayanagar,Beverage Shop,"South Indian, Cafe, North Indian",300,Desserts,Jayanagar
+R10404,Red Lounge,Yes,No,3.7/5,1996,Cunningham Road,Pub,"Rolls, American, Fast Food, Punjabi",200,Desserts,Cunningham Road
+R10405,Chettinad Court,Yes,No,3.3/5,1841,Koramangala,Food Court,Mexican,550,Dine-out,Koramangala
+R10406,Lotus Spot,Yes,No,3.3/5,1206,Malleshwaram,"Beverage Shop, Pub","Mexican, Seafood",750,Dine-out,Malleshwaram
+R10407,Punjab Dhaba,Yes,No,2.9/5,2027,Jayanagar,Casual Dining,"Desserts, Mexican",950,Pubs and bars,Jayanagar
+R10408,Red Corner  & Co,Yes,Yes,3.8/5,1997,Brigade Road,"Sweet Shop, Casual Dining","Street Food, Desserts, Momos",350,Drinks & nightlife,Brigade Road
+R10409,Royal Bar,No,No,3.0/5,422,Indiranagar,Cafe,"Rolls, Biryani",1550,Drinks & nightlife,Indiranagar
+R10410,Biryani Place,Yes,No,3.2/5,1375,HSR Layout,"Fine Dining, Takeaway","North Indian, Fast Food, Healthy Food",1300,Delivery,HSR Layout
+R10411,Sizzling Bistro,Yes,Yes,3.9/5,1698,Banashankari,"Lounge, Sweet Shop","North Indian, Mediterranean",350,Drinks & nightlife,Banashankari
+R10412,Urban Court,No,Yes,4.7/5,623,Indiranagar,"Food Court, Sweet Shop","BBQ, Beverages",600,Drinks & nightlife,Indiranagar
+R10413,Golden Court,Yes,No,3.6/5,845,Domlur,"Pub, Fine Dining","Momos, Seafood",1150,Pubs and bars,Domlur
+R10414,Punjab Dhaba  Special,Yes,No,3.3/5,2220,Whitefield,Dessert Parlor,"Burgers, Kerala",350,Pubs and bars,Whitefield
+R10415,Bengali Square  Express,No,No,3.3/5,1456,Residency Road,Quick Bites,"Bengali, Pizza",300,Cafes,Residency Road
+R10416,Green Story,Yes,No,4.3/5,2444,MG Road,Sweet Shop,"Bengali, Hyderabadi, Continental",950,Buffet,MG Road
+R10417,Masala Corner,No,No,3.9/5,259,BTM Layout,Fine Dining,Hyderabadi,650,Pubs and bars,BTM Layout
+R10418,Curry Square,Yes,No,3.6/5,1712,BTM Layout,Fine Dining,"Continental, Punjabi, BBQ",1500,Drinks & nightlife,BTM Layout
+R10419,Punjab Bar,No,No,3.4/5,500,MG Road,Cafe,Beverages,4600,Delivery,MG Road
+R10420,Bombay House,Yes,No,NEW,9,MG Road,Beverage Shop,"North Indian, Italian, Street Food",500,Desserts,MG Road
+R10421,North Court,Yes,No,3.5/5,2072,Residency Road,Fine Dining,Pizza,450,Desserts,Residency Road
+R10422,Royal Spot,No,No,3.0/5,1270,HSR Layout,Quick Bites,Andhra,700,Dine-out,HSR Layout
+R10423,Madras House  Special,Yes,Yes,3.4/5,2378,Hebbal,Takeaway,"American, Rolls",2100,Desserts,Hebbal
+R10424,The Bistro  Special,Yes,No,3.9/5,1051,BTM Layout,Takeaway,"South Indian, Andhra",2050,Buffet,BTM Layout
+R10425,Sizzling Kitchen  & Co,Yes,No,4.0/5,6425,Residency Road,Delivery,"Burgers, BBQ",500,Delivery,Residency Road
+R10426,South Stop,Yes,No,3.0/5,1252,Banashankari,Pub,"Seafood, Continental",550,Pubs and bars,Banashankari
+R10427,Maharaja Point,No,No,NEW,14,Domlur,Cafe,Bakery,2100,Dine-out,Domlur
+R10428,Curry Spot,Yes,No,3.5/5,191,Hebbal,Dessert Parlor,Punjabi,400,Drinks & nightlife,Hebbal
+R10429,Bengali Plate,Yes,No,4.5/5,1859,Richmond Town,"Bakery, Delivery","Andhra, Cafe",250,Drinks & nightlife,Richmond Town
+R10430,Lotus House,Yes,Yes,3.6/5,2007,Hebbal,Kiosk,"Chinese, Street Food",150,Drinks & nightlife,Hebbal
+R10431,Hyderabadi Center,Yes,No,-,14,Church Street,"Fine Dining, Casual Dining",North Indian,1300,Cafes,Church Street
+R10432,Urban Center,No,No,4.4/5,2487,Jayanagar,"Pub, Takeaway",Desserts,650,Cafes,Jayanagar
+R10433,Chettinad Treat  2.0,No,Yes,3.9/5,2147,Electronic City,Pub,Punjabi,1000,Drinks & nightlife,Electronic City
+R10434,Bengali Bar  Classic,Yes,No,2.3/5,1127,Sarjapur Road,Bakery,"South Indian, Momos",900,Delivery,Sarjapur Road
+R10435,Masala House,Yes,No,4.5/5,929,Rajajinagar,"Kiosk, Delivery",Cafe,500,Buffet,Rajajinagar
+R10436,Bombay Bistro,Yes,No,4.1/5,1400,Brigade Road,Delivery,"Burgers, Andhra, Mediterranean, Italian",700,Buffet,Brigade Road
+R10437,Royal Kitchen,No,No,4.0/5,12506,Frazer Town,Quick Bites,"Street Food, South Indian",450,Desserts,Frazer Town
+R10438,Maharaja Center,Yes,No,3.6/5,111,Brigade Road,Quick Bites,Andhra,950,Dine-out,Brigade Road
+R10439,Cafe Stop,Yes,No,3.6/5,568,Indiranagar,Bar,"Kerala, Burgers",550,Cafes,Indiranagar
+R10440,Bombay Dhaba,Yes,No,4.0/5,2296,Rajajinagar,Delivery,"Biryani, Seafood",250,Drinks & nightlife,Rajajinagar
+R10441,Bombay Place,Yes,No,4.1/5,1379,Rajajinagar,Quick Bites,"Seafood, Bakery",250,Buffet,Rajajinagar
+R10442,Mughal Bowl,Yes,No,4.2/5,1544,JP Nagar,"Casual Dining, Bakery",Mexican,200,Cafes,JP Nagar
+R10443,Biryani Bar  Gourmet,No,No,3.0/5,1168,Electronic City,"Bakery, Beverage Shop","Mughlai, Biryani",300,Buffet,Electronic City
+R10444,Spice Spot  & Co,Yes,No,3.6/5,2163,Domlur,"Kiosk, Food Court",Continental,1550,Pubs and bars,Domlur
+R10445,Punjab Affair,Yes,No,4.0/5,194,Yelahanka,Lounge,Continental,500,Drinks & nightlife,Yelahanka
+R10446,Green Plate,No,No,4.3/5,270,Malleshwaram,"Pub, Sweet Shop","American, BBQ",800,Drinks & nightlife,Malleshwaram
+R10447,Coastal Corner,No,No,4.1/5,2396,Jayanagar,Delivery,"Fast Food, Thai",300,Desserts,Jayanagar
+R10448,Coastal Plate,Yes,Yes,3.3/5,1382,Banashankari,Bakery,"Cafe, Desserts, Thai",150,Cafes,Banashankari
+R10449,Curry Stop  & Co,Yes,No,3.5/5,1137,HSR Layout,Bakery,Biryani,600,Delivery,HSR Layout
+R10450,Frontier Plate  Gourmet,No,No,3.9/5,1231,Church Street,"Takeaway, Kiosk","Burgers, Kerala, North Indian",750,Pubs and bars,Church Street
+R10451,Hyderabadi Bowl  Deluxe,Yes,No,3.8/5,1894,Whitefield,Delivery,"Punjabi, Japanese",300,Pubs and bars,Whitefield
+R10452,Bengali House,Yes,Yes,-,11,Brigade Road,Takeaway,"Thai, Burgers",1300,Delivery,Brigade Road
+R10453,Chettinad House,Yes,Yes,3.0/5,2494,Malleshwaram,"Delivery, Takeaway",Thai,350,Delivery,Malleshwaram
+R10454,Chettinad Bar,Yes,Yes,3.4/5,2476,JP Nagar,Kiosk,"Beverages, Biryani, Fast Food, Hyderabadi",650,Buffet,JP Nagar
+R10455,Coastal Corner  Premium,No,No,3.2/5,286,Jayanagar,Delivery,"Healthy Food, Punjabi",950,Dine-out,Jayanagar
+R10456,Chettinad Dhaba,Yes,No,-,4,Banashankari,Takeaway,"Fast Food, BBQ",450,Desserts,Banashankari
+R10457,North Square  & Co,Yes,No,3.7/5,1223,JP Nagar,Cafe,"Pizza, Japanese, Mediterranean",550,Drinks & nightlife,JP Nagar
+R10458,Chettinad Express,No,No,3.5/5,278,Cunningham Road,"Kiosk, Fine Dining","Burgers, Street Food",450,Buffet,Cunningham Road
+R10459,Silver Express,No,No,3.5/5,187,Whitefield,Pub,"Thai, Cafe, Pizza",550,Desserts,Whitefield
+R10460,Royal House  2.0,Yes,No,3.4/5,1797,Electronic City,"Cafe, Beverage Shop",Italian,350,Dine-out,Electronic City
+R10461,Golden Cafe,Yes,Yes,3.7/5,146,Hebbal,Food Court,Kerala,1200,Desserts,Hebbal
+R10462,Sizzling Dhaba,Yes,Yes,3.8/5,9408,Koramangala,"Bakery, Beverage Shop",Hyderabadi,200,Pubs and bars,Koramangala
+R10463,Blue Spot  2.0,Yes,No,4.9/5,781,Hebbal,Takeaway,Biryani,450,Cafes,Hebbal
+R10464,Spice Cafe,Yes,No,3.7/5,6080,Rajajinagar,Bar,"Italian, Punjabi",750,Delivery,Rajajinagar
+R10465,Lotus Place  2.0,Yes,No,4.5/5,2789,Domlur,"Fine Dining, Takeaway","Pizza, Fast Food",700,Cafes,Domlur
+R10466,Spice Center,Yes,No,4.0/5,2047,BTM Layout,Pub,Bakery,850,Drinks & nightlife,BTM Layout
+R10467,Garden Court  Premium,Yes,No,3.9/5,1186,Marathahalli,"Bakery, Kiosk",Street Food,250,Pubs and bars,Marathahalli
+R10468,The Bar,Yes,No,4.9/5,12209,Hebbal,"Kiosk, Delivery",Chinese,450,Delivery,Hebbal
+R10469,The Story  Classic,Yes,No,3.7/5,829,Bellandur,Bakery,"Mughlai, American",450,Pubs and bars,Bellandur
+R10470,Cafe Lounge  Classic,Yes,Yes,3.2/5,724,Banashankari,Dessert Parlor,"Andhra, American",250,Drinks & nightlife,Banashankari
+R10471,Bombay Affair  Deluxe,Yes,No,3.7/5,1662,Malleshwaram,"Bakery, Takeaway","Kerala, Bengali",200,Buffet,Malleshwaram
+R10472,Hyderabadi Square  Classic,No,No,3.6/5,1513,Frazer Town,Takeaway,"Fast Food, American, South Indian",2100,Drinks & nightlife,Frazer Town
+R10473,Sizzling Spot  2.0,Yes,No,3.1/5,2471,Richmond Town,"Casual Dining, Quick Bites","Kerala, Punjabi, Bakery",500,Dine-out,Richmond Town
+R10474,Lotus Affair,Yes,No,2.8/5,2405,Rajajinagar,"Kiosk, Food Court","Italian, Kerala, Bengali",1300,Pubs and bars,Rajajinagar
+R10475,Lotus Story,Yes,No,-,2,Residency Road,Lounge,"Beverages, Pizza",550,Delivery,Residency Road
+R10476,The Place  Original,Yes,No,3.6/5,765,Cunningham Road,Sweet Shop,Momos,1450,Drinks & nightlife,Cunningham Road
+R10477,Lotus Center  2.0,Yes,Yes,4.2/5,1992,HSR Layout,Dessert Parlor,"North Indian, Hyderabadi, Bengali",1200,Buffet,HSR Layout
+R10478,Punjab Corner,Yes,No,3.9/5,1995,Brigade Road,Bakery,"Momos, Cafe",4550,Delivery,Brigade Road
+R10479,Royal Palace,No,Yes,4.4/5,110,Sarjapur Road,Food Court,"Fast Food, Mexican, Mediterranean",650,Dine-out,Sarjapur Road
+R10480,South Spot  Premium,Yes,No,NEW,10,Richmond Town,Bar,"Pizza, Andhra",1300,Desserts,Richmond Town
+R10481,Red Place,No,No,2.8/5,2135,Ulsoor,Cafe,"Chinese, Beverages",1150,Cafes,Ulsoor
+R10482,Bombay Spot,Yes,Yes,4.9/5,124,Brigade Road,"Sweet Shop, Dessert Parlor",Desserts,900,Drinks & nightlife,Brigade Road
+R10483,Cafe Point,Yes,No,4.8/5,2364,Domlur,Bakery,"Punjabi, Pizza",850,Drinks & nightlife,Domlur
+R10484,South Bowl  & Co,Yes,Yes,4.3/5,2351,Brigade Road,"Bar, Food Court",South Indian,750,Pubs and bars,Brigade Road
+R10485,Hyderabadi Bistro,Yes,No,4.9/5,2469,HSR Layout,Lounge,"Cafe, Continental, Healthy Food",2050,Desserts,HSR Layout
+R10486,Frontier Bar  Express,Yes,No,3.5/5,510,Ulsoor,Pub,"American, Beverages, Punjabi",2000,Pubs and bars,Ulsoor
+R10487,Punjab Story,Yes,No,3.5/5,2001,MG Road,"Pub, Beverage Shop",North Indian,800,Desserts,MG Road
+R10488,Silver Cafe,Yes,No,4.1/5,541,Yelahanka,"Casual Dining, Beverage Shop","Beverages, Mediterranean, Kerala, Mughlai",650,Drinks & nightlife,Yelahanka
+R10489,Coastal Story,Yes,No,3.4/5,1754,JP Nagar,"Quick Bites, Bakery","Mughlai, South Indian, Italian, BBQ",850,Cafes,JP Nagar
+R10490,Mughal Story,Yes,No,4.5/5,1542,Richmond Town,Sweet Shop,"Healthy Food, Kerala",450,Delivery,Richmond Town
+R10491,Spice Express  & Co,Yes,No,-,15,Electronic City,Quick Bites,"Mughlai, Thai, American",4450,Delivery,Electronic City
+R10492,Chettinad Hub  & Co,No,No,3.6/5,85,Hebbal,"Lounge, Fine Dining",Healthy Food,700,Pubs and bars,Hebbal
+R10493,Silver Affair,No,Yes,3.0/5,11922,Jayanagar,Quick Bites,"Rolls, Burgers",200,Dine-out,Jayanagar
+R10494,Biryani Palace,Yes,No,3.5/5,194,Sarjapur Road,"Dessert Parlor, Pub","Continental, Bengali",800,Dine-out,Sarjapur Road
+R10495,Frontier Kitchen  Deluxe,Yes,No,3.2/5,1141,Domlur,Lounge,Thai,950,Desserts,Domlur
+R10496,Frontier Bistro,Yes,No,3.6/5,794,Yelahanka,Beverage Shop,"Mughlai, Japanese",1300,Pubs and bars,Yelahanka
+R10497,South Cafe  Gourmet,Yes,No,3.4/5,369,Brigade Road,"Cafe, Beverage Shop","Desserts, North Indian, Italian",550,Desserts,Brigade Road
+R10498,Tandoori Express  Express,Yes,No,4.0/5,2348,Hebbal,Quick Bites,"Mughlai, Cafe, Burgers",600,Pubs and bars,Hebbal
+R10499,Cafe Plate  Special,No,No,3.7/5,1521,Marathahalli,Takeaway,"Mughlai, Mediterranean, Mexican",1300,Delivery,Marathahalli
+R10500,South Court,Yes,Yes,4.9/5,14680,MG Road,Fine Dining,"North Indian, Japanese, Hyderabadi",750,Desserts,MG Road
+R10501,Hyderabadi House,No,No,3.8/5,2168,Indiranagar,Cafe,"Momos, Burgers",750,Cafes,Indiranagar
+R10502,Urban Palace,Yes,No,3.4/5,1533,Brigade Road,"Delivery, Beverage Shop","Burgers, Rolls",450,Desserts,Brigade Road
+R10503,Biryani Plate  Gourmet,Yes,No,2.7/5,1901,Bellandur,Casual Dining,"Cafe, Beverages",500,Delivery,Bellandur
+R10504,Garden Story  Premium,Yes,No,3.7/5,634,Bellandur,Sweet Shop,"Fast Food, American",600,Delivery,Bellandur
+R10505,Curry Express,Yes,No,4.8/5,817,MG Road,Takeaway,"Cafe, Momos",250,Desserts,MG Road
+R10506,Frontier Plate  Original,Yes,No,3.8/5,1642,Cunningham Road,"Takeaway, Cafe",Italian,1250,Cafes,Cunningham Road
+R10507,Coastal Corner  Deluxe,Yes,No,4.4/5,1160,Residency Road,Bar,BBQ,450,Pubs and bars,Residency Road
+R10508,Tandoori Plate,Yes,No,3.8/5,427,Sarjapur Road,Delivery,"Bengali, Kerala, Continental, Fast Food",300,Buffet,Sarjapur Road
+R10509,Curry Affair,Yes,No,3.4/5,952,Rajajinagar,Lounge,"South Indian, Beverages",450,Delivery,Rajajinagar
+R10510,Curry Lounge,Yes,Yes,NEW,4,Brigade Road,Sweet Shop,"Burgers, Bengali",800,Cafes,Brigade Road
+R10511,Mughal Plate  Classic,Yes,Yes,4.0/5,173,Frazer Town,"Delivery, Food Court","Italian, Chinese",2100,Delivery,Frazer Town
+R10512,Punjab Point,Yes,Yes,4.5/5,2300,Church Street,Food Court,Japanese,150,Dine-out,Church Street
+R10513,Lotus Corner,Yes,No,3.1/5,13867,Jayanagar,"Takeaway, Fine Dining","Rolls, BBQ",3050,Desserts,Jayanagar
+R10514,Silver Corner,No,No,4.0/5,41,Sarjapur Road,Food Court,"Desserts, Beverages, Rolls",450,Dine-out,Sarjapur Road
+R10515,Tandoori Treat  Special,Yes,Yes,4.1/5,549,Indiranagar,Delivery,"Biryani, Street Food, Italian, North Indian",1000,Delivery,Indiranagar
+R10516,Urban Place,Yes,Yes,4.5/5,47,Marathahalli,"Dessert Parlor, Cafe",North Indian,700,Drinks & nightlife,Marathahalli
+R10517,Mughal Center,No,No,3.7/5,1624,Marathahalli,"Takeaway, Bakery",American,250,Desserts,Marathahalli
+R10518,The Treat  Original,No,Yes,4.5/5,2494,BTM Layout,Delivery,"Kerala, Thai",400,Drinks & nightlife,BTM Layout
+R10519,Silver House,Yes,Yes,3.2/5,184,Residency Road,Cafe,"Andhra, North Indian, Seafood, Italian",800,Pubs and bars,Residency Road
+R10520,Silver Square,No,No,3.4/5,2231,Indiranagar,Dessert Parlor,Momos,1250,Buffet,Indiranagar
+R10521,Lotus Bowl  Classic,Yes,No,3.7/5,1580,Ulsoor,"Quick Bites, Fine Dining",Italian,450,Delivery,Ulsoor
+R10522,Coastal Junction,Yes,Yes,3.7/5,1240,MG Road,Quick Bites,American,1000,Pubs and bars,MG Road
+R10523,Green House,No,No,3.5/5,1834,Bellandur,"Quick Bites, Bar","Pizza, Desserts",450,Cafes,Bellandur
+R10524,The Cafe,Yes,No,3.6/5,1012,Hebbal,Lounge,"Street Food, Healthy Food",350,Dine-out,Hebbal
+R10525,Silver Place,Yes,Yes,3.6/5,75,Bellandur,"Kiosk, Quick Bites",Mexican,550,Delivery,Bellandur
+R10526,North Hub,Yes,No,3.9/5,485,Ulsoor,Food Court,Japanese,500,Drinks & nightlife,Ulsoor
+R10527,Chettinad Junction,Yes,Yes,4.6/5,11825,Rajajinagar,Cafe,"Continental, Pizza",800,Desserts,Rajajinagar
+R10528,South Story,No,No,3.9/5,715,Koramangala,Takeaway,"Momos, Mediterranean",800,Dine-out,Koramangala
+R10529,Madras Dhaba,Yes,Yes,3.7/5,517,Malleshwaram,Delivery,"Healthy Food, Pizza",3000,Pubs and bars,Malleshwaram
+R10530,Sizzling Bar,Yes,No,3.4/5,1110,Whitefield,Sweet Shop,"North Indian, Fast Food, Beverages",350,Buffet,Whitefield
+R10531,Punjab Center  Express,Yes,No,4.2/5,353,Yelahanka,Sweet Shop,"South Indian, Cafe",300,Buffet,Yelahanka
+R10532,Coastal Dhaba,Yes,No,4.3/5,1362,Cunningham Road,Lounge,"Continental, North Indian, Bengali",1150,Dine-out,Cunningham Road
+R10533,Red Kitchen  2.0,Yes,Yes,4.3/5,953,Richmond Town,Sweet Shop,"BBQ, Pizza, Andhra",1000,Desserts,Richmond Town
+R10534,Green Hub,Yes,No,3.9/5,860,Domlur,Cafe,"American, Italian",1250,Pubs and bars,Domlur
+R10535,Red Dhaba,No,No,3.3/5,1289,MG Road,Dessert Parlor,"Mexican, Chinese",150,Delivery,MG Road
+R10536,North Stop,No,No,3.7/5,533,Sarjapur Road,"Bakery, Kiosk",Japanese,800,Drinks & nightlife,Sarjapur Road
+R10537,Royal Center,Yes,No,4.3/5,638,MG Road,Bar,"Chinese, Fast Food",450,Drinks & nightlife,MG Road
+R10538,North Express  & Co,No,No,3.6/5,2480,Ulsoor,"Quick Bites, Dessert Parlor","Street Food, Continental",2050,Drinks & nightlife,Ulsoor
+R10539,Awadhi Cafe  Premium,No,No,4.2/5,98,Richmond Town,Dessert Parlor,"Chinese, Continental",150,Buffet,Richmond Town
+R10540,South Corner  Express,Yes,Yes,4.2/5,818,Rajajinagar,Lounge,"Mughlai, Punjabi",450,Pubs and bars,Rajajinagar
+R10541,Spice Point,Yes,Yes,3.7/5,1331,Cunningham Road,"Food Court, Kiosk","Continental, Momos",750,Desserts,Cunningham Road
+R10542,Red Court  Classic,Yes,No,4.2/5,6081,Cunningham Road,"Takeaway, Food Court","Mughlai, Andhra",600,Cafes,Cunningham Road
+R10543,Punjab Spot,Yes,No,NEW,9,Sarjapur Road,"Quick Bites, Food Court","Mediterranean, Japanese",600,Pubs and bars,Sarjapur Road
+R10544,Silver Court  2.0,Yes,No,3.2/5,1790,Richmond Town,Takeaway,"Punjabi, Andhra",2000,Buffet,Richmond Town
+R10545,Green Express,Yes,No,4.0/5,1824,Indiranagar,Beverage Shop,"Fast Food, Burgers",650,Buffet,Indiranagar
+R10546,Punjab Lounge,Yes,No,3.7/5,8638,Marathahalli,Dessert Parlor,"Desserts, Beverages, Healthy Food",1450,Drinks & nightlife,Marathahalli
+R10547,Maharaja House,Yes,Yes,4.2/5,2462,JP Nagar,"Takeaway, Delivery","Thai, Biryani",650,Pubs and bars,JP Nagar
+R10548,Royal Square,No,No,3.0/5,1308,Rajajinagar,Food Court,"BBQ, Italian, Kerala",650,Pubs and bars,Rajajinagar
+R10549,Silver Stop,No,Yes,3.9/5,2435,Domlur,"Kiosk, Quick Bites","North Indian, Pizza",850,Drinks & nightlife,Domlur
+R10550,Mughal Palace  Deluxe,Yes,No,3.8/5,1553,Richmond Town,Quick Bites,"Kerala, North Indian, Bengali, Rolls",300,Dine-out,Richmond Town
+R10551,Garden Treat  Original,No,No,3.9/5,1997,Whitefield,Takeaway,"Cafe, Kerala",1550,Cafes,Whitefield
+R10552,Biryani House,Yes,No,3.3/5,1409,Bellandur,"Bar, Lounge",BBQ,900,Cafes,Bellandur
+R10553,Awadhi House,Yes,No,3.9/5,572,Cunningham Road,Cafe,American,350,Delivery,Cunningham Road
+R10554,Sizzling Point,Yes,No,3.7/5,795,Jayanagar,Kiosk,"Thai, Italian, Bengali",1300,Cafes,Jayanagar
+R10555,Green Affair,Yes,No,4.1/5,2492,Jayanagar,Bakery,"Healthy Food, Chinese, Mediterranean",350,Dine-out,Jayanagar
+R10556,Awadhi Stop,Yes,No,3.2/5,1763,Church Street,Delivery,"Mexican, Continental",1200,Buffet,Church Street
+R10557,Masala Place  Premium,Yes,No,4.2/5,874,HSR Layout,Food Court,"Momos, Seafood",1500,Dine-out,HSR Layout
+R10558,Silver Bistro,Yes,Yes,4.0/5,1129,HSR Layout,Bar,"Thai, Fast Food",800,Buffet,HSR Layout
+R10559,Mughal Square,No,No,4.7/5,165,Koramangala,Quick Bites,"Japanese, Pizza, Beverages",600,Desserts,Koramangala
+R10560,Urban Point,Yes,Yes,3.1/5,2025,HSR Layout,"Bar, Quick Bites",South Indian,1250,Buffet,HSR Layout
+R10561,Maharaja Treat  Premium,No,No,NEW,1,Electronic City,"Casual Dining, Quick Bites",Beverages,300,Drinks & nightlife,Electronic City
+R10562,Awadhi Cafe  2.0,No,No,4.2/5,1697,Richmond Town,Lounge,American,1000,Delivery,Richmond Town
+R10563,Silver Story,Yes,No,4.3/5,997,Cunningham Road,"Food Court, Quick Bites",American,200,Drinks & nightlife,Cunningham Road
+R10564,Punjab Lounge  Deluxe,No,No,4.5/5,635,HSR Layout,"Delivery, Bakery","Mediterranean, Rolls",750,Pubs and bars,HSR Layout
+R10565,Hyderabadi Affair  Classic,Yes,No,3.5/5,608,HSR Layout,"Delivery, Casual Dining","Mughlai, Desserts, North Indian",650,Delivery,HSR Layout
+R10566,Cafe Cafe,Yes,Yes,3.3/5,1735,Jayanagar,Bar,Andhra,650,Buffet,Jayanagar
+R10567,Frontier Kitchen,No,No,3.1/5,1095,Hebbal,Delivery,"Punjabi, Thai, Italian",450,Desserts,Hebbal
+R10568,Punjab Treat,Yes,No,4.3/5,1957,Ulsoor,Bakery,"Mughlai, Cafe",1550,Buffet,Ulsoor
+R10569,Garden Junction,Yes,No,4.1/5,1018,Indiranagar,"Bar, Pub","Healthy Food, Fast Food, BBQ, Mughlai",1200,Buffet,Indiranagar
+R10570,Bombay Story,Yes,No,4.0/5,1371,Residency Road,Beverage Shop,"Andhra, American, Italian, Desserts",900,Cafes,Residency Road
+R10571,South Bowl,Yes,No,3.4/5,1769,Cunningham Road,Kiosk,"Kerala, Italian, Desserts, Momos",650,Dine-out,Cunningham Road
+R10572,The Plate,Yes,No,3.7/5,2378,Brigade Road,"Quick Bites, Takeaway","Bengali, Seafood, Mexican",500,Desserts,Brigade Road
+R10573,Lotus Spot  2.0,Yes,No,4.1/5,1999,MG Road,Casual Dining,Healthy Food,700,Desserts,MG Road
+R10574,Frontier House  2.0,Yes,No,3.8/5,357,BTM Layout,"Delivery, Takeaway","Chinese, Beverages",300,Delivery,BTM Layout
+R10575,South Cafe,Yes,No,3.5/5,2314,Brigade Road,"Cafe, Pub","Desserts, Continental, Japanese",800,Delivery,Brigade Road
+R10576,Mughal Bar,Yes,No,3.4/5,1469,Rajajinagar,Takeaway,"Bakery, Street Food",150,Buffet,Rajajinagar
+R10577,Coastal Hub,No,No,4.0/5,520,Koramangala,Sweet Shop,"Mediterranean, Healthy Food, South Indian",300,Pubs and bars,Koramangala
+R10578,Tandoori Dhaba,Yes,No,3.0/5,844,Hebbal,"Fine Dining, Cafe",Hyderabadi,950,Delivery,Hebbal
+R10579,Awadhi Place  & Co,Yes,No,3.7/5,841,Koramangala,"Fine Dining, Takeaway",Italian,450,Cafes,Koramangala
+R10580,Awadhi Express,Yes,Yes,4.2/5,2244,Bellandur,Pub,Bengali,800,Desserts,Bellandur
+R10581,Hyderabadi Place,Yes,No,4.5/5,497,Koramangala,Casual Dining,"Momos, Hyderabadi",700,Delivery,Koramangala
+R10582,Cafe Bar,Yes,Yes,4.0/5,2155,Whitefield,Cafe,"Pizza, Bengali",550,Delivery,Whitefield
+R10583,Hyderabadi Junction,Yes,No,3.5/5,2364,Sarjapur Road,"Lounge, Dessert Parlor",Cafe,800,Dine-out,Sarjapur Road
+R10584,Red Story  & Co,Yes,No,3.9/5,974,JP Nagar,"Takeaway, Sweet Shop","Bakery, Chinese, South Indian, Andhra",500,Pubs and bars,JP Nagar
+R10585,Coastal Center,Yes,Yes,4.7/5,550,Yelahanka,Delivery,Mediterranean,950,Cafes,Yelahanka
+R10586,Golden Treat,Yes,No,-,3,Jayanagar,Cafe,"Mexican, Burgers, Japanese",700,Delivery,Jayanagar
+R10587,The Spot,No,No,3.3/5,1447,Hebbal,"Sweet Shop, Quick Bites","Kerala, Thai",1500,Cafes,Hebbal
+R10588,Green Corner  & Co,Yes,Yes,-,9,Electronic City,Bakery,Rolls,450,Buffet,Electronic City
+R10589,Bengali Square  Special,No,No,3.6/5,459,Electronic City,Casual Dining,"Desserts, Biryani",500,Cafes,Electronic City
+R10590,Sizzling Kitchen,Yes,No,4.2/5,535,Indiranagar,Fine Dining,"Kerala, Mexican",600,Pubs and bars,Indiranagar
+R10591,Red Bowl,Yes,No,3.4/5,1558,Cunningham Road,Fine Dining,Burgers,550,Desserts,Cunningham Road
+R10592,Tandoori Bar  Gourmet,No,No,4.1/5,9267,Cunningham Road,"Sweet Shop, Kiosk","South Indian, Seafood",250,Pubs and bars,Cunningham Road
+R10593,Royal Junction  Original,Yes,Yes,3.9/5,1005,BTM Layout,Fine Dining,"Hyderabadi, Chinese",250,Desserts,BTM Layout
+R10594,Sizzling Story,No,No,3.4/5,1005,Electronic City,Lounge,"South Indian, Mexican",1450,Delivery,Electronic City
+R10595,Urban Affair,No,No,4.3/5,507,BTM Layout,Delivery,"Kerala, Burgers",700,Buffet,BTM Layout
+R10596,Bombay Kitchen  Gourmet,Yes,No,3.3/5,1572,Indiranagar,Takeaway,Japanese,800,Buffet,Indiranagar
+R10597,Bengali Palace,No,No,3.4/5,1080,Yelahanka,Casual Dining,"Healthy Food, Andhra",450,Pubs and bars,Yelahanka
+R10598,Golden Spot  Special,Yes,No,4.1/5,980,Koramangala,Pub,"Chinese, Fast Food, Burgers, Street Food",450,Buffet,Koramangala
+R10599,Awadhi Plate,Yes,No,4.2/5,514,Richmond Town,Dessert Parlor,"Mediterranean, North Indian, South Indian",1950,Drinks & nightlife,Richmond Town
+R10600,Red Point,Yes,Yes,4.3/5,1061,Electronic City,Fine Dining,Kerala,350,Cafes,Electronic City
+R10601,Tandoori Stop  Special,No,No,NEW,7,Indiranagar,"Dessert Parlor, Kiosk",Rolls,1600,Dine-out,Indiranagar
+R10602,Coastal Express  Original,Yes,Yes,3.6/5,9487,MG Road,Bakery,"Mexican, Cafe",3100,Desserts,MG Road
+R10603,Biryani Center  Premium,Yes,No,-,6,Brigade Road,Sweet Shop,"Seafood, Bengali, Punjabi",550,Desserts,Brigade Road
+R10604,Blue Square  2.0,Yes,No,4.1/5,2067,Frazer Town,Takeaway,"Italian, Rolls",1500,Dine-out,Frazer Town
+R10605,North Court  Gourmet,Yes,No,3.7/5,1487,Brigade Road,"Quick Bites, Food Court",Pizza,1950,Delivery,Brigade Road
+R10606,Blue Hub,Yes,No,3.1/5,1404,Whitefield,Lounge,"Bengali, American, Kerala, Momos",1250,Desserts,Whitefield
+R10607,Spice Treat  Express,No,No,3.3/5,144,Koramangala,Quick Bites,Rolls,650,Desserts,Koramangala
+R10608,Bengali Bowl,Yes,No,2.6/5,8315,Banashankari,"Pub, Fine Dining","Japanese, Beverages, Burgers",750,Drinks & nightlife,Banashankari
+R10609,The Story,No,No,2.7/5,2436,Richmond Town,Takeaway,"Mughlai, BBQ",1000,Pubs and bars,Richmond Town
+R10610,Tandoori Bowl  Premium,Yes,No,4.2/5,1578,JP Nagar,"Casual Dining, Beverage Shop","Momos, Pizza, Biryani, Japanese",800,Buffet,JP Nagar
+R10611,Coastal Dhaba  Express,Yes,No,3.6/5,1067,Residency Road,Delivery,"Continental, Italian",400,Buffet,Residency Road
+R10612,Awadhi Kitchen,Yes,No,NEW,0,Church Street,Bar,"Mediterranean, BBQ",300,Delivery,Church Street
+R10613,South Lounge  2.0,No,No,4.6/5,309,Sarjapur Road,Fine Dining,"BBQ, Hyderabadi",1300,Buffet,Sarjapur Road
+R10614,Blue Point,No,Yes,-,4,Yelahanka,Delivery,"Desserts, American",400,Drinks & nightlife,Yelahanka
+R10615,Bombay Dhaba  & Co,No,No,-,2,Bellandur,Delivery,"South Indian, Japanese, Punjabi",450,Drinks & nightlife,Bellandur
+R10616,Chettinad Bowl,Yes,No,4.2/5,954,Richmond Town,Sweet Shop,"Andhra, Mexican",800,Buffet,Richmond Town
+R10617,North Court  Classic,Yes,No,3.5/5,1986,Bellandur,Pub,Beverages,550,Pubs and bars,Bellandur
+R10618,Green Bistro  Premium,Yes,No,3.1/5,1637,Indiranagar,Food Court,Kerala,1300,Desserts,Indiranagar
+R10619,The Point  & Co,No,No,4.6/5,14046,Brigade Road,"Sweet Shop, Kiosk","Kerala, South Indian",800,Dine-out,Brigade Road
+R10620,Hyderabadi Place  2.0,No,No,3.9/5,2828,Residency Road,"Quick Bites, Lounge","American, South Indian",450,Buffet,Residency Road
+R10621,Maharaja Stop,Yes,No,3.7/5,1110,Whitefield,Food Court,"Pizza, Japanese, North Indian",250,Buffet,Whitefield
+R10622,Punjab Center,No,No,3.6/5,1884,Electronic City,"Bar, Fine Dining","Japanese, Chinese",300,Dine-out,Electronic City
+R10623,Curry Lounge  Special,Yes,No,4.6/5,448,Yelahanka,"Takeaway, Sweet Shop",Mexican,700,Drinks & nightlife,Yelahanka
+R10624,Biryani Court  & Co,Yes,Yes,3.5/5,9105,Domlur,"Lounge, Food Court","Burgers, Fast Food, South Indian",1300,Desserts,Domlur
+R10625,Cafe Kitchen,Yes,No,NEW,6,Residency Road,Fine Dining,"Cafe, Kerala",300,Drinks & nightlife,Residency Road
+R10626,Golden Story  & Co,Yes,Yes,-,3,JP Nagar,Beverage Shop,"South Indian, Momos, Japanese, American",300,Cafes,JP Nagar
+R10627,Spice Dhaba  Express,No,No,4.3/5,684,Sarjapur Road,Sweet Shop,"Punjabi, Mexican",800,Desserts,Sarjapur Road
+R10628,North Affair,No,No,3.4/5,2152,Bellandur,Takeaway,American,200,Delivery,Bellandur
+R10629,Sizzling Affair  & Co,Yes,No,4.1/5,2295,Church Street,Kiosk,Beverages,1150,Dine-out,Church Street
+R10630,Golden Dhaba,No,No,4.2/5,4997,HSR Layout,"Dessert Parlor, Cafe",Italian,300,Delivery,HSR Layout
+R10631,Green Bowl,Yes,No,4.1/5,218,Banashankari,Fine Dining,"BBQ, Burgers",300,Desserts,Banashankari
+R10632,Masala Corner  Gourmet,No,No,3.5/5,590,Hebbal,Food Court,"Hyderabadi, Italian, Street Food",1600,Cafes,Hebbal
+R10633,Punjab Bar,Yes,No,4.3/5,58,Indiranagar,Pub,"South Indian, Punjabi",1000,Drinks & nightlife,Indiranagar
+R10634,The Lounge,Yes,No,3.5/5,632,JP Nagar,"Cafe, Quick Bites","Rolls, Italian",200,Delivery,JP Nagar
+R10635,Tandoori Point  Deluxe,Yes,No,4.7/5,698,Yelahanka,"Bakery, Lounge",Hyderabadi,500,Buffet,Yelahanka
+R10636,Punjab Corner  Express,Yes,No,3.2/5,2075,Frazer Town,"Beverage Shop, Casual Dining","Street Food, Mexican",300,Dine-out,Frazer Town
+R10637,Blue Place  Original,Yes,No,3.5/5,87,Koramangala,Bakery,"Momos, Pizza",2100,Pubs and bars,Koramangala
+R10638,Frontier Stop,No,No,4.4/5,1558,JP Nagar,Bar,"Fast Food, Healthy Food",400,Cafes,JP Nagar
+R10639,Biryani Plate,Yes,No,3.5/5,12088,Malleshwaram,Bar,Punjabi,600,Cafes,Malleshwaram
+R10640,Bengali Story,Yes,No,3.4/5,133,Sarjapur Road,Cafe,"Mediterranean, Bengali",450,Drinks & nightlife,Sarjapur Road
+R10641,Garden House  Original,Yes,No,3.6/5,767,Banashankari,"Fine Dining, Bar","Japanese, Pizza",550,Delivery,Banashankari
+R10642,Golden Palace,Yes,No,NEW,7,Residency Road,"Kiosk, Lounge",Japanese,1150,Dine-out,Residency Road
+R10643,Lotus Dhaba,No,No,4.3/5,576,Brigade Road,"Casual Dining, Quick Bites","Burgers, Continental",1150,Desserts,Brigade Road
+R10644,The Bar  2.0,Yes,Yes,4.1/5,1007,Hebbal,"Bakery, Casual Dining","Mexican, Italian",650,Drinks & nightlife,Hebbal
+R10645,Golden Bistro,Yes,No,3.4/5,115,Domlur,Delivery,"Cafe, BBQ",1150,Buffet,Domlur
+R10646,Mughal Bowl  Deluxe,Yes,No,3.9/5,1279,Bellandur,Takeaway,Thai,900,Desserts,Bellandur
+R10647,Hyderabadi House  2.0,Yes,No,4.1/5,1650,Indiranagar,Dessert Parlor,"Italian, Andhra, Seafood",1150,Dine-out,Indiranagar
+R10648,Coastal Lounge,No,No,3.1/5,332,Brigade Road,"Food Court, Bar",BBQ,1150,Desserts,Brigade Road
+R10649,Royal Bar  & Co,No,No,4.2/5,1517,Brigade Road,Sweet Shop,"Street Food, Desserts, Mughlai",450,Buffet,Brigade Road
+R10650,Royal Point,Yes,Yes,3.4/5,1130,Banashankari,Delivery,"Momos, Healthy Food, Bakery, Pizza",1150,Buffet,Banashankari
+R10651,Cafe Center,Yes,No,3.4/5,327,Frazer Town,"Takeaway, Kiosk",Pizza,500,Pubs and bars,Frazer Town
+R10652,Biryani Center,No,No,3.0/5,1794,Ulsoor,"Dessert Parlor, Lounge","Andhra, Thai",1600,Delivery,Ulsoor
+R10653,Spice Bistro  Classic,Yes,No,3.9/5,6183,Koramangala,"Delivery, Quick Bites","Pizza, Punjabi",650,Dine-out,Koramangala
+R10654,Bengali Cafe,Yes,No,4.4/5,2048,Ulsoor,Takeaway,South Indian,900,Drinks & nightlife,Ulsoor
+R10655,Bombay Point,Yes,No,4.6/5,1296,Banashankari,Bar,"Andhra, Mexican",650,Pubs and bars,Banashankari
+R10656,Bombay Bowl,Yes,No,3.5/5,458,JP Nagar,"Sweet Shop, Kiosk","Thai, Street Food, Japanese, Mexican",1150,Dine-out,JP Nagar
+R10657,Curry Court,Yes,No,4.0/5,1306,Hebbal,Beverage Shop,"Burgers, Mediterranean",450,Cafes,Hebbal
+R10658,Lotus Treat,Yes,No,3.7/5,2381,Rajajinagar,Pub,Fast Food,350,Dine-out,Rajajinagar
+R10659,Chettinad Story,Yes,No,3.6/5,377,Koramangala,"Kiosk, Sweet Shop","Street Food, BBQ",1550,Desserts,Koramangala
+R10660,Biryani Junction,Yes,No,4.7/5,1894,HSR Layout,"Beverage Shop, Bakery","Bakery, Mughlai, Fast Food",700,Buffet,HSR Layout
+R10661,Golden Kitchen,Yes,No,3.7/5,1713,Ulsoor,Food Court,"Kerala, Street Food, Punjabi",150,Pubs and bars,Ulsoor
+R10662,Golden Kitchen  Classic,No,No,NEW,12,Ulsoor,"Pub, Kiosk","Seafood, Italian",450,Pubs and bars,Ulsoor
+R10663,Blue Square,Yes,Yes,4.6/5,865,Brigade Road,Quick Bites,"Punjabi, American",1300,Delivery,Brigade Road
+R10664,Green Bar,Yes,No,3.3/5,8576,Yelahanka,Dessert Parlor,"Punjabi, Mughlai",800,Desserts,Yelahanka
+R10665,Cafe Story,Yes,No,3.9/5,2393,Yelahanka,Bakery,"Pizza, Rolls, BBQ",550,Delivery,Yelahanka
+R10666,Mughal Hub,Yes,No,4.8/5,697,Bellandur,Kiosk,"Hyderabadi, Chinese",600,Cafes,Bellandur
+R10667,Maharaja Hub  & Co,Yes,No,4.6/5,2151,Cunningham Road,Pub,Kerala,300,Dine-out,Cunningham Road
+R10668,Madras Bowl  2.0,Yes,No,3.3/5,1873,Domlur,Dessert Parlor,Biryani,900,Cafes,Domlur
+R10669,Madras Dhaba  Deluxe,Yes,No,3.9/5,304,HSR Layout,Fine Dining,Street Food,650,Delivery,HSR Layout
+R10670,North Stop  Gourmet,No,No,3.7/5,1113,JP Nagar,Fine Dining,"Kerala, Beverages",550,Delivery,JP Nagar
+R10671,Biryani Stop,No,No,4.4/5,673,Residency Road,Dessert Parlor,Rolls,550,Cafes,Residency Road
+R10672,Frontier Dhaba,Yes,No,3.7/5,1627,JP Nagar,Cafe,"BBQ, American",850,Pubs and bars,JP Nagar
+R10673,Golden Plate  Express,Yes,No,3.6/5,1296,Rajajinagar,Sweet Shop,"Burgers, Thai",150,Delivery,Rajajinagar
+R10674,Silver Plate  Deluxe,Yes,No,4.2/5,1323,Malleshwaram,Lounge,"Seafood, Biryani, Andhra",800,Buffet,Malleshwaram
+R10675,Urban Bowl  Original,No,No,3.9/5,1999,Domlur,Casual Dining,Kerala,600,Desserts,Domlur
+R10676,Lotus Dhaba  2.0,No,Yes,3.3/5,626,Yelahanka,Delivery,"Mediterranean, Fast Food",600,Dine-out,Yelahanka
+R10677,Red Palace,Yes,No,3.4/5,1065,Cunningham Road,"Cafe, Quick Bites","Japanese, Thai",1200,Pubs and bars,Cunningham Road
+R10678,Madras Kitchen,Yes,Yes,3.9/5,2070,Brigade Road,"Fine Dining, Dessert Parlor","Kerala, Chinese",900,Dine-out,Brigade Road
+R10679,Urban Square,Yes,No,3.4/5,1853,Cunningham Road,Bakery,Kerala,650,Dine-out,Cunningham Road
+R10680,South House,Yes,No,-,10,Rajajinagar,Beverage Shop,Hyderabadi,1150,Drinks & nightlife,Rajajinagar
+R10681,Frontier Affair,Yes,No,4.0/5,630,BTM Layout,Cafe,Street Food,700,Pubs and bars,BTM Layout
+R10682,Lotus Bowl,Yes,Yes,4.6/5,116,Banashankari,Takeaway,Rolls,950,Desserts,Banashankari
+R10683,Chettinad Express  2.0,Yes,No,3.4/5,863,Bellandur,"Bakery, Food Court","Japanese, Biryani, Chinese, Seafood",650,Delivery,Bellandur
+R10684,Spice House,Yes,No,3.7/5,1236,Ulsoor,Pub,"Momos, American, North Indian",2100,Drinks & nightlife,Ulsoor
+R10685,Mughal Court  Deluxe,Yes,Yes,4.0/5,1929,Indiranagar,Delivery,"Hyderabadi, Beverages, Mexican",750,Desserts,Indiranagar
+R10686,Frontier Treat,No,No,NEW,6,MG Road,Bakery,"Desserts, Andhra, Cafe, North Indian",1300,Buffet,MG Road
+R10687,Garden Lounge  2.0,No,Yes,3.5/5,66,Marathahalli,Quick Bites,American,650,Pubs and bars,Marathahalli
+R10688,Garden Point,No,No,NEW,15,Bellandur,"Dessert Parlor, Cafe","Street Food, Mexican",2000,Desserts,Bellandur
+R10689,Chettinad Affair  Special,Yes,No,3.8/5,393,MG Road,"Quick Bites, Delivery",Mughlai,1000,Delivery,MG Road
+R10690,Madras Corner,No,No,3.5/5,145,Malleshwaram,Sweet Shop,Mughlai,200,Pubs and bars,Malleshwaram
+R10691,Green Bowl  Premium,Yes,No,3.2/5,2369,Jayanagar,Dessert Parlor,"Italian, Pizza",600,Delivery,Jayanagar
+R10692,Silver Point,Yes,No,3.9/5,109,BTM Layout,Fine Dining,"Italian, Street Food, Punjabi",600,Delivery,BTM Layout
+R10693,North Bistro,No,No,3.3/5,2097,Richmond Town,Casual Dining,Pizza,550,Dine-out,Richmond Town
+R10694,Red Corner,No,No,3.3/5,415,Frazer Town,Bar,Bakery,1250,Dine-out,Frazer Town
+R10695,Awadhi Bistro,Yes,No,3.7/5,2142,Bellandur,Cafe,"Beverages, North Indian, Chinese",600,Cafes,Bellandur
+R10696,The Bowl,Yes,No,3.6/5,1136,Malleshwaram,Food Court,"Hyderabadi, Continental",400,Drinks & nightlife,Malleshwaram
+R10697,Curry Court  & Co,Yes,No,4.1/5,956,MG Road,"Lounge, Food Court","Continental, Chinese",1600,Delivery,MG Road
+R10698,South Square  Original,No,No,3.3/5,1490,Richmond Town,Food Court,"Japanese, South Indian, Kerala, Italian",1600,Pubs and bars,Richmond Town
+R10699,Golden Story  Express,Yes,No,3.4/5,4156,Ulsoor,"Delivery, Bar","Bengali, Japanese",900,Pubs and bars,Ulsoor
+R10700,Awadhi Square,Yes,No,3.1/5,408,HSR Layout,"Delivery, Bakery","Punjabi, Momos",650,Drinks & nightlife,HSR Layout
+R10701,Chettinad Corner  Classic,No,No,3.3/5,110,JP Nagar,Bakery,Bakery,500,Drinks & nightlife,JP Nagar
+R10702,Frontier Palace,No,No,3.6/5,662,Residency Road,"Pub, Bakery","Burgers, Mexican, Healthy Food",300,Pubs and bars,Residency Road
+R10703,Maharaja Court,Yes,No,3.1/5,2041,Residency Road,Dessert Parlor,"American, Mexican, Cafe",1300,Pubs and bars,Residency Road
+R10704,Tandoori Affair,No,No,3.3/5,316,Whitefield,"Kiosk, Pub","Desserts, Continental",1000,Desserts,Whitefield
+R10705,Cafe Cafe  Express,Yes,No,3.7/5,172,BTM Layout,Dessert Parlor,Fast Food,1250,Cafes,BTM Layout
+R10706,Green Affair  Express,Yes,Yes,3.3/5,2331,JP Nagar,"Bar, Takeaway","Momos, Thai",1000,Pubs and bars,JP Nagar
+R10707,Cafe Court,No,No,4.1/5,2083,Hebbal,Sweet Shop,"Fast Food, Pizza, Mexican",950,Desserts,Hebbal
+R10708,North Center,Yes,Yes,-,14,Hebbal,Kiosk,"Rolls, Punjabi",450,Buffet,Hebbal
+R10709,Garden Story  Gourmet,Yes,No,3.9/5,2210,MG Road,Bar,"BBQ, Japanese, Continental",1300,Pubs and bars,MG Road
+R10710,Spice Center  Premium,Yes,No,4.3/5,1699,Cunningham Road,Bar,"Mughlai, Healthy Food, North Indian",850,Drinks & nightlife,Cunningham Road
+R10711,Tandoori Court  Classic,Yes,No,3.7/5,1411,MG Road,Food Court,"Desserts, American",300,Desserts,MG Road
+R10712,Mughal Stop  Original,No,No,NEW,1,Hebbal,Bakery,North Indian,2000,Buffet,Hebbal
+R10713,Masala Cafe,No,No,3.5/5,711,Domlur,Lounge,Mexican,250,Dine-out,Domlur
+R10714,Coastal Square  Original,No,No,3.9/5,163,HSR Layout,"Dessert Parlor, Kiosk",Hyderabadi,400,Buffet,HSR Layout
+R10715,Bombay Affair,No,No,3.7/5,2249,Banashankari,"Pub, Lounge",Fast Food,550,Pubs and bars,Banashankari
+R10716,Royal Palace  Original,No,No,4.3/5,1317,Yelahanka,Lounge,"Burgers, Street Food",1000,Delivery,Yelahanka
+R10717,Bombay Center,Yes,No,4.2/5,230,Indiranagar,Quick Bites,"Bengali, Pizza",1550,Drinks & nightlife,Indiranagar
+R10718,Coastal Point  Classic,No,No,3.5/5,409,JP Nagar,"Food Court, Bakery",Biryani,700,Buffet,JP Nagar
+R10719,Lotus Cafe  & Co,No,Yes,2.8/5,1359,Malleshwaram,"Bakery, Beverage Shop","Continental, Andhra",450,Desserts,Malleshwaram
+R10720,Frontier Square,No,No,4.2/5,46,Rajajinagar,Beverage Shop,"Healthy Food, Burgers, American, Desserts",650,Buffet,Rajajinagar
+R10721,Urban Stop  2.0,No,No,3.5/5,1055,Ulsoor,"Takeaway, Dessert Parlor","Beverages, Rolls",700,Pubs and bars,Ulsoor
+R10722,Bengali Lounge  Special,No,No,4.0/5,281,Domlur,Food Court,Andhra,1250,Pubs and bars,Domlur
+R10723,Masala Plate,Yes,No,3.5/5,632,Sarjapur Road,Cafe,"Cafe, Hyderabadi",900,Pubs and bars,Sarjapur Road
+R10724,Awadhi Corner  2.0,Yes,No,3.3/5,700,Brigade Road,Cafe,"Hyderabadi, Fast Food, North Indian, Thai",200,Pubs and bars,Brigade Road
+R10725,Hyderabadi Square  Deluxe,No,Yes,-,15,Yelahanka,Dessert Parlor,"Thai, Mediterranean",1550,Drinks & nightlife,Yelahanka
+R10726,Bombay Center  Original,Yes,No,4.1/5,921,Frazer Town,"Takeaway, Dessert Parlor","Mexican, Pizza, North Indian",600,Cafes,Frazer Town
+R10727,Hyderabadi Hub,Yes,No,3.7/5,1596,Brigade Road,Takeaway,BBQ,400,Drinks & nightlife,Brigade Road
+R10728,Punjab Square  Gourmet,Yes,No,3.3/5,1540,Jayanagar,Fine Dining,Kerala,650,Buffet,Jayanagar
+R10729,Garden Treat,No,No,-,6,Malleshwaram,Cafe,Pizza,950,Drinks & nightlife,Malleshwaram
+R10730,Hyderabadi Square,Yes,No,4.6/5,1300,Residency Road,Food Court,"South Indian, Hyderabadi",200,Buffet,Residency Road
+R10731,Coastal Center,Yes,No,4.6/5,1191,Hebbal,Kiosk,Japanese,300,Cafes,Hebbal
+R10732,Sizzling Plate,No,No,3.0/5,560,Bellandur,Cafe,"Bengali, Punjabi, Healthy Food",450,Dine-out,Bellandur
+R10733,Chettinad Palace,No,No,4.1/5,1234,BTM Layout,Kiosk,"Hyderabadi, Biryani, Kerala",500,Delivery,BTM Layout
+R10734,Awadhi Lounge  Gourmet,Yes,Yes,3.7/5,101,JP Nagar,Delivery,"Desserts, Mediterranean, Japanese",600,Drinks & nightlife,JP Nagar
+R10735,Cafe Center  Gourmet,Yes,No,4.4/5,152,Electronic City,Bakery,"BBQ, Rolls",4450,Desserts,Electronic City
+R10736,Sizzling Court  Premium,No,No,4.8/5,352,Brigade Road,"Kiosk, Quick Bites",Continental,1200,Cafes,Brigade Road
+R10737,Urban Treat,Yes,No,3.2/5,44,Cunningham Road,"Beverage Shop, Bar",Bengali,650,Drinks & nightlife,Cunningham Road
+R10738,Tandoori Center  2.0,Yes,No,3.8/5,959,Ulsoor,Bakery,"Biryani, American",1150,Dine-out,Ulsoor
+R10739,Sizzling Treat,No,No,3.8/5,5381,Jayanagar,Kiosk,"Biryani, Punjabi",350,Cafes,Jayanagar
+R10740,The Court,Yes,No,3.2/5,898,Church Street,"Lounge, Casual Dining","Hyderabadi, Desserts",550,Buffet,Church Street
+R10741,Garden Story  Classic,Yes,No,-,2,Brigade Road,Kiosk,"Punjabi, Hyderabadi, Andhra, Chinese",800,Desserts,Brigade Road
+R10742,Bombay Court,No,No,4.2/5,1683,Banashankari,Sweet Shop,"Thai, Mediterranean, Rolls",1450,Cafes,Banashankari
+R10743,Red Stop  Premium,Yes,No,3.5/5,10237,BTM Layout,Delivery,Thai,450,Cafes,BTM Layout
+R10744,Red Treat,Yes,No,3.6/5,1957,BTM Layout,Fine Dining,"Japanese, American, North Indian",2050,Delivery,BTM Layout
+R10745,South Center  2.0,Yes,No,4.2/5,9824,Church Street,Delivery,"Punjabi, Fast Food, Bakery, Rolls",1450,Pubs and bars,Church Street
+R10746,Garden Hub,No,No,4.3/5,975,Marathahalli,Fine Dining,"Cafe, BBQ, Momos",250,Dine-out,Marathahalli
+R10747,Golden Plate  Classic,No,No,3.9/5,1015,Koramangala,Beverage Shop,"Street Food, Continental",1300,Desserts,Koramangala
+R10748,Masala Center,Yes,No,3.7/5,2483,Cunningham Road,Kiosk,Seafood,750,Pubs and bars,Cunningham Road
+R10749,Red House  Deluxe,Yes,Yes,4.3/5,609,Malleshwaram,Bar,"Cafe, Italian",1950,Delivery,Malleshwaram
+R10750,Punjab Place,Yes,No,-,1,Brigade Road,Bakery,Healthy Food,900,Drinks & nightlife,Brigade Road
+R10751,Silver Kitchen,Yes,No,NEW,1,Cunningham Road,"Cafe, Fine Dining",Chinese,350,Dine-out,Cunningham Road
+R10752,The Place  Premium,No,No,4.1/5,2022,Indiranagar,Pub,"Punjabi, Continental, Street Food",1250,Desserts,Indiranagar
+R10753,The Express,No,No,4.5/5,928,Indiranagar,Delivery,"Rolls, Continental, BBQ, Cafe",450,Buffet,Indiranagar
+R10754,Bengali Junction  Gourmet,Yes,No,3.9/5,335,Church Street,Beverage Shop,Biryani,350,Drinks & nightlife,Church Street
+R10755,Golden Center  Special,Yes,No,3.8/5,1071,Frazer Town,Casual Dining,"Kerala, Hyderabadi",650,Cafes,Frazer Town
+R10756,The Express  & Co,No,No,4.1/5,1228,Richmond Town,Bar,"Mexican, Mediterranean, South Indian",950,Dine-out,Richmond Town
+R10757,Garden Plate,Yes,No,3.0/5,1345,Malleshwaram,Cafe,"American, Street Food, Andhra, Beverages",1250,Buffet,Malleshwaram
+R10758,Red House,No,No,3.8/5,1567,JP Nagar,Bakery,Biryani,3100,Buffet,JP Nagar
+R10759,Curry Bistro,Yes,Yes,2.7/5,843,Frazer Town,"Pub, Sweet Shop",Bakery,2050,Buffet,Frazer Town
+R10760,Tandoori Junction,Yes,No,4.1/5,97,Bellandur,Food Court,Chinese,450,Buffet,Bellandur
+R10761,Royal Lounge,Yes,Yes,NEW,1,Richmond Town,Sweet Shop,"Punjabi, Beverages, Pizza",800,Buffet,Richmond Town
+R10762,Frontier Plate,Yes,No,4.4/5,1788,Ulsoor,Delivery,"Pizza, South Indian, Beverages",600,Desserts,Ulsoor
+R10763,Coastal Bar,No,Yes,4.0/5,2226,Rajajinagar,Dessert Parlor,"Cafe, Bakery, Mexican",850,Pubs and bars,Rajajinagar
+R10764,Bengali Stop,Yes,No,4.0/5,339,HSR Layout,"Lounge, Casual Dining","Bengali, North Indian",550,Drinks & nightlife,HSR Layout
+R10765,Masala Lounge  Premium,Yes,No,4.5/5,2368,Rajajinagar,Quick Bites,Kerala,750,Drinks & nightlife,Rajajinagar
+R10766,Sizzling Dhaba  Classic,Yes,No,3.8/5,1216,JP Nagar,"Pub, Quick Bites",Mediterranean,1950,Delivery,JP Nagar
+R10767,Frontier Cafe  Gourmet,Yes,No,3.9/5,2420,Frazer Town,Casual Dining,"South Indian, American",500,Delivery,Frazer Town
+R10768,Sizzling Lounge,Yes,No,3.5/5,2013,Malleshwaram,Fine Dining,"Chinese, American, Desserts",700,Cafes,Malleshwaram
+R10769,Tandoori Bar,Yes,No,3.5/5,2268,Banashankari,Takeaway,Hyderabadi,350,Dine-out,Banashankari
+R10770,Hyderabadi Point,Yes,No,4.1/5,12348,Brigade Road,Pub,Healthy Food,150,Desserts,Brigade Road
+R10771,Golden Stop,No,Yes,3.6/5,2395,Marathahalli,"Sweet Shop, Food Court","Italian, Mughlai, Continental, Pizza",3000,Desserts,Marathahalli
+R10772,Garden Place,Yes,No,NEW,13,Hebbal,"Quick Bites, Kiosk",Momos,2100,Desserts,Hebbal
+R10773,Lotus Hub  2.0,Yes,Yes,3.2/5,13252,JP Nagar,Quick Bites,"Fast Food, Biryani",400,Drinks & nightlife,JP Nagar
+R10774,Sizzling Cafe,Yes,Yes,3.6/5,4745,Brigade Road,"Beverage Shop, Fine Dining","Biryani, Hyderabadi, American",750,Buffet,Brigade Road
+R10775,Urban Square  Classic,No,No,4.3/5,1317,Koramangala,Food Court,"Thai, Mediterranean, Andhra, Healthy Food",1550,Desserts,Koramangala
+R10776,Awadhi Corner,Yes,No,4.0/5,1183,Whitefield,Casual Dining,"Street Food, Chinese",950,Pubs and bars,Whitefield
+R10777,Mughal Kitchen,Yes,No,3.6/5,1344,Bellandur,Takeaway,"Healthy Food, Punjabi, Bengali",950,Desserts,Bellandur
+R10778,Mughal Junction  Express,No,No,4.4/5,1332,Yelahanka,Dessert Parlor,Cafe,650,Delivery,Yelahanka
+R10779,Curry Center,Yes,No,3.9/5,1485,Hebbal,Sweet Shop,"BBQ, Mughlai",450,Drinks & nightlife,Hebbal
+R10780,Maharaja Affair,Yes,No,3.4/5,1540,Bellandur,"Kiosk, Bar","Cafe, Continental",500,Delivery,Bellandur
+R10781,Hyderabadi House  Express,No,No,3.7/5,820,Rajajinagar,Fine Dining,"American, Japanese",500,Cafes,Rajajinagar
+R10782,Green Kitchen  & Co,Yes,No,4.4/5,1738,Richmond Town,Casual Dining,Andhra,1000,Desserts,Richmond Town
+R10783,Maharaja Bowl  Gourmet,Yes,No,4.2/5,1302,JP Nagar,"Beverage Shop, Takeaway",Andhra,250,Buffet,JP Nagar
+R10784,Curry Lounge  Deluxe,No,No,4.3/5,715,Electronic City,Delivery,"Japanese, Bengali",1450,Desserts,Electronic City
+R10785,Punjab Bowl  & Co,Yes,No,4.3/5,99,Electronic City,Pub,"Seafood, Momos",800,Buffet,Electronic City
+R10786,The Cafe  Premium,Yes,No,3.1/5,1559,Bellandur,"Pub, Bar",Punjabi,200,Desserts,Bellandur
+R10787,North Bistro  Express,Yes,No,4.0/5,2403,Domlur,Delivery,"Thai, Mexican, South Indian",1200,Drinks & nightlife,Domlur
+R10788,Lotus Treat  Special,Yes,Yes,4.1/5,1205,Rajajinagar,Kiosk,Japanese,500,Cafes,Rajajinagar
+R10789,Chettinad Stop,No,No,3.3/5,692,Jayanagar,Quick Bites,Italian,550,Dine-out,Jayanagar
+R10790,Coastal Story  Special,No,No,NEW,5,Residency Road,Beverage Shop,BBQ,1450,Cafes,Residency Road
+R10791,The Kitchen,No,No,3.9/5,1148,Banashankari,Quick Bites,"Mughlai, Kerala, Andhra",1200,Desserts,Banashankari
+R10792,Cafe House  Special,No,No,3.3/5,2133,Domlur,Beverage Shop,"Burgers, Desserts, BBQ",2050,Dine-out,Domlur
+R10793,Punjab Junction,Yes,No,4.1/5,1544,Koramangala,Delivery,"Biryani, Japanese, Burgers",950,Desserts,Koramangala
+R10794,Red Square,No,No,4.2/5,1803,Malleshwaram,Fine Dining,"Biryani, Mediterranean",350,Cafes,Malleshwaram
+R10795,Biryani Palace  Original,No,No,3.8/5,1209,Sarjapur Road,Casual Dining,"Rolls, American, Chinese, Mexican",600,Dine-out,Sarjapur Road
+R10796,The House,Yes,No,-,6,Frazer Town,Casual Dining,"Cafe, Seafood",800,Dine-out,Frazer Town
+R10797,South Corner  Special,No,No,4.2/5,1806,Frazer Town,Cafe,"Biryani, Chinese, Andhra",450,Cafes,Frazer Town
+R10798,Cafe Affair,Yes,No,3.6/5,2332,Jayanagar,Quick Bites,South Indian,450,Pubs and bars,Jayanagar
+R10799,Urban Bowl,No,No,2.8/5,1529,Electronic City,Lounge,"Healthy Food, Pizza, Cafe",1000,Dine-out,Electronic City
+R10800,Cafe Spot,No,No,4.1/5,1009,Koramangala,Dessert Parlor,"BBQ, Beverages",650,Buffet,Koramangala
+R10801,Madras Palace,Yes,No,2.9/5,276,Indiranagar,Beverage Shop,"Japanese, American",3100,Delivery,Indiranagar
+R10802,Tandoori Dhaba  Original,No,No,2.9/5,968,Domlur,"Bakery, Cafe","Bengali, Thai",1500,Buffet,Domlur
+R10803,Urban Story  Special,Yes,No,3.7/5,5409,Indiranagar,Beverage Shop,"Hyderabadi, Bakery",1300,Drinks & nightlife,Indiranagar
+R10804,Chettinad Junction  Express,Yes,Yes,3.5/5,5,Jayanagar,"Kiosk, Takeaway","American, Italian, Desserts",700,Pubs and bars,Jayanagar
+R10805,Awadhi Dhaba  Original,Yes,No,4.4/5,8048,Richmond Town,Fine Dining,"Mexican, BBQ, Beverages",450,Desserts,Richmond Town
+R10806,Sizzling Hub,Yes,Yes,4.2/5,616,MG Road,"Food Court, Bakery","Punjabi, American",500,Drinks & nightlife,MG Road
+R10807,Coastal Junction  Express,Yes,No,4.0/5,1846,Brigade Road,"Food Court, Takeaway","Bakery, Burgers",750,Buffet,Brigade Road
+R10808,Masala Hub  2.0,Yes,No,2.8/5,744,Residency Road,Bakery,"Seafood, Andhra, Mexican",500,Desserts,Residency Road
+R10809,Silver Corner  2.0,Yes,No,2.8/5,2423,Domlur,Sweet Shop,"Seafood, South Indian, Mediterranean, Pizza",800,Dine-out,Domlur
+R10810,Silver Bar  Premium,Yes,No,3.6/5,1714,Domlur,Kiosk,"Bengali, Fast Food",600,Drinks & nightlife,Domlur
+R10811,Frontier Square  Express,Yes,No,3.8/5,200,Electronic City,Kiosk,"Japanese, North Indian",800,Pubs and bars,Electronic City
+R10812,Awadhi Spot  Gourmet,Yes,No,3.8/5,966,Malleshwaram,Bakery,Kerala,300,Buffet,Malleshwaram
+R10813,Masala Stop  Original,Yes,Yes,3.4/5,1707,Rajajinagar,Cafe,"Burgers, Bakery",500,Buffet,Rajajinagar
+R10814,Masala Express,No,No,3.2/5,1144,Church Street,"Bakery, Cafe","Biryani, Street Food",2000,Dine-out,Church Street
+R10815,Madras Place,Yes,No,-,12,Residency Road,Sweet Shop,"Seafood, Thai",400,Dine-out,Residency Road
+R10816,Mughal Lounge,No,Yes,3.2/5,2029,Banashankari,Pub,"Momos, South Indian",250,Buffet,Banashankari
+R10817,Chettinad Palace  Premium,Yes,No,2.9/5,4072,Domlur,Sweet Shop,Continental,800,Buffet,Domlur
+R10818,Mughal Court  Special,No,No,3.4/5,565,Malleshwaram,"Dessert Parlor, Bakery","Chinese, BBQ, Mexican",300,Drinks & nightlife,Malleshwaram
+R10819,Biryani Bistro  Express,Yes,No,4.9/5,2474,HSR Layout,Quick Bites,"Burgers, Cafe, Momos, Italian",400,Dine-out,HSR Layout
+R10820,Green Junction  Express,Yes,No,4.5/5,2369,Hebbal,Lounge,"Italian, Momos",500,Delivery,Hebbal
+R10821,Lotus Bistro  Premium,Yes,Yes,4.2/5,10314,Indiranagar,Bakery,"Italian, Desserts",400,Buffet,Indiranagar
+R10822,Masala Treat  Gourmet,No,Yes,3.8/5,2092,Rajajinagar,Lounge,"Bengali, Seafood, Pizza",1250,Desserts,Rajajinagar
+R10823,Bengali Bowl  Deluxe,Yes,No,3.5/5,562,Yelahanka,Bar,Fast Food,700,Drinks & nightlife,Yelahanka
+R10824,Blue Stop,No,No,3.8/5,300,BTM Layout,"Dessert Parlor, Quick Bites","Kerala, Biryani",900,Desserts,BTM Layout
+R10825,Tandoori Court  2.0,Yes,No,4.0/5,1688,Sarjapur Road,Fine Dining,"Rolls, Kerala",300,Delivery,Sarjapur Road
+R10826,Frontier Bowl,No,No,4.3/5,249,Sarjapur Road,Takeaway,Beverages,450,Cafes,Sarjapur Road
+R10827,Silver Corner  Original,Yes,No,4.5/5,1133,Malleshwaram,Fine Dining,Momos,400,Drinks & nightlife,Malleshwaram
+R10828,Madras Plate,Yes,No,4.4/5,443,MG Road,Delivery,"Hyderabadi, Bakery, Street Food",1550,Drinks & nightlife,MG Road
+R10829,South Square,Yes,Yes,3.9/5,1745,Electronic City,Pub,"Healthy Food, Andhra",800,Buffet,Electronic City
+R10830,Hyderabadi Lounge,No,No,3.8/5,2024,Hebbal,Quick Bites,Momos,300,Pubs and bars,Hebbal
+R10831,Royal Affair,Yes,No,3.2/5,2251,BTM Layout,Delivery,Italian,200,Dine-out,BTM Layout
+R10832,Garden Affair  Deluxe,Yes,Yes,3.8/5,13788,Electronic City,Pub,"Pizza, North Indian, Bakery",1250,Pubs and bars,Electronic City
+R10833,South Court  Special,Yes,No,2.6/5,1434,Residency Road,Food Court,Pizza,200,Drinks & nightlife,Residency Road
+R10834,Curry Affair  2.0,Yes,Yes,3.9/5,255,Marathahalli,Casual Dining,Bakery,1000,Drinks & nightlife,Marathahalli
+R10835,South Hub,No,Yes,4.2/5,148,Richmond Town,"Takeaway, Quick Bites",Mughlai,400,Desserts,Richmond Town
+R10836,Tandoori Bistro  2.0,Yes,No,4.9/5,2403,Banashankari,Bar,"Bengali, Biryani",1950,Cafes,Banashankari
+R10837,Awadhi Bar  Express,Yes,No,3.4/5,808,Malleshwaram,"Fine Dining, Quick Bites","Italian, Seafood, Punjabi",350,Cafes,Malleshwaram
+R10838,Hyderabadi Stop,No,Yes,3.8/5,212,Domlur,Quick Bites,Street Food,200,Delivery,Domlur
+R10839,Blue Treat  Original,No,No,4.1/5,371,Domlur,Takeaway,"Street Food, Chinese, Pizza",1150,Cafes,Domlur
+R10840,Golden House  2.0,No,No,4.3/5,407,Hebbal,Casual Dining,"Pizza, Andhra, North Indian",1000,Delivery,Hebbal
+R10841,Hyderabadi Spot  Special,Yes,No,4.9/5,610,Yelahanka,Dessert Parlor,"Bakery, Burgers",250,Pubs and bars,Yelahanka
+R10842,Green Kitchen,Yes,No,4.5/5,1011,Frazer Town,Bakery,"Desserts, BBQ, Continental",500,Cafes,Frazer Town
+R10843,Madras Bowl,Yes,Yes,4.0/5,2367,Indiranagar,Casual Dining,"South Indian, Japanese",300,Dine-out,Indiranagar
+R10844,Lotus Express,Yes,No,3.8/5,1064,Frazer Town,Fine Dining,"Bakery, Fast Food",650,Drinks & nightlife,Frazer Town
+R10845,Urban Cafe  2.0,Yes,Yes,3.4/5,704,Frazer Town,Food Court,"Beverages, Mughlai",150,Pubs and bars,Frazer Town
+R10846,Royal Cafe  Classic,Yes,No,4.0/5,943,Church Street,Pub,Biryani,2000,Drinks & nightlife,Church Street
+R10847,Urban Lounge,Yes,No,3.6/5,2177,Koramangala,"Food Court, Quick Bites","Street Food, Punjabi",750,Pubs and bars,Koramangala
+R10848,Red Dhaba  Deluxe,Yes,No,3.8/5,505,Marathahalli,"Sweet Shop, Quick Bites",Punjabi,650,Drinks & nightlife,Marathahalli
+R10849,Garden Express,Yes,Yes,4.2/5,815,BTM Layout,Bakery,"South Indian, Momos, Japanese, Rolls",200,Buffet,BTM Layout
+R10850,Lotus Center,Yes,No,4.8/5,2268,Sarjapur Road,"Casual Dining, Cafe",North Indian,4500,Dine-out,Sarjapur Road
+R10851,Tandoori Point  Gourmet,Yes,Yes,3.6/5,2042,MG Road,"Bar, Quick Bites","Bakery, Japanese, North Indian, Momos",750,Desserts,MG Road
+R10852,Cafe Kitchen  Gourmet,Yes,Yes,3.7/5,930,Sarjapur Road,Beverage Shop,Continental,1150,Cafes,Sarjapur Road
+R10853,The Story  Deluxe,Yes,No,4.4/5,1377,Whitefield,Kiosk,Pizza,1600,Cafes,Whitefield
+R10854,Mughal House,Yes,No,3.8/5,398,BTM Layout,Beverage Shop,South Indian,2000,Dine-out,BTM Layout
+R10855,Silver Affair  Premium,Yes,No,3.7/5,2348,Frazer Town,"Takeaway, Sweet Shop","Momos, Continental",800,Delivery,Frazer Town
+R10856,Golden Kitchen  Express,No,Yes,3.9/5,1958,Hebbal,"Lounge, Cafe","Biryani, Fast Food",900,Buffet,Hebbal
+R10857,Tandoori Spot,Yes,Yes,4.2/5,2317,Whitefield,"Dessert Parlor, Bar",North Indian,850,Delivery,Whitefield
+R10858,Mughal Bistro,Yes,No,3.2/5,2463,Richmond Town,Beverage Shop,"Momos, BBQ",600,Dine-out,Richmond Town
+R10859,Maharaja Hub,Yes,Yes,3.6/5,801,Jayanagar,Beverage Shop,"Healthy Food, Fast Food, Beverages",1150,Desserts,Jayanagar
+R10860,Chettinad Point,Yes,No,NEW,15,BTM Layout,Quick Bites,"Japanese, Momos",150,Cafes,BTM Layout
+R10861,Golden Affair,No,No,3.5/5,1486,Sarjapur Road,Kiosk,"North Indian, Healthy Food",1300,Pubs and bars,Sarjapur Road
+R10862,Garden Spot  2.0,No,No,-,4,Malleshwaram,Bakery,"Continental, Japanese",900,Pubs and bars,Malleshwaram
+R10863,Lotus Affair  Original,No,Yes,3.2/5,784,Brigade Road,Kiosk,"Desserts, Healthy Food, Biryani",1150,Dine-out,Brigade Road
+R10864,Cafe Bowl,No,No,4.4/5,677,Marathahalli,Pub,"Japanese, Andhra, Thai",1450,Buffet,Marathahalli
+R10865,Urban Junction,No,No,3.1/5,201,Malleshwaram,Bar,"Chinese, Beverages",700,Pubs and bars,Malleshwaram
+R10866,Golden Court  Classic,No,No,4.5/5,8535,Marathahalli,Dessert Parlor,American,600,Desserts,Marathahalli
+R10867,Bengali Junction,Yes,No,3.6/5,200,Yelahanka,Bar,Burgers,450,Dine-out,Yelahanka
+R10868,Frontier Point  Deluxe,Yes,No,4.2/5,706,Malleshwaram,Lounge,"Mediterranean, North Indian, Biryani, Rolls",4550,Drinks & nightlife,Malleshwaram
+R10869,Spice Cafe  Classic,Yes,No,3.6/5,2035,Church Street,Delivery,Chinese,1600,Delivery,Church Street
+R10870,Curry Square  2.0,No,No,2.5/5,392,MG Road,"Delivery, Fine Dining",Desserts,1150,Desserts,MG Road
+R10871,Lotus Treat  2.0,Yes,No,3.7/5,752,Jayanagar,Kiosk,"Mughlai, Bengali, Street Food, Cafe",850,Pubs and bars,Jayanagar
+R10872,Maharaja Point  & Co,No,Yes,4.2/5,1846,Koramangala,Food Court,"Pizza, Kerala",500,Desserts,Koramangala
+R10873,Bombay Place  Original,Yes,No,3.9/5,68,Koramangala,Cafe,Healthy Food,400,Drinks & nightlife,Koramangala
+R10874,Coastal Court,Yes,No,3.9/5,1837,Richmond Town,Bar,Chinese,750,Buffet,Richmond Town
+R10875,Chettinad Hub,Yes,No,3.2/5,2424,Richmond Town,Takeaway,"Street Food, Beverages",1200,Cafes,Richmond Town
+R10876,Sizzling Story  Special,Yes,No,4.5/5,1226,Brigade Road,"Bar, Lounge","Chinese, Kerala",300,Desserts,Brigade Road
+R10877,Hyderabadi Bar,Yes,No,-,14,Electronic City,Quick Bites,"Chinese, Pizza, Kerala, Hyderabadi",2950,Dine-out,Electronic City
+R10878,Red Hub,Yes,No,3.7/5,161,Hebbal,Lounge,Kerala,400,Delivery,Hebbal
+R10879,Royal Place,Yes,No,3.7/5,1875,Koramangala,Cafe,Street Food,450,Pubs and bars,Koramangala
+R10880,Coastal Plate  Special,Yes,No,3.4/5,1209,Marathahalli,Cafe,"Pizza, Bengali",1150,Pubs and bars,Marathahalli
+R10881,Masala Cafe  & Co,Yes,No,3.6/5,733,Brigade Road,Bar,Bengali,400,Delivery,Brigade Road
+R10882,Madras Center,Yes,No,2.7/5,2298,Church Street,Pub,"Desserts, Thai",2100,Buffet,Church Street
+R10883,Awadhi Court,No,No,-,9,Frazer Town,Kiosk,"BBQ, Healthy Food",700,Desserts,Frazer Town
+R10884,Awadhi Lounge  Deluxe,Yes,No,4.7/5,865,Whitefield,Fine Dining,Healthy Food,500,Cafes,Whitefield
+R10885,Madras Express  Classic,Yes,No,NEW,8,BTM Layout,Pub,"Beverages, Burgers, Seafood",300,Cafes,BTM Layout
+R10886,Tandoori Place,Yes,Yes,4.0/5,8414,BTM Layout,Lounge,"Rolls, Burgers",550,Cafes,BTM Layout
+R10887,Lotus Court,No,No,4.2/5,1706,Banashankari,Dessert Parlor,Mughlai,450,Dine-out,Banashankari
+R10888,Blue Center  Special,Yes,No,3.3/5,1758,Koramangala,Beverage Shop,South Indian,300,Delivery,Koramangala
+R10889,Garden Bowl  Deluxe,Yes,No,4.1/5,288,Brigade Road,Casual Dining,"Kerala, Japanese",750,Drinks & nightlife,Brigade Road
+R10890,Sizzling Lounge  Deluxe,Yes,No,2.8/5,1203,BTM Layout,"Cafe, Bakery","Pizza, Punjabi, Mughlai",1600,Cafes,BTM Layout
+R10891,Urban Corner  2.0,No,No,3.9/5,2489,Frazer Town,Dessert Parlor,"South Indian, Thai",900,Dine-out,Frazer Town
+R10892,Maharaja Bistro  2.0,Yes,No,3.6/5,1936,Ulsoor,Fine Dining,Mughlai,1450,Desserts,Ulsoor
+R10893,Coastal Point,Yes,No,3.5/5,2097,Richmond Town,"Takeaway, Pub","Pizza, Italian",550,Drinks & nightlife,Richmond Town
+R10894,North Express,Yes,No,4.4/5,894,Frazer Town,Cafe,"Bakery, North Indian, Cafe, Mughlai",400,Drinks & nightlife,Frazer Town
+R10895,Maharaja Treat,Yes,No,3.4/5,1266,HSR Layout,Pub,"Pizza, Momos",750,Pubs and bars,HSR Layout
+R10896,Hyderabadi Dhaba,Yes,No,3.7/5,2045,Cunningham Road,Kiosk,"Healthy Food, Rolls",1450,Buffet,Cunningham Road
+R10897,The Square  & Co,Yes,No,3.9/5,465,Ulsoor,"Bakery, Cafe","Street Food, Bakery",750,Cafes,Ulsoor
+R10898,Hyderabadi Story,No,No,2.7/5,1091,Bellandur,Pub,"BBQ, Rolls, Bengali",550,Drinks & nightlife,Bellandur
+R10899,Hyderabadi Kitchen,No,No,4.9/5,972,Frazer Town,Bar,"Bengali, Cafe, Italian",800,Pubs and bars,Frazer Town
+R10900,Red Story,No,Yes,4.0/5,690,Cunningham Road,"Food Court, Bakery","Chinese, Beverages",450,Drinks & nightlife,Cunningham Road
+R10901,Bombay Junction  Gourmet,Yes,No,3.3/5,478,HSR Layout,"Kiosk, Food Court","Japanese, Mediterranean, Burgers, Hyderabadi",350,Dine-out,HSR Layout
+R10902,Royal Bar  Premium,Yes,No,3.2/5,815,Cunningham Road,"Casual Dining, Dessert Parlor","Japanese, Thai",500,Drinks & nightlife,Cunningham Road
+R10903,Biryani Treat  Express,Yes,No,4.7/5,2366,BTM Layout,Dessert Parlor,"North Indian, Healthy Food",1250,Drinks & nightlife,BTM Layout
+R10904,Golden Stop  Deluxe,No,No,3.3/5,2394,Koramangala,"Delivery, Fine Dining",Desserts,450,Dine-out,Koramangala
+R10905,Biryani Hub,Yes,Yes,4.2/5,225,Church Street,Fine Dining,American,550,Dine-out,Church Street
+R10906,Red Square  Deluxe,Yes,No,4.2/5,443,Electronic City,"Cafe, Beverage Shop","Kerala, North Indian, Fast Food",1000,Buffet,Electronic City
+R10907,Maharaja Kitchen  Gourmet,Yes,No,3.9/5,1738,MG Road,Bakery,"Hyderabadi, Burgers",4600,Delivery,MG Road
+R10908,Spice Express,No,No,3.3/5,114,Cunningham Road,"Lounge, Delivery",Thai,500,Desserts,Cunningham Road
+R10909,The Bistro,Yes,No,3.5/5,129,HSR Layout,"Food Court, Casual Dining","Biryani, BBQ",150,Buffet,HSR Layout
+R10910,Blue Dhaba,Yes,No,3.9/5,721,Jayanagar,Bar,"Mexican, Street Food",1600,Desserts,Jayanagar
+R10911,Curry Lounge  & Co,Yes,No,3.9/5,646,Banashankari,"Beverage Shop, Takeaway","Japanese, Healthy Food, Continental",200,Dine-out,Banashankari
+R10912,Bombay House  Express,Yes,No,3.1/5,3611,HSR Layout,Bar,"Mediterranean, Italian",1500,Buffet,HSR Layout
+R10913,Bengali Point  Gourmet,No,No,4.2/5,274,JP Nagar,Bar,"South Indian, Seafood",650,Desserts,JP Nagar
+R10914,Green Center,Yes,No,3.8/5,1803,Rajajinagar,Lounge,"Italian, Japanese, Bakery",500,Cafes,Rajajinagar
+R10915,Silver Court,Yes,No,3.6/5,471,Banashankari,"Quick Bites, Food Court","Desserts, Mughlai, Momos",550,Buffet,Banashankari
+R10916,Punjab Bar  Original,No,No,4.4/5,229,Richmond Town,Casual Dining,"Hyderabadi, Kerala",500,Cafes,Richmond Town
+R10917,Madras Square,Yes,Yes,3.7/5,2412,Richmond Town,Beverage Shop,"Chinese, Street Food, Bakery",600,Delivery,Richmond Town
+R10918,Bengali Hub  & Co,Yes,No,3.2/5,959,Banashankari,"Bakery, Fine Dining","Street Food, Mughlai, South Indian, Seafood",200,Desserts,Banashankari
+R10919,Hyderabadi Square  Gourmet,Yes,No,3.2/5,2423,JP Nagar,Takeaway,"BBQ, Continental",650,Dine-out,JP Nagar
+R10920,Royal Plate  Premium,Yes,Yes,3.8/5,2384,Church Street,Fine Dining,"Kerala, Fast Food, Mughlai",750,Delivery,Church Street
+R10921,Hyderabadi Treat,No,No,3.4/5,1023,Domlur,Dessert Parlor,"Beverages, Continental",200,Cafes,Domlur
+R10922,Bengali Court  2.0,Yes,No,3.5/5,1670,Hebbal,Lounge,"Seafood, Burgers, Fast Food, Desserts",750,Dine-out,Hebbal
+R10923,Royal Bistro  Express,Yes,Yes,3.6/5,95,Whitefield,Quick Bites,Healthy Food,400,Delivery,Whitefield
+R10924,The Affair,Yes,No,3.7/5,1404,Marathahalli,Dessert Parlor,"BBQ, Italian",500,Cafes,Marathahalli
+R10925,Bombay Hub  Gourmet,Yes,No,NEW,6,Ulsoor,Casual Dining,"Japanese, Thai, Rolls",150,Drinks & nightlife,Ulsoor
+R10926,Urban Corner  Express,Yes,No,2.7/5,16,Banashankari,"Cafe, Quick Bites",Mediterranean,500,Pubs and bars,Banashankari
+R10927,Lotus Cafe,No,No,3.5/5,1024,Yelahanka,Bar,"Beverages, Bakery",800,Drinks & nightlife,Yelahanka
+R10928,Chettinad Plate,No,Yes,3.5/5,1961,Marathahalli,Takeaway,"South Indian, Mexican, Italian",200,Desserts,Marathahalli
+R10929,Frontier Story  Gourmet,Yes,No,3.6/5,1292,Ulsoor,Quick Bites,"Desserts, Cafe",500,Desserts,Ulsoor
+R10930,Bombay House  Gourmet,Yes,No,4.2/5,197,Malleshwaram,"Pub, Beverage Shop",Momos,850,Desserts,Malleshwaram
+R10931,Bombay Bistro  Classic,Yes,Yes,3.7/5,1740,Bellandur,"Bakery, Lounge","Bengali, Mediterranean, Seafood",2100,Cafes,Bellandur
+R10932,Spice Bistro  Premium,Yes,No,3.2/5,1383,Indiranagar,Pub,"Andhra, Mexican",350,Buffet,Indiranagar
+R10933,Sizzling Spot,No,Yes,3.2/5,1856,Bellandur,Fine Dining,"Continental, Burgers",500,Desserts,Bellandur
+R10934,Spice Express  Express,No,Yes,2.5/5,2189,Frazer Town,Casual Dining,Momos,3000,Buffet,Frazer Town
+R10935,Garden House,Yes,Yes,3.8/5,677,Rajajinagar,Food Court,Mughlai,300,Cafes,Rajajinagar
+R10936,Bengali Kitchen,Yes,No,4.1/5,528,Hebbal,Delivery,"Momos, Desserts",600,Buffet,Hebbal
+R10937,Curry Dhaba,Yes,No,3.7/5,319,Jayanagar,Food Court,"Beverages, Burgers, Street Food, Andhra",1150,Drinks & nightlife,Jayanagar
+R10938,Maharaja Spot  2.0,Yes,Yes,3.6/5,303,Church Street,"Pub, Lounge",Rolls,150,Cafes,Church Street
+R10939,Blue Kitchen  Deluxe,Yes,No,4.0/5,2238,BTM Layout,Kiosk,Rolls,450,Buffet,BTM Layout
+R10940,The Plate  Premium,Yes,No,3.3/5,275,Domlur,Food Court,"Italian, North Indian, Kerala",1000,Cafes,Domlur
+R10941,Mughal Center  Special,Yes,No,3.7/5,1586,Yelahanka,Bar,"Burgers, Continental",1500,Delivery,Yelahanka
+R10942,Masala Lounge,Yes,No,4.1/5,154,Cunningham Road,"Lounge, Food Court","Punjabi, Desserts, Mughlai, Continental",1550,Dine-out,Cunningham Road
+R10943,North Treat,Yes,No,4.2/5,2256,Malleshwaram,"Cafe, Bar",Mughlai,700,Drinks & nightlife,Malleshwaram
+R10944,The Hub  & Co,Yes,No,-,12,Banashankari,Quick Bites,North Indian,650,Drinks & nightlife,Banashankari
+R10945,Hyderabadi Express  & Co,No,Yes,4.5/5,2270,Brigade Road,Pub,"Bengali, BBQ, Burgers, South Indian",1300,Desserts,Brigade Road
+R10946,Frontier Express  Deluxe,No,No,4.1/5,7070,Brigade Road,"Bar, Takeaway","Chinese, Cafe",200,Desserts,Brigade Road
+R10947,South Spot,Yes,Yes,3.1/5,374,Marathahalli,"Casual Dining, Sweet Shop","Cafe, Italian",600,Pubs and bars,Marathahalli
+R10948,Bengali Affair  2.0,Yes,No,4.5/5,1595,Koramangala,Lounge,"Street Food, BBQ",1500,Desserts,Koramangala
+R10949,Spice Place,Yes,No,3.8/5,2143,JP Nagar,Dessert Parlor,"Street Food, Rolls, North Indian, Burgers",2100,Cafes,JP Nagar
+R10950,Madras Court,Yes,No,3.3/5,570,Malleshwaram,Sweet Shop,Street Food,950,Delivery,Malleshwaram
+R10951,Garden Plate,Yes,No,3.6/5,190,Residency Road,Casual Dining,"Continental, Rolls, Mexican",700,Drinks & nightlife,Residency Road
+R10952,Maharaja Place,Yes,No,3.4/5,562,Bellandur,"Lounge, Cafe","Andhra, Cafe, Momos, Pizza",1600,Buffet,Bellandur
+R10953,Mughal Corner  Express,No,No,2.9/5,3579,Indiranagar,"Lounge, Pub","South Indian, Chinese",450,Buffet,Indiranagar
+R10954,Awadhi Treat,No,Yes,4.5/5,766,Cunningham Road,"Food Court, Bakery",Healthy Food,1450,Buffet,Cunningham Road
+R10955,Royal Bar  Classic,Yes,No,NEW,15,Electronic City,"Beverage Shop, Pub",BBQ,800,Dine-out,Electronic City
+R10956,Sizzling Court,Yes,No,3.3/5,878,Rajajinagar,Bar,American,1150,Pubs and bars,Rajajinagar
+R10957,Cafe Lounge  Express,No,Yes,4.1/5,7944,Indiranagar,Sweet Shop,"Andhra, Thai",400,Buffet,Indiranagar
+R10958,North Dhaba  Premium,Yes,No,4.0/5,6972,Hebbal,Food Court,"Biryani, Bengali",800,Delivery,Hebbal
+R10959,Bengali Dhaba,Yes,No,3.6/5,1225,BTM Layout,Bakery,"Mediterranean, Healthy Food",600,Drinks & nightlife,BTM Layout
+R10960,Coastal Cafe  Gourmet,Yes,No,3.4/5,12804,Ulsoor,Casual Dining,"Andhra, Italian",1500,Buffet,Ulsoor
+R10961,Hyderabadi Express,Yes,Yes,4.5/5,1828,Indiranagar,Cafe,North Indian,600,Cafes,Indiranagar
+R10962,Royal House  Classic,No,No,3.3/5,754,Church Street,"Pub, Kiosk","Desserts, Mediterranean",1000,Buffet,Church Street
+R10963,North Dhaba  Original,Yes,No,4.7/5,2441,Church Street,"Bar, Pub","North Indian, Bakery",350,Buffet,Church Street
+R10964,Spice Cafe  Gourmet,Yes,No,4.0/5,1141,Indiranagar,"Takeaway, Casual Dining","Punjabi, Burgers",500,Dine-out,Indiranagar
+R10965,Tandoori Bowl,Yes,No,3.6/5,1476,Residency Road,Bakery,"Cafe, Continental",150,Buffet,Residency Road
+R10966,Spice Stop  Gourmet,Yes,No,3.0/5,1960,Residency Road,Delivery,"BBQ, Desserts, Punjabi, Hyderabadi",400,Drinks & nightlife,Residency Road
+R10967,Punjab Square,Yes,No,3.6/5,10540,Banashankari,Beverage Shop,"Cafe, North Indian, Biryani",450,Pubs and bars,Banashankari
+R10968,Hyderabadi Court  Classic,Yes,Yes,4.1/5,2350,BTM Layout,Delivery,"Rolls, Italian",200,Dine-out,BTM Layout
+R10969,Royal Stop,Yes,No,-,13,Sarjapur Road,Casual Dining,Momos,300,Desserts,Sarjapur Road
+R10970,Awadhi House  Premium,No,No,3.9/5,2309,Hebbal,Beverage Shop,"Mughlai, Chinese",300,Delivery,Hebbal
+R10971,The Cafe  Deluxe,Yes,No,-,4,Banashankari,Lounge,Desserts,650,Buffet,Banashankari
+R10972,Sizzling Center  Original,Yes,No,3.8/5,779,JP Nagar,Sweet Shop,"Hyderabadi, Mughlai",200,Dine-out,JP Nagar
+R10973,Chettinad Lounge,Yes,No,3.7/5,2065,Hebbal,Lounge,"Pizza, Bengali",1450,Drinks & nightlife,Hebbal
+R10974,Royal Place  Premium,No,No,3.9/5,1542,BTM Layout,Bar,"Mughlai, Seafood",800,Delivery,BTM Layout
+R10975,Madras Hub  Original,Yes,Yes,3.7/5,2203,Marathahalli,Cafe,Chinese,450,Delivery,Marathahalli
+R10976,Mughal Affair,No,No,4.9/5,2369,Jayanagar,"Pub, Cafe","Pizza, North Indian, Continental",250,Buffet,Jayanagar
+R10977,Curry Place,Yes,Yes,3.6/5,525,HSR Layout,Food Court,Momos,1250,Dine-out,HSR Layout
+R10978,Royal Bistro  Deluxe,Yes,No,2.8/5,1807,Church Street,Bar,Street Food,350,Drinks & nightlife,Church Street
+R10979,Urban Lounge  Gourmet,Yes,No,3.1/5,898,Koramangala,Beverage Shop,"Street Food, Healthy Food, Desserts, Chinese",650,Cafes,Koramangala
+R10980,Cafe Square  Deluxe,No,No,NEW,1,Church Street,Kiosk,"Healthy Food, Japanese",1150,Desserts,Church Street
+R10981,Hyderabadi Palace,Yes,No,3.5/5,1772,Jayanagar,Bar,"Punjabi, Fast Food, Bengali",500,Delivery,Jayanagar
+R10982,Blue Express  2.0,Yes,No,3.4/5,1412,Hebbal,Dessert Parlor,"Italian, Hyderabadi",700,Dine-out,Hebbal
+R10983,Golden Center,Yes,No,4.4/5,1562,Jayanagar,Sweet Shop,Continental,1000,Desserts,Jayanagar
+R10984,The Palace,Yes,No,4.1/5,147,Marathahalli,Food Court,"Rolls, Hyderabadi, BBQ",700,Delivery,Marathahalli
+R10985,Golden Plate,No,No,4.3/5,2316,Electronic City,Kiosk,"Burgers, BBQ, Thai",2000,Desserts,Electronic City
+R10986,Punjab Plate  2.0,Yes,No,3.7/5,2350,Domlur,"Dessert Parlor, Lounge",Cafe,300,Dine-out,Domlur
+R10987,Biryani Bar  Deluxe,Yes,No,3.9/5,491,Malleshwaram,Beverage Shop,Hyderabadi,2050,Cafes,Malleshwaram
+R10988,Blue Express,Yes,No,3.1/5,2325,Richmond Town,"Delivery, Quick Bites","Hyderabadi, Momos, North Indian, Street Food",900,Desserts,Richmond Town
+R10989,Cafe Express  Special,Yes,No,4.0/5,1149,JP Nagar,Kiosk,"Mediterranean, Desserts",450,Buffet,JP Nagar
+R10990,Tandoori Lounge  2.0,No,No,4.7/5,1688,Cunningham Road,"Delivery, Fine Dining","Continental, Bengali",600,Desserts,Cunningham Road
+R10991,Urban House,Yes,No,4.1/5,734,Whitefield,Bakery,"Rolls, Biryani",350,Dine-out,Whitefield
+R10992,Mughal Place  2.0,No,Yes,3.8/5,1442,Sarjapur Road,"Cafe, Food Court",Kerala,300,Pubs and bars,Sarjapur Road
+R10993,Maharaja Palace  Premium,No,No,3.9/5,697,Ulsoor,"Fine Dining, Delivery","Biryani, Momos",750,Buffet,Ulsoor
+R10994,Maharaja Hub  Classic,Yes,No,NEW,12,Whitefield,"Lounge, Fine Dining",Mughlai,450,Pubs and bars,Whitefield
+R10995,Tandoori Corner,No,Yes,NEW,0,Bellandur,Takeaway,Kerala,1250,Dine-out,Bellandur
+R10996,Masala Bar,Yes,No,4.2/5,630,JP Nagar,"Lounge, Casual Dining","Burgers, Andhra",550,Delivery,JP Nagar
+R10997,Coastal Cafe  2.0,No,No,3.2/5,997,Frazer Town,"Fine Dining, Beverage Shop","Chinese, Rolls, Kerala",350,Delivery,Frazer Town
+R10998,Hyderabadi Spot,Yes,No,NEW,10,Marathahalli,"Dessert Parlor, Sweet Shop",Street Food,500,Drinks & nightlife,Marathahalli
+R10999,Urban Court,No,Yes,2.9/5,718,Richmond Town,Quick Bites,"Pizza, Desserts",300,Delivery,Richmond Town
